@@ -16,6 +16,11 @@ This is a C language test script. It tests for which models are included, but as
 * int test_lib_add_model_cvmsi()
 
 ## Acceptance Tests
+This runs 4 tests which are:
+* int test_grid_tool_1d()
+* int test_grid_lib_1d()
+* int suite_grid(const char *xmldir)
+* test_get_time(&suite.exec_time);
 
 ## accept_test.py
 This runs two test scripts:
