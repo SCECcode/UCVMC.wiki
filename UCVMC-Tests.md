@@ -22,7 +22,7 @@ This is a C language test script. It tests for which models are included, but as
 After installation, user can cd into the test directory and run:
 %make check
 
-This runs the ./unittest, ./accepttest
+This runs the ./unittest, ./accepttest, and the accept_test.py which runs the validate.ssh program.
 
 ## Validate.ssh
 A binary
