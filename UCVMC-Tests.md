@@ -17,12 +17,17 @@ This is a C language test script. It tests for which models are included, but as
 
 ## Acceptance Tests
 
+## accept_test.py
+This runs two test scripts:
+* test_vs30_query
+* test_ssh_generate
+
+## Validate.ssh
+A binary that generates a small scale heterogenity file and then tests to confirm it matches the reference file
 
 ## Make Check
 After installation, user can cd into the test directory and run:
 %make check
 
-This runs the ./unittest, ./accepttest, and the accept_test.py which runs the validate.ssh program.
+This runs the ./unittest, ./accepttest, and the accept_test.py which runs the vs30_query, and validate.ssh programs.
 
-## Validate.ssh
-A binary
