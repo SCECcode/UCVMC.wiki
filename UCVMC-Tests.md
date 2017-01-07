@@ -1,7 +1,19 @@
 UCVMC distribution contains a set of test programs and scripts. The following tests are performed at each stage:
 
 ## Unit Tests
-This is a c language test script
+This is a C language test script. It tests for which models are included, but assuming the standard set of models:
+* int test_lib_init()
+* int test_lib_add_model_1d()
+* int test_lib_query_1d()
+* int test_lib_get_model_label_1d()
+* int test_lib_get_ifunc_label_1d()
+* int test_lib_setparam_querymode_gd_1d()
+* int test_lib_setparam_querymode_ge_1d()
+* int test_lib_model_version_1d()
+* int test_lib_add_model_cencal()
+* int test_lib_add_model_cvmh()
+* int test_lib_add_model_cvms()
+* int test_lib_add_model_cvmsi()
 
 ## Acceptance Tests
 
