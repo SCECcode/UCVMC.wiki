@@ -11,9 +11,30 @@ The basic steps to building the application are:
 1. Identify the file systems with sufficeitn storage for source directory, installation directory, and the largefiles collection, and confirm that the required compilers (GNU C and Fortran) and python (recommend anaconda distribution) are installed.
 
 2. Check the distribution out from github with
-git clone 
+%git clone https://github.com/SCECCode/UCVMC.git
 
-1. Create install_inputs.txt containing these lines:
+3. Copy the large files to the target systems.
+
+4. Move to the UCVMC/largefiles subdirectory and run
+%./stage_large_files.py
+
+5 Move back to the UCVM src home directory and run
+%./ucvm_setup.py
+
+6. It will ask you questions about the installation directory, and which models you wish to install. Default installation is to install all the models.
+
+7. The automake tools will run, build the system, and install it in the installation directory. 
+
+8. Edit your .bash_profile and add LD_libary_path information to it. Edit your python path to include the python utility directory.
+
+9. Move back to the UCVM source home directory and type
+% make check
+
+This will run the unit_tests, acceptance_tests, and additional acceptance test scripts. If all the tests pass, UCVMC is ready to be used on your system.
+
+If you are performing repeated installations, you may want to put the required inputs into a file and run the installation as a script, something like the following:
+ 
+7. Create install_inputs.txt containing these lines:
 /home/scec-00/maechlin/ucvm17
 yes
 yes
@@ -21,7 +42,7 @@ yes
 yes
 yes
 
-2. in ucvm src home directory
+8. in ucvm src home directory
 ./ucvm_setup.py < install_inputs.txt &> install_results.log &
 
-3. Wait for a good result. Takes about 30 minutes
+9. Wait for a good result. Takes about 30 minutes
