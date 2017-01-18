@@ -1,3 +1,27 @@
+## Bin files created with MPI available
+* vs30_query_mpi
+* vs30_query
+* ssh_merge
+* ssh_generate
+* basin_query_mpi
+* basin_query
+* ecompact
+* ecoalesce
+* patchmodel
+* grd2etree
+* run_grd.sh
+* grd_query
+* ucvm2mesh-mpi
+* mesh-check
+* mesh-op
+* mesh-strip-ijk
+* ucvm2mesh
+* ucvm2etree-merge-MPI
+* ucvm2etree-sort-MPI
+* ucvm2etree-extract-MPI
+* ucvm2etree
+* run_ucvm.sh
+* ucvm_query
 ## Standard Serial Commands
 * ucvm_query
 * vs30_query
