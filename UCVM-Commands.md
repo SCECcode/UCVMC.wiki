@@ -70,6 +70,5 @@
 ## Examples
 * query_1d_gtl
 
-## code_count
-* code_count.php
+## Work Directory
 * make_manifest.py
