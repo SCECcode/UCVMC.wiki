@@ -6,7 +6,6 @@ This is a C language test script. It tests for which models are included, but as
 * int test_lib_add_model_1d()
 * int test_lib_query_1d()
 * int test_lib_get_model_label_1d()
-* int test_lib_get_ifunc_label_1d()
 * int test_lib_setparam_querymode_gd_1d()
 * int test_lib_setparam_querymode_ge_1d()
 * int test_lib_model_version_1d()
@@ -31,7 +30,7 @@ This runs two test scripts:
 A binary that generates a small scale heterogenity file and then tests to confirm it matches the reference file
 
 ## Make Check
-After installation, user can cd into the test directory and run:
+After installation, user can set the LD_LIB path, and PYTHON PATH. Once they are established, the users can return to the src home directory and run:
 %make check
 
 This runs the ./unittest, ./accepttest, and the accept_test.py which runs the vs30_query, and validate.ssh programs.
