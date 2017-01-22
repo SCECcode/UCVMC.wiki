@@ -56,7 +56,8 @@ We called ucvmc with elevation-based input points like this:
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cencal -c ge < ./tests/nocal_welev.txt > ucvm_nocal_elev_results.txt
 </pre>
-
+Results are posted here:
+[UCVM_Cencal_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cencal)
 
 ## Retrieving values from CVM-H
 We query the CVM-H using the vx and vx_lite which are found in the installation_directory/model/cvmh1510/bin/. To use these, user must provide a path to the CVM-H data files. This provides only a query by elevation.
