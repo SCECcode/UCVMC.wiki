@@ -167,3 +167,16 @@ Azimuths of sides: 53.638, 323.638
 
 ## Model External Website
 https://earthquake.usgs.gov/data/3dgeologic/
+
+# State-wide Topography and Vs30 Model
+To provide query by depth and query by elevation and Vs30 values for all models, UCVMC provides a statewide topography and Vs30 model. This is constructed as an etree data structure that stores the topography and vs30 values. The topography data is provided by USGS DEM. The Vs30 data is provide by converting Wills-Wald california site classifications to Vs30 values where ever the Wills-Wald map is defined. For regions outside of California, the Vs30 values were derived from the Wald vs30 topography relationship. The regional specification for the UCVMC topography and Vs30 etree are:
+<pre>
+# UCVM model config file
+# Projection parameters for reference
+proj_str=+proj=aeqd +lat_0=36.0 +lon_0=-120.0 +x_0=0.0 +y_0=0.0
+proj_origin=-129.75,40.75
+proj_rot=55.0
+proj_size=1800000.0,900000.0
+</pre>
+
+
