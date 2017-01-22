@@ -19,7 +19,7 @@ The basic steps to building the application are:
 4. Still the UCVMC/largefiles subdirectory, the user will run:
 %./stage_large_files.py
 
-5 Move back to the UCVM src home directory and run:
+5. Move back to the UCVM src home directory and run:
 %./ucvm_setup.py
 
 6. It will ask you questions about the installation directory, and which models you wish to install. Default installation is to install all the models.
