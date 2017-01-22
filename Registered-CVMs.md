@@ -9,6 +9,7 @@ Users can examine these .conf files to determine basic information about a model
 
 # 1d Model
 The UCVM default background model is a modified Hadley-Kanamori 1d model. By default, ucvmc delivers this model using linear interpolation between layers. However, users can edit the 1d/1d.conf file and set the interpolation flag off, in which case the model will be delivered as a series of layers, with no interpolation of material property values between layers.
+<pre>
     # 1D Velocity Model configuration
     #
     # Vp is interpolated between layer n to n+1.
@@ -22,9 +23,11 @@ The UCVM default background model is a modified Hadley-Kanamori 1d model. By def
     depth_vals=1.0, 5.0, 6.0, 10.0, 15.5, 16.5, 22.0, 31.0, 33.0
     # Vp at start of layer (km/s)
    vp_vals=5.0, 5.5, 6.3, 6.3, 6.4, 6.7, 6.75, 6.8, 7.8
+</pre>
 
 # bbp1d Model
 The bbp1d model was originally constructed by R. Graves as a 1d model for the Los Angeles basin. It was developed by averaging velocity profiles from a series of site around the Los Angeles basin. The resulting model is used in the SCEC Broadband Platform when simulating regional Los Angeles area earthquakes. This model configuration file provides a user specified flag specifying whether linear interpolation is used for material properties between layers. By default, linear interpolation is used.
+<pre>
     # Broadband Platform 1D Velocity Model Configuration
     #
     # Reads in a 1D model in the Broadband Platform format.
@@ -56,6 +59,7 @@ The bbp1d model was originally constructed by R. Graves as a 1d model for the Lo
     9.0000		6.8000	3.8000	2.9500	380.0000	190.0000
     1.0000		7.8000	4.5000	3.2000	450.0000	225.0000
     999.0000	7.8000	4.5000	3.2000	450.0000	225.0000
+</pre>
 
 # CVM-H v15.1
 This is the most recent version of a southern California velocity model developed by the Harvard structural geology group.
@@ -75,48 +79,53 @@ This is a version of the CVM-S4.26 model that combines the tomography improved C
 
 ## Coverage Region
 
+<pre>
 	Detailed	Regional (Extended)
 Approx. Dimensions	290km	140km	650km	330km
 SE corner (lon,lat)	-120.644051	37.050062	-118.944514	36.702176
 SW corner (lon,lat)	-121.922036	36.320331	-121.930857	35.009018
 NW corner (lon,lat)	-123.858493	38.424179	-126.353173	39.680558
 NE corner (lon,lat)	-122.562365	39.174505	-123.273199	41.484869
+</pre>
 
 ## Topography Support
 
 ## Native Model Resolution
-
+<pre>
   Detailed model
   Elevation1	Horiz. Resolution	Vertical Resolution
   z > -400m	100m	25m
   -400m > z > -3200m	200m	50m
   -3200m > z > -6400m	400m	100m
   -6400m > z > -45000m	800m	200m
+</pre>
 
   Transition from detailed model to extended model. This is a region 3.2km in width surrounding the detailed model. It is part of the extended model.
-  Elevation1	Horiz. Resolution	Vertical Resolution
+<pre>
+  Elevation	Horiz. Resolution	Vertical Resolution (see elevation note)
   z > -3200m	200m	50m
   -3200m > z > -6400m	400m	100m
   -6400m > z > -45000m	800m	200m
 
   Extended model
-  Elevation1	Horiz. Resolution	Vertical Resolution
+  Elevation	Horiz. Resolution	Vertical Resolution (see elevation model)
   z > -6400m	400m	100m
   -6400m > z > -45000m	800m	200m
 
   Elevation is given with respect to mean sea level, so -400m corresponds to 400m below mean sea level.
+</pre>
 
 ## Native Projection:
 The detailed and regional velocity models are rectangular volumes in a Transverse Mercator (TM) projection with the following parameters:
 
+<pre>
 Scale factor for central meridian: 0.99960000
 Longitude of central meridian: -123.00000
 Latitude of origin: 35.00000
 False easting: 0.00000
 False northing: 0.00000
 Azimuths of sides: 53.638, 323.638
-
-## Model Publication Reference
+</pre>
 
 ## Model External Website
 https://earthquake.usgs.gov/data/3dgeologic/
