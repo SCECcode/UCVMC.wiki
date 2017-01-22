@@ -2,4 +2,6 @@ The SCEC Unified Community Velocity Model (UCVMC) software is used to access inf
 
 ![Coverage Regions for registered CVMs.](http://scec.usc.edu/scecwiki/images/c/ca/UCVM_Models_paper.png)
 
+UCVM is distributed as open-source scientific software. It was developed with support from National Science Foundation (NSF), US Geological Survey (USGS), and other sources. Previous version of UCVM software and documetation are available on a SCEC website at [SCEC UCVM Documentation](http://www.scec.org/scecpedia/UCVMC)
+
 For software support, please email software@scec.usc.edu
