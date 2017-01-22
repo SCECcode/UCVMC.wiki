@@ -56,7 +56,7 @@ Two calls to test cvm-s4
  SCEC CVM-S 11.11.0 2011/11/
 </pre>
 Results are posted here:
-[UCVM_CVMS4_Test_Results](http://hypocenter.usc.edu/research/ucvm/compare_ucvm_cvms4)
+[UCVM_CVMS4_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvms4)
 
 
 ## Retrieving values from CVM-S4.26 (aka cvms5)
@@ -71,7 +71,7 @@ Two calls to test cvms4.26.M01
 </pre>
 
 Results from UCVM for test points are posted here:
-[UCVM_CVMSI_Test_Results](http://hypocenter.usc.edu/research/ucvm/compare_ucvm_cvmsi)
+[UCVM_CVMSI_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmsi)
 
 #Show that each UCVM model returns values within its defined geographical region.
 
