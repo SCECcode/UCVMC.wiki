@@ -10,7 +10,7 @@ The southern California points include:
 2. Pt inside the CVM-S Salton sea geotech region, inside the cvmh low resolution region
 3. Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
 4. Point at elevation above 2000m.
-5. Point outside the define region.
+5. Point outside the defined regions.
 </pre>
 
 The Northern California points are:
