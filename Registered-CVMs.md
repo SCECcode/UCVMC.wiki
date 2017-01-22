@@ -5,6 +5,7 @@ We call the process of adding a CVM model (or other models, like topography mode
 
 # Model Configuration
 UCVMC defines a configuration file for each registered model. The model configuration files are collected in the installation directory in UCVMC/model/model_abbreviation/model_name.conf (e.g. UCVMC/model/1d/1d.conf)
+
 Users can examine these .conf files to determine basic information about a model. In most cases, these model configuration files are static, and should not be modified by the user. In a few cases, such as bbp1d.conf file, there are user configuration options in the bbp1d.conf file (specifically a flag to specify whether the model should be delivered with interpolation).
 
 # 1d Model
