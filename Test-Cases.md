@@ -7,7 +7,7 @@ Selected California points include:
 <pre>
 Lon	Lat	Name	
 Southern California Points
--118.0000       34.000	 Whittier Narrows	1. Pt Inside the CVM-S geotechnical region, inside the cvmh high resolution region.
+-118.0000      34.000    Whittier Narrows       1. Pt Inside the CVM-S geotechnical region, inside the cvmh high resolution region.
 -115.4502	33.2589	 Slab city	        2. Pt inside the CVM-S Salton sea geotech region, inside the cvmh low resolution region
 -119.7785	36.3121	 Lemoore, Ca	        3. Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
 -116.6794	33.81147 San Jacinto Peak	4. Point at elevation above 2000m.
