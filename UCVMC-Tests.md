@@ -1,4 +1,6 @@
-UCVMC distribution contains a set of test programs and scripts. The following tests are performed at each stage:
+UCVMC distribution contains a set of test programs and scripts. The individual models (e.g. CVM-S4, CVM-H, Cencal) have their own test methods. The UCVMC distribution provides its own automated tests.
+
+The following tests are performed at each stage:
 
 ## Unit Tests
 This is a C language test script. It tests for which models are included, but assuming the standard set of models:
