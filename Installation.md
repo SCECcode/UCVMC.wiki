@@ -4,7 +4,7 @@ Installation will require two directories (1) the source directory, and (2) the 
 
 In general use, once the UCVMC software has been installed, all required files are copied into the installation directory and the source directory can be deleted. Advanced users that are modifying the codebase, or that are building their own customized etrees, will need the source directory in which case, it should not be removed.
 
-The UCVMC application is build using gnu automake tools. These tools extend the standard Make system, which can be confusing, and add another layer of complexity into the system. These tools must be installed on the target system for installation to work.
+The UCVMC application is build using gnu automake tools. These tools extend the standard Make system, and add another layer of complexity into the system. However, when the work properly, the UCVMC software will build automatically, with warnings, but no errors, on a variety of Linux and GNU software stacks. The automake tools, and GNU C and FORTRAN compilers, and a Python 2.7 distribution with extensions, must be installed on the target system for installation to work.
 
 The basic steps to building the application are:
 
