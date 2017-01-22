@@ -23,7 +23,7 @@ Northern California Points
 Depths
 0,100,200,500,1k,5k,10k,25k,50k,100k
 </pre>
-A KML file showing coverage regions is posted here. [KML File with](http://hypocenter.usc.edu/research/ucvmc/UCVMC_Coverage_Region_v2.kml)
+A KML file showing coverage regions is posted here. [KML File with CVM coverage regions and test points.](http://hypocenter.usc.edu/research/ucvmc/UCVMC_Coverage_Region_v2.kml)
 
 ## Retrieving Values from cencal
 We built an executable in the UCVMC/work/model/cencal/examples/query/c to query the cencal models natively.
