@@ -3,6 +3,8 @@ The SCEC Unified Community Velocity Model (UCVMC) software is used to access inf
 ![Coverage Regions for registered CVMs.](http://scec.usc.edu/scecwiki/images/c/ca/UCVM_Models_paper.png)
 Map shows coverage region for California CVMs registered into UCVMC. Coverage region for UCVM 2D maps (cyan) overlayed upon regions of various California 3D velocity models (CVM-S4: red,  CVM-S4 geotechnical regions: Red Polygons, CVM-H high resolution: small blue, CVM-H low resolution: larger blue, USGS High Resolution Bay Area: small white, USGS Low Resolution Bay Area: larger white)
 
+UCVMC currently builds on Linux systems with GNU software stack including automake tools, C and Fortran compilers, and Python 2.7 distribution.
+
 UCVMC was developed with support from National Science Foundation (NSF), US Geological Survey (USGS), and other sources. Previous versions of UCVMC software and documentation are available on a SCEC website at [SCEC UCVM Documentation](http://scec.usc.edu/scecpedia/UCVMC)
 
 For software support, please email software@scec.usc.edu
