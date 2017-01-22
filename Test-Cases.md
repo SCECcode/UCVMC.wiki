@@ -5,18 +5,22 @@ At least three of the supported CVM models (CVM-S4, CVM-H, and Cencal) have stan
 We have selected five test points in southern California, and four in Northern California. We will query these at the following depths (0,100,200,500,1k,5k,10k,50k,75k,100k).
 
 The southern California points include:
-*Pt Inside the CVM-S geotechnical region, inside the cvmh high resolution region.
-*Pt inside the CVM-S salton sea geotechincal region, inside the cvh low resolution region
-*Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
-*Point at elevation above 2000m.
-*Point outside the define region.
+<pre>
+1. Pt Inside the CVM-S geotechnical region, inside the cvmh high resolution region.
+2. Pt inside the CVM-S salton sea geotechincal region, inside the cvh low resolution region
+3. Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
+4. Point at elevation above 2000m.
+5. Point outside the define region.
+</pre>
 
 The Northern California points are:
-*Inside the high resolution etree
-*Inside the low resolution etree
-*Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
-*Point at elevation above 2000m.
-*Point outside the two defined regions.
+<pre>
+1. Inside the high resolution etree
+2. Inside the low resolution etree
+3. Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
+4. Point at elevation above 2000m.
+5. Point outside the two defined regions.
+</pre>
 
 ## Retrieving Values from cencal
 We built an executable in the UCVMC/work/model/cencal/examples/query/c to query the cencal models natively.
