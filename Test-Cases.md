@@ -1,21 +1,22 @@
-#Show that querying a model through UCVM returns same material properties as the models standard interface.
+* #Show that querying a model through UCVM returns same material properties as the models standard interface.
 
 At least three of the supported CVM models (CVM-S4, CVM-H, and Cencal) have standard query interface. Users can query these models directly, or through the UCVM interface. We want to show that the UCVM interface returns the same material properties, for a given lat/lon/depth(elev) as the native interface for these models. We will show this by selecting a small set of query points for each model, building the models, querying them through their native interfaces, then querying them through the UCVM interface.
 
 We have selected five test points in southern California, and four in Northern California. We will query these at the following depths (0,100,200,500,1k,5k,10k,50k,75k,100k).
 
 The southern California points include:
-#Pt Inside the CVM-S geotechnical region, inside the cvmh high resolution region.
-#Pt inside the CVM-S salton sea geotechincal region, inside the cvh low resolution region
-#Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
-#Point at elevation above 2000m.
-#Point outside the define region.
+*Pt Inside the CVM-S geotechnical region, inside the cvmh high resolution region.
+*Pt inside the CVM-S salton sea geotechincal region, inside the cvh low resolution region
+*Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
+*Point at elevation above 2000m.
+*Point outside the define region.
 
 The Northern California points are:
-#Inside the high resolution etree
-#Inside the low resolution etree
-#Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
-#Point outside the two defined regions.
+*Inside the high resolution etree
+*Inside the low resolution etree
+*Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
+*Point at elevation above 2000m.
+*Point outside the two defined regions.
 
 ## Retrieving Values from cencal
 We built an executable in the UCVMC/work/model/cencal/examples/query/c to query the cencal models natively.
