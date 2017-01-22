@@ -26,6 +26,9 @@ The UCVM default background model is a modified Hadley-Kanamori 1d model. By def
    vp_vals=5.0, 5.5, 6.3, 6.3, 6.4, 6.7, 6.75, 6.8, 7.8
 </pre>
 
+An table from the original Hadley Kanamori paper, giving the original HK 1D model definition is posted on a SCEC website:
+[Hadley Kanamori 1D model description](http://scec.usc.edu/scecpedia/Hadley-Kanamori)
+
 # bbp1d Model
 The bbp1d model was originally constructed by R. Graves as a 1d model for the Los Angeles basin. It was developed by averaging velocity profiles from a series of site around the Los Angeles basin. The resulting model is used in the SCEC Broadband Platform when simulating regional Los Angeles area earthquakes. This model configuration file provides a user specified flag specifying whether linear interpolation is used for material properties between layers. By default, linear interpolation is used.
 <pre>
