@@ -10,7 +10,7 @@ The basic steps to building the application are:
 
 1. Identify the file systems with sufficient storage for source directory, installation directory, and the largefiles collection, and confirm that the required compilers (GNU C and Fortran) and python (recommend anaconda distribution) are installed.
 
-2. Check the distribution out from github with
+2. Check the distribution out from github with:
 %git clone https://github.com/SCECCode/UCVMC.git
 
 3. Move to the UCVMC/largefiles subdirectory, the user will run:
@@ -28,7 +28,7 @@ The basic steps to building the application are:
 
 8. Edit your .bash_profile and add LD_libary_path information to it. Edit your python path to include the python utility directory.
 
-9. Move back to the UCVM source home directory and type
+9. Move back to the UCVM source home directory and type:
 % make check
 
 This will run the unit_tests, acceptance_tests, and additional acceptance test scripts. If all the tests pass, UCVMC is ready to be used on your system.
