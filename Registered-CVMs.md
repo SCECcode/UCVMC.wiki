@@ -8,7 +8,7 @@ UCVMC defines a configuration file for each registered model. The model configur
 
 Users can examine these .conf files to determine basic information about a model. In most cases, these model configuration files are static, and should not be modified by the user. In a few cases, such as bbp1d.conf file, there are user configuration options in the bbp1d.conf file (specifically a flag to specify whether the model should be delivered with interpolation).
 
-# 1d Model
+# Hadley-Kanamori 1D Model
 The UCVM default background model is a modified Hadley-Kanamori 1d model. By default, ucvmc delivers this model using linear interpolation between layers. However, users can edit the 1d/1d.conf file and set the interpolation flag off, in which case the model will be delivered as a series of layers, with no interpolation of material property values between layers.
 <pre>
     # 1D Velocity Model configuration
@@ -29,8 +29,8 @@ The UCVM default background model is a modified Hadley-Kanamori 1d model. By def
 An table from the original Hadley Kanamori paper, giving the original HK 1D model definition is posted on a SCEC website:
 [Hadley Kanamori 1D model description](http://scec.usc.edu/scecpedia/Hadley-Kanamori)
 
-# bbp1d Model
-The bbp1d model was originally constructed by R. Graves as a 1d model for the Los Angeles basin. It was developed by averaging velocity profiles from a series of site around the Los Angeles basin. The resulting model is used in the SCEC Broadband Platform when simulating regional Los Angeles area earthquakes. This model configuration file provides a user specified flag specifying whether linear interpolation is used for material properties between layers. By default, linear interpolation is used.
+# BBP1D LA Basin 1D Model
+The BBP1D model was originally constructed by R. Graves as a 1d model for the Los Angeles basin. It was developed by averaging velocity profiles from a series of site around the Los Angeles basin. The resulting model is used in the SCEC Broadband Platform when simulating regional Los Angeles area earthquakes. This model configuration file provides a user specified flag specifying whether linear interpolation is used for material properties between layers. By default, linear interpolation is used.
 <pre>
     # Broadband Platform 1D Velocity Model Configuration
     #
@@ -64,6 +64,9 @@ The bbp1d model was originally constructed by R. Graves as a 1d model for the Lo
     1.0000		7.8000	4.5000	3.2000	450.0000	225.0000
     999.0000	7.8000	4.5000	3.2000	450.0000	225.0000
 </pre>
+The following SCEC website provides more information about this model.
+https://scec.usc.edu/scecpedia/BBP_1D_LA_Basin_Model
+[BBP1D LA Basin 1D Model](https://scec.usc.edu/scecpedia/BBP_1D_LA_Basin_Model)
 
 # CVM-H v15.1
 This is the most recent version of a southern California velocity model developed by the Harvard structural geology group.
