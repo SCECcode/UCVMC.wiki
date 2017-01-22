@@ -46,4 +46,4 @@ yes
 8. in ucvm src home directory
 ./ucvm_setup.py < install_inputs.txt &> install_results.log &
 
-9. Wait for a good result. Takes about 30 minutes
+9. Wait for a good result. The build process will take 10 minutes on a recent laptop level system.
