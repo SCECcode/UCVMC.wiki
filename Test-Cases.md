@@ -83,6 +83,8 @@ We called CVM-H through UCVM this way:
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -c ge -m cvmh < ./tests/socal_welev.txt > ucvm_cvmh_elev_results.txt
 </pre>
+Results are posted here:
+[UCVM_CVMH_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmh)
 
 ## Retrieving values from CVM-S4
 We query the CVM-S model using the cvms_bin which is found in the installation_directory/model/cvms/src/cvms_bin. This provide only a query by depth. The format for the cvms native interface is different than the ucvm input file format, so we have converted the inputfile to cvms format.
