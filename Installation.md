@@ -22,7 +22,7 @@ The basic steps to building the application are:
 5. Move back to the UCVM src home directory and run:
 %./ucvm_setup.py
 
-6. It will ask you questions about the installation directory, and which models you wish to install. Default installation is to install all the models.
+6. It will ask you questions about the installation directory, and which models you wish to install. Default installation is to install all the models. The installation script will try to create the specified installation directory, so the specified directory does not need to exist.
 
 7. The automake tools will run, build the system, and install it in the installation directory. 
 
