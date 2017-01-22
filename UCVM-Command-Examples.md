@@ -1,17 +1,14 @@
 ## ucvm_query
 
-Usage: ucvm_query [-m models<:ifunc>] [-p user_map] [-c coordtype] [-f config] [-z zmin,zmax] < file.in
+Usage: ucvm_query [-m models] [-c coordtype] [-f config] < file.in > file.out
 
 Flags:
 	-h This help message.
 	-m Comma delimited list of crustal/GTL models to query in order
-	   of preference. GTL models may optionally be suffixed with ':ifunc'
-	   to specify interpolation function.
+	   of preference.
 	-c Z coordinate mode: geo-depth (gd, default), geo-elev (ge).
 	-f Configuration file. Default is ./ucvm.conf.
-	-p User-defined map to use for elevation and vs30 data.
 	-v Display model version information only.
-	-z Optional depth range for gtl/crust interpolation.
 
 Input format is:
 	lon lat Z
