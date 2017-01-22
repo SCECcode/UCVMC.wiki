@@ -2,7 +2,8 @@
 
 At least three of the supported CVM models (CVM-S4, CVM-H, and Cencal) have standard query interface. Users can query these models directly, or through the UCVM interface. We want to show that the UCVM interface returns the same material properties, for a given lat/lon/depth(elev) as the native interface for these models. We will show this by selecting a small set of query points for each model, building the models, querying them through their native interfaces, then querying them through the UCVM interface.
 
-We have selected five test points in southern California, and four in Northern California. We will query these at the following depths (0,100,200,500,1k,5k,10k,25k,50k,100k).
+We have selected five test points in southern California, and five in Northern California. We will query these at the following depths (0,100,200,500,1k,5k,10k,25k,50k,100k). One point is overlapping, where CVM-S, CVM-H, and Cencal all provide material properties for a point.
+
 Selected California points include:
 <pre>
 Lon	Lat	Elevation(m)  Site_Name	
