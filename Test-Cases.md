@@ -7,7 +7,7 @@ We have selected five test points in southern California, and four in Northern C
 The southern California points include:
 <pre>
 1. Pt Inside the CVM-S geotechnical region, inside the cvmh high resolution region.
-2. Pt inside the CVM-S salton sea geotechincal region, inside the cvh low resolution region
+2. Pt inside the CVM-S Salton sea geotech region, inside the cvmh low resolution region
 3. Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
 4. Point at elevation above 2000m.
 5. Point outside the define region.
