@@ -7,11 +7,13 @@ The southern California points include
 1. Pt Inside the CVM-S geotechnical region, inside the cvmh high resolution region.
 3. Pt inside the CVM-S salton sea geotechincal region, inside the cvh low resolution region
 3. Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
+4. Point outside the define region.
 
 The Northern California points are
 1. Inside the high resolution etree
 2. Inside the low resolution etree
 3. Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
+4. Point outside the defined region
 
 ### Retrieve Values from cencal
 We built an executable in the UCVMC/work/model/cencal/examples/query/c to query the cencal models natively.
