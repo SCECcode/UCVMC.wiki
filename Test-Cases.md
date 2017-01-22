@@ -43,8 +43,36 @@ usage: cencalvmcquery [-h] -i fileIn -o fileOut -d dbfile
 </pre>
 
 ## Retrieving values from CVM-H
+We query the CVM-H using the vx and vx_lite which are found in the installation_directory/model/cvmh1510/bin/. To use these, user must provide a path to the CVM-H data files. This provides only a query by elevation.
 
-## Retrieving values from CVM-S
+## Retrieving values from CVM-S4
+We query the CVM-S model using the cvms_bin which is found in the installation_directory/model/cvms/src/cvms_bin. This provide only a query by depth
+
+## Retrieving values from CVM-S4.26 (aka cvms5)
+The CVM-S4.26 model was provided as data files, without its own query interface. UCVM provides a query interface for this model, that includes interpolation for points between the meshes points on which the tomography models is defined.
+
+## Retrieving values from CVM-S4.26.M01 (aka cvmsi)
+A native interface CVM-S4.26.M01 is provided in cvms426/bin
+
+<pre>
+scecadms-MacBook-Pro-2:bin maechlin$ ./cvmsi_query -h
+
+     cvmsi_query - (c) SCEC
+Extract velocities from SCEC CVM-SI. Accepts
+geographic coordinates coordinates in lon,lat,dep columns.
+
+	usage: cvmsi_query < file.in
+
+Flags:
+	-h This help message.
+	-m Path to model files.
+
+Output format is:
+	lon lat dep(m) x y z vp(m/s) vs(m/s) rho
+
+Notes:
+	- If running interactively, type Cntl-D to end input coord list.
+</pre>
 
 #Show that each UCVM model returns values within its defined geographical region.
 
