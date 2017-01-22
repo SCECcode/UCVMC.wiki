@@ -5,13 +5,13 @@ At least three of the supported CVM models (CVM-S4, CVM-H, and Cencal) have stan
 We have selected five test points in southern California, and four in Northern California. We will query these at the following depths (0,100,200,500,1k,5k,10k,25k,50k,100k).
 Selected California points include:
 <pre>
-Lon	Lat	Name	
+Lon	Lat	Elevation(m)  Site_Name	
 Southern California Points
--118.0000      34.000    Whittier Narrows       1. Pt Inside the CVM-S geotechnical region, inside the cvmh high resolution region.
--115.4502	33.2589	 Slab city	        2. Pt inside the CVM-S Salton sea geotech region, inside the cvmh low resolution region
--119.7785	36.3121	 Lemoore, Ca	        3. Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
--116.6794	33.81147 San Jacinto Peak	4. Point at elevation above 2000m.
--112.0749	33.4494	 Phoenix, AZ	        5. Point outside the define region.
+-118.0000     34.000    280.9   Whittier Narrows       1. Pt Inside the CVM-S geotechnical region, inside the cvmh high resolution region.
+-115.4502	33.2589	 30.7    Slab city	        2. Pt inside the CVM-S Salton sea geotech region, inside the cvmh low resolution region
+-119.7785	36.3121	 71.0    Lemoore, Ca	        3. Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
+-116.6794	33.81147 3190.2  San Jacinto Peak	4. Point at elevation above 2000m.
+-112.0749	33.4494	 330.6   Phoenix, AZ	        5. Point outside the define region.
 
 Northern California Points
 -122.40005	37.784	Moscone Center	        1. Inside the high resolution etree
