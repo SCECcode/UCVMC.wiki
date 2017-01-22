@@ -47,6 +47,10 @@ usage: cencalvmcquery [-h] -i fileIn -o fileOut -d dbfile
   -h            Display usage and exit.
   -l logfile    Log file for messages.
 </pre>
+We called cencal native interface like this:
+<pre>
+-bash-4.2$ ./cencalvmcquery -i /home/scec-00/maechlin/t1/tests/nocal_welev.txt -o cencal_results.txt -d /home/scec-00/maechlin/t1/model/cencal/model/USGSBayAreaVM-08.3.0.etree -e /home/scec-00/maechlin/t1/model/cencal/model/USGSBayAreaVMExt-08.3.0.etree
+</pre>
 
 We called ucvmc with elevation-based input points like this:
 <pre>
