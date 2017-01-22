@@ -1,24 +1,25 @@
 Standard UCVMC installation requires the following considerations:
 
-Installation will require two directories (1) the source directory, and (2) the installation directory. Each directory requires about 25GB of storage. In general use, once the UCVMC software has been installed, all required files are copied into the installation directory and the source directory and large files directory can be deleted. Advanced users that are modifying the codebase, or that are building their own customized etrees, will need the source directory in which case, it should not be removed.
+Installation will require two directories (1) the source directory, and (2) the installation directory. Each directory requires about 15GB of storage. Users download the UCVMC code from the git repository into the source directory. Once the git distribution has been downloaded, the user will need to retrieve "largefiles" into the source directory. Once the largefiles have been retrieved, the source directory will require about 12GB of storage.
 
-In addition, there are "largefiles" that need to be copied onto the installation system. These require another 50GB of storage.
+In general use, once the UCVMC software has been installed, all required files are copied into the installation directory and the source directory can be deleted. Advanced users that are modifying the codebase, or that are building their own customized etrees, will need the source directory in which case, it should not be removed.
 
 The UCVMC application is build using gnu automake tools. These tools extend the standard Make system, which can be confusing, and add another layer of complexity into the system. These tools must be installed on the target system for installation to work.
 
 The basic steps to building the application are:
 
-1. Identify the file systems with sufficeitn storage for source directory, installation directory, and the largefiles collection, and confirm that the required compilers (GNU C and Fortran) and python (recommend anaconda distribution) are installed.
+1. Identify the file systems with sufficient storage for source directory, installation directory, and the largefiles collection, and confirm that the required compilers (GNU C and Fortran) and python (recommend anaconda distribution) are installed.
 
 2. Check the distribution out from github with
 %git clone https://github.com/SCECCode/UCVMC.git
 
-3. Copy the large files to the target systems.
+3. Move to the UCVMC/largefiles subdirectory, the user will run:
+%./get_large_files.py
 
-4. Move to the UCVMC/largefiles subdirectory and run
+4. Still the UCVMC/largefiles subdirectory, the user will run:
 %./stage_large_files.py
 
-5 Move back to the UCVM src home directory and run
+5 Move back to the UCVM src home directory and run:
 %./ucvm_setup.py
 
 6. It will ask you questions about the installation directory, and which models you wish to install. Default installation is to install all the models.
