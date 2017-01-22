@@ -25,6 +25,9 @@ Depths
 </pre>
 A KML file showing coverage regions is posted here. [KML File with CVM coverage regions and test points.](http://hypocenter.usc.edu/research/ucvmc/UCVMC_Coverage_Region_v2.kml)
 
+## Converting Test Points to Elevation Query
+Two native models interface (CVM-H and cencal) input query points at lon,lat,elev. We create these models by querying UCVMC for the points, using query by depth. For each point, UCVMC returns an elevation value from its DEM. We then convert our query depth to elevation for these points, and use the converted values to query the CVM-H and Cencal models by elevation.
+
 ## Retrieving Values from cencal
 We built an executable in the UCVMC/work/model/cencal/examples/query/c to query the cencal models natively.
 <pre>
