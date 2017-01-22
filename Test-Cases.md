@@ -60,8 +60,24 @@ Results are posted here:
 [UCVM_Cencal_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cencal)
 
 ## Retrieving values from CVM-H
-We query the CVM-H using the vx and vx_lite which are found in the installation_directory/model/cvmh1510/bin/. To use these, user must provide a path to the CVM-H data files. This provides only a query by elevation.
+We query the CVM-H using the vx and vx_lite which are found in the installation_directory/model/cvmh1510/bin/. To use these, user must provide a path to the CVM-H data files. This provides only a query by elevation. We use the vx interface. The vx_lite provides some support for adding a GTL.
+<pre>
 
+-bash-4.2$ ./vx -h
+     vx6.2 - Copyright M. Peter Suess 2006, A. Plesch 2009
+Harvard University, University of Tuebingen
+Extract velocities from a simple GOCAD voxet
+     usage: vx < file.in
+vx accepts geographic coordinates and 
+UTM Zone 11, NAD27, coordinates in X Y Z columns.
+Output is:
+X Y Z utmX utmY elevX elevY topo mtop base moho hr/lr/cm cellX cellY cellZ tg vp vs rho
+</pre>
+
+We moved the vx, executable into the model directory, then ran the command this way:
+<pre>
+./vx < ../../../tests/socal_welev.txt > cvmh_vx_results.txt
+</pre>
 
 We called CVM-H through UCVM this way:
 <pre>
