@@ -83,3 +83,7 @@ Notes:
 #Show impact of query by elevation
 
 #Show that cvmh flags in ucvm.conf change behavior of cvmh queries
+
+#Show that cvm-s4.26 configuration file flag defaults to no GTL.
+
+#Compare the vs30 values returned by vs30_query (based on slowness of material properties in model) and vs30 values from ucvm topograhpy and vs30 values (based on vs30 values from wills-wald site types converted to vs30).
