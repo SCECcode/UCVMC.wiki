@@ -62,6 +62,12 @@ Results are posted here:
 ## Retrieving values from CVM-H
 We query the CVM-H using the vx and vx_lite which are found in the installation_directory/model/cvmh1510/bin/. To use these, user must provide a path to the CVM-H data files. This provides only a query by elevation.
 
+
+We called CVM-H through UCVM this way:
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -c ge -m cvmh < ./tests/socal_welev.txt > ucvm_cvmh_elev_results.txt
+</pre>
+
 ## Retrieving values from CVM-S4
 We query the CVM-S model using the cvms_bin which is found in the installation_directory/model/cvms/src/cvms_bin. This provide only a query by depth. The format for the cvms native interface is different than the ucvm input file format, so we have converted the inputfile to cvms format.
 <pre>
