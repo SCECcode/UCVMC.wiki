@@ -1,6 +1,12 @@
 UCVMC distribution contains a set of test programs and scripts. The individual models (e.g. CVM-S4, CVM-H, Cencal) have their own test methods. The UCVMC distribution provides its own automated tests.
 
-The following tests are performed at each stage:
+## Invoking Model Tests
+
+## Invoking UCVMC 
+The standard method for running the UCVMC tests is to build the distribution, setup the required environment variables in .bash_profile including LD_LOIBRAY_PATH and PYTHON_PATH. Then in the home source directory home, the user runs 
+%make check
+
+This command will run the UCVMC unittest, acceptance test suite, and a python acceptance test script. When these are run, the following tests are performed:
 
 ## Unit Tests
 This is a C language test script. It tests for which models are included, but assuming the standard set of models:
