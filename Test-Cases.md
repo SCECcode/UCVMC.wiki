@@ -35,17 +35,13 @@ We called ucvm_query this way:
 We ran this query without 1D bkg by setting conf/ucvm.conf file flag this way:
 <pre>
 cvmh_param=USE_1D_BKG,False
-#cvmh_param=USE_1D_BKG,True
 cvmh_param=USE_GTL,False
-#cvmh_param=USE_GTL,True
 </pre>
 
 We ran this query with 1D bkg by setting conf/ucvm.conf file flag this way:
 <pre>
-#cvmh_param=USE_1D_BKG,False
 cvmh_param=USE_1D_BKG,True
 cvmh_param=USE_GTL,False
-#cvmh_param=USE_GTL,True
 </pre>
 
 We posted the results on a SCEC Website at:
@@ -56,6 +52,8 @@ We posted the results on a SCEC Website at:
 At least three of the supported CVM models (CVM-S4, CVM-H, and Cencal) have standard query interface. Users can query these models directly, or through the UCVM interface. We want to show that the UCVM interface returns the same material properties, for a given lat/lon/depth(elev) as the native interface for these models. We will show this by selecting a small set of query points for each model, building the models, querying them through their native interfaces, then querying them through the UCVM interface.
 
 We have selected five test points in southern California, and five in Northern California. We will query these at the following depths (0,100,200,500,1k,5k,10k,25k,50k,100k). One point is overlapping, where CVM-S, CVM-H, and Cencal all provide material properties for a point.
+
+We query ucvm by depth for each point, so it returns its DEM-based elevation. We round down the elevation to the nearest meter, so our elevation query is not above the expected elevation for the point. If we query above the land, we expect the model to return no material, or undefined, material properties for the point.
 
 Selected California points include:
 <pre>
@@ -68,11 +66,11 @@ Southern California Points
 -112.0749	33.4494	 330.6   Phoenix, AZ	        5. Point outside the define region.
 
 Northern California Points
--122.40005	37.784	8.5    Moscone Center	       1. Inside the high resolution etree
--121.2901	37.957	4.3    Stockton	               2. Inside the low resolution etree
--119.7785	36.3121	71.0   Lemoore, CA	       3. Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
--123.0484	41.0006	2697.1  Thompson Peak	        4. Point at elevation above 2000m.
--122.3113	41.3144	1099.3  Mt. Shasta Town	        5. Point outside the two defined regions.
+-122.40005	37.784	8.0    Moscone Center	       1. Inside the high resolution etree
+-121.2901	37.957	4.0    Stockton	               2. Inside the low resolution etree
+-119.7785	36.3121	70.0   Lemoore, CA	       3. Point in region that overlaps all cvm-s4, cvm-h, and low resolution cencal etree.
+-123.0484	41.0006	2697.0  Thompson Peak	        4. Point at elevation above 2000m.
+-122.3113	41.3144	1099.0  Mt. Shasta Town	        5. Point outside the two defined regions.
 			
 Depths
 0,100,200,500,1k,5k,10k,25k,50k,100k
