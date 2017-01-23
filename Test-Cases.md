@@ -1,4 +1,4 @@
-**#Show that querying a model through UCVM returns same material properties as the native CVM interface.**
+#Show that querying a model through UCVM returns same material properties as the native CVM interface.
 
 At least three of the supported CVM models (CVM-S4, CVM-H, and Cencal) have standard query interface. Users can query these models directly, or through the UCVM interface. We want to show that the UCVM interface returns the same material properties, for a given lat/lon/depth(elev) as the native interface for these models. We will show this by selecting a small set of query points for each model, building the models, querying them through their native interfaces, then querying them through the UCVM interface.
 
@@ -127,7 +127,7 @@ Results from UCVM for test points are posted here:
 
 #Compare the vs30 values returned by vs30_query (based on slowness of material properties in model) and vs30 values from ucvm topograhpy and vs30 values (based on vs30 values from wills-wald site types converted to vs30).
 
-**#Show that ucvm_query returns that same values when query by depth and query by elevation.**
+#Show that ucvm_query returns that same values when query by depth and query by elevation.
 CVM-H provides a native query by elevation interface. We have constructed a set of test points in two forms, lat,lon,depth and an equivalanet lat,lon, elevation. Compare results when you call ucvm_query.py, give it query by depth file, and set query by depth, and you call ucvm_query.py, give it query by elevation file, and set query by elevation.
 
 We called CVM-H through ucvm_query by elevation this way:
