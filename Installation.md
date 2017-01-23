@@ -13,19 +13,15 @@ The basic steps to building the application are:
 1. Identify the directories on the installation computer that have sufficient storage for the source directory, the installation directory, and the largefiles collection. Users should also confirm that the installation system has the required compilers (GNU C and Fortran) and Python 2.7 (we recommend anaconda distribution) installed.
 
 2. Check the distribution out from github with:
-
 %git clone https://github.com/SCECCode/UCVMC.git
 
 3. Move to the UCVMC/largefiles subdirectory, the user will run:
-
 %./get_large_files.py
 
 4. Still in the UCVMC/largefiles subdirectory, the user will run:
-
 %./stage_large_files.py
 
 5. Move back to the UCVM src home directory and run:
-
 %./ucvm_setup.py
 
 6. It will ask you questions about the installation directory, and which models you wish to install. The default installation is to install all the models. The installation script will try to create the specified installation directory. The specified directory does not need to exist.
@@ -35,7 +31,6 @@ The basic steps to building the application are:
 8. Edit your .bash_profile and add LD_libary_path information to it. Edit your python path to include the python utility directory.
 
 9. Move back to the UCVM source home directory and type:
-
 % make check
 
 This will run the unit_tests, acceptance_tests, and additional acceptance test scripts. If all the tests pass, UCVMC is ready to be used on your system.
