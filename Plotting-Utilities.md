@@ -23,7 +23,24 @@ The following command will produce a horizontal plot that will appear on your lo
 
 <pre>
  ./plot_horizontal_slice.py -b 34.0,-118.75 -u 35.0,-117.5 -s 0.1 -e 500 -d vs -a d -c cvmh
+
+
+Using parameters:
+
+lat1 = 34.0
+data_type = vs
+lat2 = 35.0
+color = d
+spacing = 0.1
+cvm_selected = cvmh
+depth = 500
+lon1 = -118.75
+lon2 = -117.5
+
+Retrieving data. Please wait...
 </pre>
+The resulting plot is posted on a SCEC website at:
+[plot_horizontal.py](http://hypocenter.usc.edu/research/ucvm/plots/cvmh_horizontal.png)
 
 ###plot_cross_section.py
 The following command will produce a cross section plot.
