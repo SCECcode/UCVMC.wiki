@@ -16,8 +16,17 @@ Then, once logged into the remote server, you can test your xwindows connection,
 
 If this program runs, on the remote system, and clock is displayed on your local system, you xwindows are working properly and UCVMC plots should be exported correctly. You can close the clock, it is not needed for UCVMC plotting.
 
-Then cd into the installation_dir/utilities subdirectory that contains the python plotting scripts. The following command will produce a cross section plot that will appear on your local screen.
+Then cd into the installation_dir/utilities subdirectory that contains the python plotting scripts. 
 
+###plot_horizontal.py
+The following command will produce a horizontal plot that will appear on your local screen.
+
+<pre>
+ ./plot_horizontal_slice.py -b 34.0,-118.75 -u 35.0,-117.5 -s 0.1 -e 500 -d vs -a d -c cvmh
+</pre>
+
+###plot_cross_section.py
+The following command will produce a cross section plot.
 <pre>
 ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvmh
 </pre>
