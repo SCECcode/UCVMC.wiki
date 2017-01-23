@@ -100,3 +100,30 @@ The following command will produce a cross section plot.
 <pre>
 ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvmh
 </pre>
+
+and
+
+<pre>
+-bash-4.2$ ./plot_cross_section.py -b 34.0,-118.0 -u 35.0,-117.0 -h 100 -v 10 -d vs -c cvms -a d -s 0 -e 500
+Using parameters:
+
+lat1 = 34.0
+data_type = vs
+lat2 = 35.0
+cvm_selected = cvms
+ending_depth = 500
+horizontal_spacing = 100
+color = d
+lon1 = -118.0
+vertical_spacing = 10
+lon2 = -117.0
+starting_depth = 0
+
+Retrieving data. Please wait...
+Traceback (most recent call last):
+  File "./plot_cross_section.py", line 204, in <module>
+    d.plot(data_type)
+  File "/home/scec-00/maechlin/t1/utilities/pycvm/pycvm/cross_section.py", line 201, in plot
+    img = plt.imshow(datapoints, cmap=colormap, norm=norm)
+UnboundLocalError: local variable 'colormap' referenced before assignment
+</pre>
