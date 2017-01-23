@@ -39,7 +39,7 @@ lon2 = -117.5
 Retrieving data. Please wait...
 </pre>
 The resulting plot is posted on a SCEC website at:
-[plot_horizontal.py](http://hypocenter.usc.edu/research/ucvm/plots/cvmh_horizontal.png)
+[plot_horizontal.py](http://hypocenter.usc.edu/research/ucvm/plots/cvmh_horiz_500m_map.png)
 
 ###plot_vs30_map.py
 <pre>
