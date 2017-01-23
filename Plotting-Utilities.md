@@ -22,15 +22,14 @@ Then cd into the installation_dir/utilities subdirectory that contains the pytho
 The following command will produce a horizontal plot that will appear on your local screen.
 
 <pre>
- ./plot_horizontal_slice.py -b 34.0,-118.75 -u 35.0,-117.5 -s 0.1 -e 500 -d vs -a d -c cvmh
-
+ ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a s -c cvmh
 
 Using parameters:
 
-lat1 = 34.0
+lat1 = 33.5
 data_type = vs
-lat2 = 35.0
-color = d
+lat2 = 34.5
+color = s
 spacing = 0.1
 cvm_selected = cvmh
 depth = 500
