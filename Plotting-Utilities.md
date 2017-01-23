@@ -42,6 +42,24 @@ Retrieving data. Please wait...
 The resulting plot is posted on a SCEC website at:
 [plot_horizontal.py](http://hypocenter.usc.edu/research/ucvm/plots/cvmh_horizontal.png)
 
+###plot_vs30_map.py
+<pre>
+./plot_vs30_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -a s -c cvmh
+
+Using parameters:
+
+lat1 = 33.5
+lat2 = 34.5
+color = s
+spacing = 0.1
+cvm_selected = cvmh
+lon1 = -118.75
+lon2 = -117.5
+</pre>
+
+The resulting plot is posted on a SCEC website at:
+[plot_vs30_map.py example result](http://hypocenter.usc.edu/research/ucvm/plots/cvmh_vs30_map.png)
+
 ###plot_cross_section.py
 The following command will produce a cross section plot.
 <pre>
