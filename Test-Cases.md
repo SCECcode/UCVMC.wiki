@@ -1,3 +1,30 @@
+#Show the cvmh 1D background model flag in ucvm.conf has effect
+The user can specify a CVM-H configuration flag that enables or disables use of a 1D background model. We run ucvm_query twice, for a point outside the cvm-h region, and show that the flag takes effect. The default CVM-H flag is not to use a 1D background model.
+
+We called ucvm_query this way:
+<pre>
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh -c gd < ./tests/inputs/ucvm_socal_test_pts.txt > ucvm_cvmh_depth_1dtrue_results.txt
+</pre>
+
+We ran this query without 1D bkg by setting conf/ucvm.conf file flag this way:
+<pre>
+cvmh_param=USE_1D_BKG,False
+#cvmh_param=USE_1D_BKG,True
+cvmh_param=USE_GTL,False
+#cvmh_param=USE_GTL,True
+</pre>
+
+We ran this query with 1D bkg by setting conf/ucvm.conf file flag this way:
+<pre>
+#cvmh_param=USE_1D_BKG,False
+cvmh_param=USE_1D_BKG,True
+cvmh_param=USE_GTL,False
+#cvmh_param=USE_GTL,True
+</pre>
+
+We posted the results on a SCEC Website at:
+[Test results for cvm-h 1d background model flag](http://hypocenter.usc.edu/research/ucvmc/cvmh_1d_bkg_flag)
+
 #Show that querying a model through UCVM returns same material properties as the native CVM interface.
 
 At least three of the supported CVM models (CVM-S4, CVM-H, and Cencal) have standard query interface. Users can query these models directly, or through the UCVM interface. We want to show that the UCVM interface returns the same material properties, for a given lat/lon/depth(elev) as the native interface for these models. We will show this by selecting a small set of query points for each model, building the models, querying them through their native interfaces, then querying them through the UCVM interface.
@@ -142,20 +169,4 @@ We called CVM-H through ucvm_query by depth this way:
 
 We posted the resulting material properties file on a SCEC Website at:
 
-#Show the cvmh 1D background model flag in ucvm.conf has effect
-The user can specify a CVM-H configuration flag that enables or disables use of a 1D background model. We run ucvm_query twice, for a point outside the cvm-h region, and show that the flag takes effect. The default CVM-H flag is not to use a 1D background model.
 
-We called ucvm_query this way:
-<pre>
-./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh -c gd < ./tests/inputs/ucvm_socal_test_pts.txt > ucvm_cvmh_depth_1dtrue_results.txt
-</pre>
-
-We edited the conf/ucvm.conf file flag this way:
-<pre>
-#cvmh_param=USE_1D_BKG,False
-cvmh_param=USE_1D_BKG,True
-cvmh_param=USE_GTL,False
-#cvmh_param=USE_GTL,True
-</pre>
-
-We posted the results on a SCEC Website at:
