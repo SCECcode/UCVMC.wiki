@@ -1,5 +1,5 @@
 #Show the cvmh GTL model flag in ucvm.conf has effect
-The user can specify whether a geotechnical layer, based on Ely Vs30 technique is added to the top 300M of the cvm-h model, by editing a flag in the ucvm.conf file.
+The user can specify whether a geotechnical layer, based on Ely Vs30 technique is added to the top 300M of the cvm-h model, by editing a flag in the ucvm.conf file. We expect that Vs values in the top 300m will be lower for sites when the USE_GTL flag is set to true.
 We called ucvm_query this way:
 <pre>
 ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh -c gd < ./tests/inputs/ucvm_socal_test_pts.txt > ucvm_cvmh_depth_usegtl_false_results.txt
@@ -25,7 +25,7 @@ We posted the results on a SCEC Website at:
 [Test results for cvm-h USE_GTL model flag](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag)
 
 #Show the cvmh 1D background model flag in ucvm.conf has effect
-The user can specify a CVM-H configuration flag that enables or disables use of a 1D background model. We run ucvm_query twice, for a point outside the cvm-h region, and show that the flag takes effect. The default CVM-H flag is not to use a 1D background model.
+The user can specify a CVM-H configuration flag that enables or disables use of a 1D background model. We run ucvm_query twice, for a point outside the cvm-h region, and show that the flag takes effect. The default CVM-H flag is not to use a 1D background model. We expect ucvm to return material properties for regions outside of the CVM-H region when the 1D background model is true.
 
 We called ucvm_query this way:
 <pre>
