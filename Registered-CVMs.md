@@ -70,6 +70,7 @@ https://scec.usc.edu/scecpedia/BBP_1D_LA_Basin_Model
 
 # CVM-H v15.1
 This is the most recent version of a southern California velocity model developed by the Harvard structural geology group.
+
 More information about the CVM-H velocity model is available on a SCEC Website:
 [SCEC Community Velocity Model - Harvard Website](https://scec.usc.edu/scecpedia/CVM-H)
 
@@ -77,6 +78,9 @@ More information about the CVM-H velocity model is available on a SCEC Website:
 This is the latest (and last) version of the rule-based SCEC southern California velocity model. SCEC produced several iteration of this model from about 1995-2004. The later version are considered improvements on earlier models, so this replaces earlier version.
 
 This models provides two high resolution regions, and a geotechnical layer, with low Vs values in the Los Angeles region and in the Salton Sea area.
+
+More information about the SCEC CVM-S4 is available on a SCEC Website at:
+[SCEC CVM-S4 Website](http://scec.usc.edu/scecpedia/CVM-S4)
 
 # CVM-S4.26
 This is a tomography improved model of the CVM-S4 model. The tomography was performed on a 500m x 500m x 500m resolution mesh for the full region. The results are delivered on this fairly low resolution mesh, with linear interpolation used to determine material properties between mesh points. The tomography used a minimum Vs value for the region at about 900m/s, so this model does not deliver any low (or realistic) Vs values.
