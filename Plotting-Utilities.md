@@ -76,6 +76,9 @@ lon1 = -118.75
 lon2 = -117.5
 </pre>
 
+The resulting plot is posted on a SCEC website at:
+[plot_z10_map.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms_z10_map.png)
+
 ###plot_z25_map.py
 The following command will produce a z25 map, that shows depth to Vs2500m/s.
 <pre>
@@ -91,7 +94,6 @@ lon2 = -117.5
 </pre>
 The resulting plot is posted on a SCEC website at:
 [plot_z25_map.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms_z25_map.png)
-
 
 ###plot_cross_section.py
 The following command will produce a cross section plot.
