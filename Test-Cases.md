@@ -1,4 +1,4 @@
-* Show that querying a model through UCVM returns same material properties as the native CVM interface.
+# Show that querying a model through UCVM returns same material properties as the native CVM interface.
 
 At least three of the supported CVM models (CVM-S4, CVM-H, and Cencal) have standard query interface. Users can query these models directly, or through the UCVM interface. We want to show that the UCVM interface returns the same material properties, for a given lat/lon/depth(elev) as the native interface for these models. We will show this by selecting a small set of query points for each model, building the models, querying them through their native interfaces, then querying them through the UCVM interface.
 
@@ -28,10 +28,10 @@ Depths
 </pre>
 A KML file showing coverage regions is posted here. [KML File with CVM coverage regions and test points.](http://hypocenter.usc.edu/research/ucvmc/UCVMC_Coverage_Region_v2.kml)
 
-## Converting Test Points to Elevation Query
+* Converting Test Points to Elevation Query
 Two native models interface (CVM-H and cencal) input query points at lon,lat,elev. We create these models by querying UCVMC for the points, using query by depth. For each point, UCVMC returns an elevation value from its DEM. We then convert our query depth to elevation for these points, and use the converted values to query the CVM-H and Cencal models by elevation.
 
-## Retrieving Values from cencal
+* Retrieving Values from cencal
 We built an executable in the UCVMC/work/model/cencal/examples/query/c to query the cencal models natively.
 <pre>
 -bash-4.2$ ./cencalvmcquery
@@ -62,10 +62,10 @@ We called ucvmc with elevation-based input points like this:
 Results are posted here:
 [UCVM_Cencal_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cencal)
 
-## Retrieving values from CVM-H
+* Retrieving values from CVM-H
 We query the CVM-H using the vx and vx_lite which are found in the installation_directory/model/cvmh1510/bin/. To use these, user must provide a path to the CVM-H data files. This provides only a query by elevation. We use the vx interface. The vx_lite provides some support for adding a GTL.
-<pre>
 
+<pre>
 -bash-4.2$ ./vx -h
      vx6.2 - Copyright M. Peter Suess 2006, A. Plesch 2009
 Harvard University, University of Tuebingen
@@ -89,7 +89,7 @@ We called CVM-H through UCVM this way:
 Results are posted here:
 [UCVM_CVMH_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmh)
 
-## Retrieving values from CVM-S4
+* Retrieving values from CVM-S4
 We query the CVM-S model using the cvms_bin which is found in the installation_directory/model/cvms/src/cvms_bin. This provide only a query by depth. The format for the cvms native interface is different than the ucvm input file format, so we have converted the inputfile to cvms format.
 <pre>
 Two calls to test cvm-s4
@@ -100,11 +100,10 @@ Two calls to test cvm-s4
 Results are posted here:
 [UCVM_CVMS4_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvms4)
 
-
-## Retrieving values from CVM-S4.26 (aka cvms5)
+* Retrieving values from CVM-S4.26 (aka cvms5)
 The CVM-S4.26 model was provided as data files, without its own query interface. UCVM provides a query interface for this model, that includes interpolation for points between the meshes points on which the tomography models is defined.
 
-## Retrieving values from CVM-S4.26.M01 (aka cvmsi)
+* Retrieving values from CVM-S4.26.M01 (aka cvmsi)
 A native interface CVM-S4.26.M01 is provided in cvms426/bin. We use the 
 <pre>
 Two calls to test cvms4.26.M01
@@ -115,7 +114,7 @@ Two calls to test cvms4.26.M01
 Results from UCVM for test points are posted here:
 [UCVM_CVMSI_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmsi)
 
-* Show that the CVM-H USE_GTL model flag in ucvm.conf has effect
+# Show that the CVM-H USE_GTL model flag in ucvm.conf has effect
 The user can specify whether a geotechnical layer, based on Ely Vs30 technique is added to the top 300M of the cvm-h model, by editing a flag in the ucvm.conf file. We expect that Vs values in the top 300m will be lower for sites when the USE_GTL flag is set to true.
 We called ucvm_query this way:
 <pre>
@@ -125,23 +124,19 @@ We called ucvm_query this way:
 We ran this query without 1D bkg by setting conf/ucvm.conf file flag this way:
 <pre>
 cvmh_param=USE_1D_BKG,False
-#cvmh_param=USE_1D_BKG,True
 cvmh_param=USE_GTL,False
-#cvmh_param=USE_GTL,True
 </pre>
 
 We ran this query with 1D bkg by setting conf/ucvm.conf file flag this way:
 <pre>
 cvmh_param=USE_1D_BKG,False
-#cvmh_param=USE_1D_BKG,True
-#cvmh_param=USE_GTL,False
 cvmh_param=USE_GTL,True
 </pre>
 
 We posted the results on a SCEC Website at:
 [Test results for cvm-h USE_GTL model flag](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag)
 
-* Show that the CVM-H USE_1D background model flag in ucvm.conf has effect
+# Show that the CVM-H USE_1D background model flag in ucvm.conf has effect
 The user can specify a CVM-H configuration flag that enables or disables use of a 1D background model. We run ucvm_query twice, for a point outside the cvm-h region, and show that the flag takes effect. The default CVM-H flag is not to use a 1D background model. We expect ucvm to return material properties for regions outside of the CVM-H region when the 1D background model is true.
 
 We called ucvm_query this way:
@@ -164,7 +159,7 @@ cvmh_param=USE_GTL,False
 We posted the results on a SCEC Website at:
 [Test results for cvm-h 1d background model flag](http://hypocenter.usc.edu/research/ucvmc/cvmh_1d_bkg_flag)
 
-* Show that ucvm_query returns that same values when query by depth and query by elevation.
+# Show that ucvm_query returns that same values when query by depth and query by elevation.
 CVM-H provides a native query by elevation interface. We have constructed a set of test points in two forms, lat,lon,depth and an equivalanet lat,lon, elevation. Compare results when you call ucvm_query.py, give it query by depth file, and set query by depth, and you call ucvm_query.py, give it query by elevation file, and set query by elevation.
 
 We called CVM-H through ucvm_query by elevation this way:
@@ -180,12 +175,12 @@ We called CVM-H through ucvm_query by depth this way:
 We posted the resulting material properties file on a SCEC Website at:
 [Compare UCVM/CVM-H Query by Elevation and Query by Depth](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmh_ge_gd)
 
-* Show that each UCVM model returns values within its defined geographical region.
+# Show that each UCVM model returns values within its defined geographical region.
 
-* Show that topography and vs30 values are defined in California area, and are not defined outside that region.
+# Show that topography and vs30 values are defined in California area, and are not defined outside that region.
 
-* Show the effects of model tiling.
+# Show the effects of model tiling.
 
-* Show that cvm-s4.26 configuration file flag defaults to no GTL.
+# Show that cvm-s4.26 configuration file flag defaults to no GTL.
 
-* Compare the vs30 values returned by vs30_query (based on slowness of material properties in model) and vs30 values from ucvm topograhpy and vs30 values (based on vs30 values from wills-wald site types converted to vs30).
+# Compare the vs30 values returned by vs30_query (based on slowness of material properties in model) and vs30 values from ucvm topograhpy and vs30 values (based on vs30 values from wills-wald site types converted to vs30).
