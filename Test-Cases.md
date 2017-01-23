@@ -121,20 +121,20 @@ We called ucvm_query this way:
 ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh -c gd < ./tests/inputs/ucvm_socal_test_pts.txt > ucvm_cvmh_depth_usegtl_false_results.txt
 </pre>
 
-We ran this query without 1D bkg by setting conf/ucvm.conf file flag this way:
+We ran this query without USE_GTL by setting conf/ucvm.conf file flag this way:
 <pre>
 cvmh_param=USE_1D_BKG,False
 cvmh_param=USE_GTL,False
 </pre>
 
-We ran this query with 1D bkg by setting conf/ucvm.conf file flag this way:
+We ran this query with USE_GTL by setting conf/ucvm.conf file flag this way:
 <pre>
 cvmh_param=USE_1D_BKG,False
 cvmh_param=USE_GTL,True
 </pre>
 
 We posted the results on a SCEC Website at:
-[Test results for cvm-h USE_GTL model flag](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag)
+[Test results for CVM-H USE_GTL model flag](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag)
 
 # Show that the CVM-H USE_1D background model flag in ucvm.conf has effect
 The user can specify a CVM-H configuration flag that enables or disables use of a 1D background model. We run ucvm_query twice, for a point outside the cvm-h region, and show that the flag takes effect. The default CVM-H flag is not to use a 1D background model. We expect ucvm to return material properties for regions outside of the CVM-H region when the 1D background model is true.
@@ -157,7 +157,7 @@ cvmh_param=USE_GTL,False
 </pre>
 
 We posted the results on a SCEC Website at:
-[Test results for cvm-h 1d background model flag](http://hypocenter.usc.edu/research/ucvmc/cvmh_1d_bkg_flag)
+[Test results for CVM-H 1d background model flag](http://hypocenter.usc.edu/research/ucvmc/cvmh_1d_bkg_flag)
 
 # Show that ucvm_query returns that same values when query by depth and query by elevation.
 CVM-H provides a native query by elevation interface. We have constructed a set of test points in two forms, lat,lon,depth and an equivalanet lat,lon, elevation. Compare results when you call ucvm_query.py, give it query by depth file, and set query by depth, and you call ucvm_query.py, give it query by elevation file, and set query by elevation.
