@@ -59,6 +59,23 @@ lon2 = -117.5
 The resulting plot is posted on a SCEC website at:
 [plot_vs30_map.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_vs30_map.png)
 
+###plot_z25_map.py
+The following command will produce a z25 map. This is a map showing depth to Vs2500m/s.
+<pre>
+-bash-4.2$ ./plot_z25_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -c cvms
+Using parameters:
+
+lat1 = 33.5
+lat2 = 34.5
+cvm_selected = cvms
+spacing = 0.1
+lon1 = -118.75
+lon2 = -117.5
+</pre>
+The resulting plot is posted on a SCEC website at:
+[plot_z25_map.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms_z25_map.png)
+
+
 ###plot_cross_section.py
 The following command will produce a cross section plot.
 <pre>
