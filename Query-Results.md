@@ -1,4 +1,4 @@
-ucvm_query is the basic interface to all registered CVM in UCVM. This program returns a long string of values for each point. The meaning of each column is discussed below:
+ucvm_query is the basic interface to all registered CVMs in UCVM. This program returns a long string of values for each point. The meaning of each column is discussed below:
 <pre>
 Output format is:
         lon lat Z elevation vs30_from_Map cvm_name cvm_vp(m/s) cvm_vs(m/s) cvm_rho(kg/m3) gtl_name gtl_vp gtl_vs gtl_rho combining_algorithm_name combined_vp combined_vs combined_rho
