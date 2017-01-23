@@ -24,7 +24,7 @@ The basic steps to building the application are:
 
 6. It will ask you questions about the installation directory, and which models you wish to install. Default installation is to install all the models. The installation script will try to create the specified installation directory, so the specified directory does not need to exist.
 
-7. The automake tools will run, build the system, and install it in the installation directory. 
+7. The automake tools will run, build the system, and install it in the installation directory. The config, make, install process takes about 10 minutes.
 
 8. Edit your .bash_profile and add LD_libary_path information to it. Edit your python path to include the python utility directory.
 
@@ -46,4 +46,4 @@ yes
 8. in ucvm src home directory
 ./ucvm_setup.py < install_inputs.txt &> install_results.log &
 
-9. Wait for a good result. The build process will take 10 minutes on a recent laptop level system.
+9. The automake, configure, install process takes about 10 minutes on a recent laptop level system.
