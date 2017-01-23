@@ -70,6 +70,8 @@ https://scec.usc.edu/scecpedia/BBP_1D_LA_Basin_Model
 
 # CVM-H v15.1
 This is the most recent version of a southern California velocity model developed by the Harvard structural geology group.
+More information about the CVM-H velocity model is available on a SCEC Website:
+[SCEC Community Velocity Model - Harvard Website](https://scec.usc.edu/scecpedia/CVM-H)
 
 # CVM-S4
 This is the latest (and last) version of the rule-based SCEC southern California velocity model. SCEC produced several iteration of this model from about 1995-2004. The later version are considered improvements on earlier models, so this replaces earlier version.
