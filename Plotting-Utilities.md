@@ -42,6 +42,8 @@ The resulting plot is posted on a SCEC website at:
 [plot_horizontal.py](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_horiz_500m_map.png)
 
 ###plot_vs30_map.py
+The following command will produce a plot showing Vs30 values across the region, based on vs30 calculation using the underlying model, rather than the topography and Vs30map provided by UCVM for calculating the GTL values.
+
 <pre>
 ./plot_vs30_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -a s -c cvmh
 
@@ -59,8 +61,23 @@ lon2 = -117.5
 The resulting plot is posted on a SCEC website at:
 [plot_vs30_map.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_vs30_map.png)
 
+###plot_z10_map.py
+
+The following command will produce a z10 map, that shows depth to Vs1000m/s.
+<pre>
+-bash-4.2$ ./plot_z10_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -c cvms
+Using parameters:
+
+lat1 = 33.5
+lat2 = 34.5
+cvm_selected = cvms
+spacing = 0.1
+lon1 = -118.75
+lon2 = -117.5
+</pre>
+
 ###plot_z25_map.py
-The following command will produce a z25 map. This is a map showing depth to Vs2500m/s.
+The following command will produce a z25 map, that shows depth to Vs2500m/s.
 <pre>
 -bash-4.2$ ./plot_z25_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -c cvms
 Using parameters:
