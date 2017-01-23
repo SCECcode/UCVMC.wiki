@@ -1,0 +1,22 @@
+UCVMC distribution contains a number of plotting utilities. These can be run using user input prompts, or they can use command line parameter to specify the CVM information to be plotted. In most cases, these routines write to an XWindow. The following examples may help use these routines.
+
+## ssh into remote system using xwindows
+Unless you are logged into a terminal on a Linux system where UCVMC is installed, you may need to ssh into the UCVM server and export the Xwindows to your local display. As one example, I can ssh from my Mac into a linux server with the following command. I need to have a xwindows client installed on my local Mac. The program I used on a Mac running Sierra is XQuartz. On the local laptop you may need to Comment out any export DISPLAY commands in your .bash_profile. You may also need to grant permission to startup xwindows on your local system by typing:
+
+%xhost +
+
+Then, ssh into the UCVM server, with this command:
+
+%ssh -X maechlin@hpc.usc.edu
+
+Then, once logged into the remote server, you can test your xwindows connection, by exporting a simple Xwindow application. On most linux systems, you can type:
+
+% xclock
+
+If this program runs, on the remote system, and clock is displayed on your local system, you xwindows are working properly and UCVMC plots should be exported correctly. You can close the clock, it is not needed for UCVMC plotting.
+
+Then cd into the installation_dir/utilities subdirectory that contains the python plotting scripts. The following command will produce a cross section plot that will appear on your local screen.
+
+<pre>
+./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvmh
+</pre>
