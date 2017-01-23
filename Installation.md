@@ -11,7 +11,7 @@ The basic steps to building the application are:
 1. Identify the file systems with sufficient storage for source directory, installation directory, and the largefiles collection, and confirm that the required compilers (GNU C and Fortran) and python (recommend anaconda distribution) are installed.
 
 2. Check the distribution out from github with:
-%git clone https://github.com/SCECCode/UCVMC.git
+``%git clone https://github.com/SCECCode/UCVMC.git
 
 3. Move to the UCVMC/largefiles subdirectory, the user will run:
 %./get_large_files.py
