@@ -194,11 +194,19 @@ We posted the resulting material properties file on a SCEC Website at:
 ### Show that SCEC 1D model returns interpolated values by default
 We show this using a cross section plot, specifying the 1D model, for depths from 0-10km. We expect that the material properties will vary gradually between layers, showing interpolation. We use the following cross_section.py command to create the plots.
 
+<pre>
+./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c 1d
+</pre>
+
 We posted the results on a SCEC Website at:
 [Test results for 1D default](http://hypocenter.usc.edu/research/ucvmc/1d_default_flag.png)
 
 ### Show the the BBP 1D model returns interpolated values by default
 We show this using a cross section plot, specifying the 1D model, for depths from 0-10km. We expect that the material properties will vary gradually between layers, showing interpolation. We use the following cross_section.py command to create the plots.
 
+<pre>
+./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c bbp1d
+
+</pre>
 We posted the results on a SCEC Website at:
 [Test results for BBP 1D default](http://hypocenter.usc.edu/research/ucvmc/BBP1d_default_flag.png)
