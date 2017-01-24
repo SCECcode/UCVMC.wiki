@@ -1,17 +1,18 @@
 ###Required Software Stack
 UCVMC is developed for computers that use recent Linux distributions. It uses GNU automake, C and Fortran compilers, and Python 2.7. It is possible that UCVM will build and run on other computers, but we currently support only Linux distributions with specific compiler and software versions. The target computing environment is the USC HPC system.
 
-The Reference computing environment is the USC HPC system.
-*Centos 5.6
-*gnu C, gfortran 4.5
-*Python 2.7
-*Anaconda Python packages
-*Git client
-*vi or emacs
+We define a reference target computing environment. We use the reference environment for development and testing. This is the supported computing environment. The software may work in other environments, but the reference environment is the supported environment. This environment matches the USC HPC cluster computing environment.
+* Centos 5.6
+* gnu C, 
+* gfortran 4.5
+* Python 2.7
+* Anaconda Python packages
+* Git client
+* vi or emacs
 
-Parallel UCVM Build Adds:
-*MPI
-*MPICH
+To build the parallel UCVMC binaries, the following libraries are needed:
+* MPI
+* MPICH
 
 ###Standard UCVMC installation requires the following considerations:
 
