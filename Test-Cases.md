@@ -187,11 +187,13 @@ We show this using a cross section plot, specifying the 1D model, for depths fro
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m 1d < 1d_pts.txt > 1d_res.txt
 Using Geo Depth coordinates as default mode.
-
 </pre>
 
-We posted the results on a SCEC Website at:
+We posted the test points input file on a SCEC Website at:
 [Test results for 1D default](http://hypocenter.usc.edu/research/ucvmc/1d_models/1d_pts.txt)
+
+We posted the results on a SCEC Website at:
+[Test results for 1D default](http://hypocenter.usc.edu/research/ucvmc/1d_models/1d_res.txt)
 
 <pre>
 -bash-4.2$ ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 11000 -h 500 -v 50 -d vs -a s -c 1d
