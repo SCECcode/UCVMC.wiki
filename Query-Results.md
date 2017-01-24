@@ -1,3 +1,4 @@
+### Command Line Query Program - ucvm_query
 ucvm_query is the basic interface to all registered CVMs in UCVM. This program returns a long string of values for each point. The meaning of each column is discussed below:
 <pre>
 Output format is:
@@ -24,3 +25,29 @@ Col 14: combined_vp - Returned Vp based on base model and GTL
 Col 15: combined_vs - Returned Vs based on base model and GTL
 Col 16: combined_rho - Returned rho based on base model and GTL
 </pre>
+
+### Example ucvm_query results
+User can run an example query using a set of test lat,lons in a file in the installation_directory/tests/test_latlons.txt
+This file contains the following lines:
+<pre>
+-bash-4.2$ more tests/test_latlons.txt
+-118.0 34.0 0.0
+-118.0 34.0 50.0
+-118.0 34.0 100.0
+-118.0 34.0 500.0
+-118.0 34.0 1000.0
+</pre>
+
+This file contains depth values, so the query will use the default query by depth setting. Since this uses the default query by depth, it is not necessary to specify query by depth on the command line.
+
+Move to the UCVMC installation directory. Then type the following command:
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/test_latlons.txt
+Using Geo Depth coordinates as default mode.
+ -118.0000    34.0000      0.000    280.896    390.000       cvms    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
+ -118.0000    34.0000     50.000    280.896    390.000       cvms   1669.540    548.000   2128.620       none      0.000      0.000      0.000      crust   1669.540    548.000   2128.620
+ -118.0000    34.0000    100.000    280.896    390.000       cvms   1683.174    603.470   2130.773       none      0.000      0.000      0.000      crust   1683.174    603.470   2130.773
+ -118.0000    34.0000    500.000    280.896    390.000       cvms   3097.562   1656.495   2354.105       none      0.000      0.000      0.000      crust   3097.562   1656.495   2354.105
+ -118.0000    34.0000   1000.000    280.896    390.000       cvms   3660.809   2056.628   2443.042       none      0.000      0.000      0.000      crust   3660.809   2056.628   2443.042
+</pre>
+
