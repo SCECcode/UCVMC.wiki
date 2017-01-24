@@ -192,5 +192,13 @@ We posted the resulting material properties file on a SCEC Website at:
 ### Compare the vs30 values returned by vs30_query (based on slowness of material properties in model) and vs30 values from ucvm topograhpy and vs30 values (based on vs30 values from wills-wald site types converted to vs30).
 
 ### Show that SCEC 1D model returns interpolated values by default
+We show this using a cross section plot, specifying the 1D model, for depths from 0-10km. We expect that the material properties will vary gradually between layers, showing interpolation. We use the following cross_section.py command to create the plots.
 
-## Show the the BBP 1D model returns interpolated values by default
+We posted the results on a SCEC Website at:
+[Test results for 1D default](http://hypocenter.usc.edu/research/ucvmc/1d_default_flag.png)
+
+### Show the the BBP 1D model returns interpolated values by default
+We show this using a cross section plot, specifying the 1D model, for depths from 0-10km. We expect that the material properties will vary gradually between layers, showing interpolation. We use the following cross_section.py command to create the plots.
+
+We posted the results on a SCEC Website at:
+[Test results for BBP 1D default](http://hypocenter.usc.edu/research/ucvmc/BBP1d_default_flag.png)
