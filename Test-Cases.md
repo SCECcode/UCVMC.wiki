@@ -182,10 +182,25 @@ We posted the resulting material properties file on a SCEC Website at:
 [Compare UCVM/CVM-H Query by Elevation and Query by Depth](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmh_ge_gd)
 
 ### Show that SCEC 1D model returns interpolated values by default
-We show this using a cross section plot, specifying the 1D model, for depths from 0-10km. We expect that the material properties will vary gradually between layers, showing interpolation. We use the following cross_section.py command to create the plots.
+We show this using a cross section plot, specifying the 1D model, for depths from 0-10km. We expect that the material properties will vary gradually between layers, showing interpolation. We use the following cross_section.py command to create the plots. This model has several layers between 0-10km, so the plot should show smooth values between each defined layer. We also use the smooth colormap scheme so the color scale is not discretized.
 
 <pre>
-./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c 1d
+-bash-4.2$ ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 11000 -h 500 -v 50 -d vs -a s -c 1d
+Using parameters:
+
+starting_depth = 0
+data_type = vs
+ending_depth = 11000
+vertical_spacing = 50
+lat2 = 34.0
+horizontal_spacing = 500
+color = d
+lon1 = -118.75
+lat1 = 34.0
+cvm_selected = 1d
+lon2 = -117.5
+
+Retrieving data. Please wait...
 </pre>
 
 We posted the results on a SCEC Website at:
@@ -195,7 +210,22 @@ We posted the results on a SCEC Website at:
 We show this using a cross section plot, specifying the 1D model, for depths from 0-10km. We expect that the material properties will vary gradually between layers, showing interpolation. We use the following cross_section.py command to create the plots.
 
 <pre>
-./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c bbp1d
+-bash-4.2$ ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 11000 -h 500 -v 50 -d vs -a d -c 1d
+Using parameters:
+
+starting_depth = 0
+data_type = vs
+ending_depth = 11000
+vertical_spacing = 50
+lat2 = 34.0
+horizontal_spacing = 500
+color = d
+lon1 = -118.75
+lat1 = 34.0
+cvm_selected = 1d
+lon2 = -117.5
+
+Retrieving data. Please wait...
 
 </pre>
 We posted the results on a SCEC Website at:
