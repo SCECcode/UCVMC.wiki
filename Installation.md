@@ -55,7 +55,7 @@ This will run the unit_tests, acceptance_tests, and additional acceptance test s
 If you are performing repeated installations, you may want to put the required inputs into a file and run the installation as a script, something like the following:
  
 7. Create install_inputs.txt containing these lines:
-/home/scec-00/maechlin/ucvm17
+/home/scec-00/username/ucvm17
 yes
 yes
 yes
