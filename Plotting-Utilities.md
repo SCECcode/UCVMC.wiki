@@ -5,6 +5,8 @@ Current UCVMC plotting scripts combine several function into specialized plottin
 
 Since the plotting scripts call the velocity models for each point, the script can take time to run. If you specify a highly detailed plot, the script can take several minutes before it produces an image. It is often worthwhile to plot a lower resolution version of the desired image, confirm that the plot looks right, then specify a high resolution version, because high resolution version can take a long time to run.
 
+Examples of how the scripts can be called to produce plots are shown below. In each case, the scripts were after UCVMC was installed, and all the tests invoked by the "make check" passed. In each case, the scripts were called from the installation_dir/scripts directory.
+
 ### Exporting X-windows to client computer
 If you are running UCVM on a remote system, the plotting scripts will try to return the image to your computer using Xwindows. For you to see the resulting plots, you need to enable your computer to accept incoming Xwindows displays. The following steps may help you run the plotting scripts on remote computers.
 
