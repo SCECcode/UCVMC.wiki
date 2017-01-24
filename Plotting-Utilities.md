@@ -59,7 +59,7 @@ lon2 = -117
 Retrieving data. Please wait...
 </pre>
 The resulting plot is posted on a SCEC website at:
-[plot_horizontal_slice.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvm4_slice_1000m.png)
+[plot_horizontal_slice.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms4_slice_1000m.png)
 
 ###plot_vs30_map.py
 The following command will produce a plot showing Vs30 values across the region, based on vs30 calculation using the underlying model, rather than the topography and Vs30map provided by UCVM for calculating the GTL values.
