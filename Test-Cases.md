@@ -190,3 +190,7 @@ We posted the resulting material properties file on a SCEC Website at:
 ### Show that cvm-s4.26 configuration file flag defaults to no GTL.
 
 ### Compare the vs30 values returned by vs30_query (based on slowness of material properties in model) and vs30 values from ucvm topograhpy and vs30 values (based on vs30 values from wills-wald site types converted to vs30).
+
+### Show that SCEC 1D model returns interpolated values by default
+
+## Show the the BBP 1D model returns interpolated values by default
