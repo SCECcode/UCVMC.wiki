@@ -41,6 +41,26 @@ Retrieving data. Please wait...
 The resulting plot is posted on a SCEC website at:
 [plot_horizontal.py](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_horiz_500m_map.png)
 
+The following command will produce a horizontal slice from cvms-4
+<pre>
+-bash-4.2$ ./plot_horizontal_slice.py -b 34,-118 -u 35,-117 -s 0.01 -e 1000 -d vs -c cvms -a d
+Using parameters:
+
+lat1 = 34
+data_type = vs
+lat2 = 35
+cvm_selected = cvms
+spacing = 0.01
+color = d
+depth = 1000
+lon1 = -118
+lon2 = -117
+
+Retrieving data. Please wait...
+</pre>
+The resulting plot is posted on a SCEC website at:
+[plot_horizontal_slice.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvm4_slice_1000m.png)
+
 ###plot_vs30_map.py
 The following command will produce a plot showing Vs30 values across the region, based on vs30 calculation using the underlying model, rather than the topography and Vs30map provided by UCVM for calculating the GTL values.
 
