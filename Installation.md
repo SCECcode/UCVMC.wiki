@@ -49,3 +49,13 @@ yes
 ./ucvm_setup.py < install_inputs.txt &> install_results.log &
 
 9. The automake, configure, install process takes about 10 minutes on a recent laptop level system.
+
+### Setting Required Environment Variables
+<pre>
+LD_LIBRARY_PATH=/home/scec-00/username/t1/lib/euclid3/lib:$LD_LIBRARY_PATH
+LD_LIBRARY_PATH=/home/scec-00/username/t1/lib/proj-4/lib:$LD_LIBRARY_PATH
+LD_LIBRARY_PATH=/home/scec-00/username/t1/model/cvms426/lib:$LD_LIBRARY_PATH
+LD_LIBRARY_PATH=/home/scec-00/username/t1/model/cencal/lib:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH
+
+</pre>
