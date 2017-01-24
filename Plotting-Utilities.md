@@ -3,7 +3,11 @@ UCVMC distribution contains a number of plotting utilities. These can be run usi
 ### Plotting Tools Overview
 Current UCVMC plotting scripts combine several function into specialized plotting scripts. The user defines a region of interest, usually by defining the bottom point (southern and eastern most) lat,lon and then an upper point (the northern, and most eastern point), and resolution information. Then the plotting scripts discritized the region, determined a collectionon of lat,lons, depths to query the model. Then for each geographical point, it queries the selected model through UCVM, and collects the returned values. It then calls a matplotlib script to display the plots. The colors in the plots show how some velocity model parameter such as Vp, Vs, or rho varies throughout the region.
 
+Since the plotting scripts call the velocity models for each point, the script can take time to run. If you specify a highly detailed plot, the script can take several minutes before it produces an image. It is often worthwhile to plot a lower resolution version of the desired image, confirm that the plot looks right, then specify a high resolution version, because high resolution version can take a long time to run.
+
 ### Exporting X-windows to client computer
+If you are running UCVM on a remote system, the plotting scripts will try to return the image to your computer using Xwindows. For you to see the resulting plots, you need to enable your computer to accept incoming Xwindows displays. The following steps may help you run the plotting scripts on remote computers.
+
 First, ssh into the remote UCVM system using xwindows
 
 Unless you are logged into a terminal on a Linux system where UCVMC is installed, you may need to ssh into the UCVM server and export the Xwindows to your local display. As one example, I can ssh from my Mac into a linux server with the following command. I need to have a xwindows client installed on my local Mac. The program I used on a Mac running Sierra is XQuartz. On the local laptop you may need to Comment out any export DISPLAY commands in your .bash_profile. You may also need to grant permission to startup xwindows on your local system by typing:
