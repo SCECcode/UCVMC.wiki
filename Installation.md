@@ -16,9 +16,9 @@ To build the parallel UCVMC binaries, the following libraries are needed:
 
 ###Standard UCVMC installation requires the following considerations:
 
-Installation will require two directories (1) the source directory, and (2) the installation directory. Each of these two directory trees requires about 15GB of storage. While preparing to install UCVMS, users should identify filesystems on their computer that have these amounts of free disk space.
+Installation will require two directories (1) the source directory, and (2) the installation directory. The source directory requires at least 25Gb of storage. The installation directory requires at least 20Gb of storage. While preparing to install UCVMS, users should identify filesystems on their computer that have these amounts of free disk space.
 
-As part of the installation process, users download the UCVMC code from the git repository into the source directory. Once the git distribution has been downloaded, the user will need to retrieve "largefiles" into a largefiles subdirectory in the source directory tree. Once the largefiles have been retrieved, and the user has run the stage_ucvm_files.py script that moves the files into the proper subdirectories for installation, the source directory tree will require about 15GB of storage.
+As part of the installation process, users download the UCVMC code from the git repository into the source directory. Once the git distribution has been downloaded, the user will need to retrieve "largefiles" into a largefiles subdirectory in the source directory tree. Once the largefiles have been retrieved, and the user has run the stage_ucvm_files.py script that moves the files into the proper subdirectories for installation, the source directory tree will require at least 25GB of storage, assuming all standard CVM models are installed.
 
 In general use, once the UCVMC software has been installed, all required files are copied into the installation directory tree and the source directory tree can be deleted. Advanced users that want to modify the UCVMC codebase, or that are building their own customized etrees, will need the source directory tree, in which case, it should not be removed.
 
