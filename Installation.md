@@ -68,11 +68,18 @@ yes
 9. The automake, configure, install process takes about 10 minutes on a recent laptop level system.
 
 ### Setting Required Environment Variables
+Default environment uses a bash shell. Edit the .bash_profile, adding these entries:
 <pre>
+# UCVM Install Cmds
 LD_LIBRARY_PATH=/home/scec-00/username/t1/lib/euclid3/lib:$LD_LIBRARY_PATH
 LD_LIBRARY_PATH=/home/scec-00/username/t1/lib/proj-4/lib:$LD_LIBRARY_PATH
 LD_LIBRARY_PATH=/home/scec-00/username/t1/model/cvms426/lib:$LD_LIBRARY_PATH
 LD_LIBRARY_PATH=/home/scec-00/username/t1/model/cencal/lib:$LD_LIBRARY_PATH
 export LD_LIBRARY_PATH
-
+#
+PYTHONPATH=${PYTHONPATH}:/home/scec-00/username/t3/utilities:/home/scec-00/username/t1/utilities/pycvm
+export PYTHONPATH
 </pre>
+
+Then make the setting take effect by typing:
+%source .bashrc
