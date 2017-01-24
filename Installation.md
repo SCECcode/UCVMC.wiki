@@ -1,3 +1,18 @@
+###Required Software Stack
+UCVMC is developed for computers that use recent Linux distributions. It uses GNU automake, C and Fortran compilers, and Python 2.7. It is possible that UCVM will build and run on other computers, but we currently support only Linux distributions with specific compiler and software versions. The target computing environment is the USC HPC system.
+
+The Reference computing environment is the USC HPC system.
+*Centos 5.6
+*gnu C, gfortran 4.5
+*Python 2.7
+*Anaconda Python packages
+*Git client
+*vi or emacs
+
+Parallel UCVM Build Adds:
+*MPI
+*MPICH
+
 ###Standard UCVMC installation requires the following considerations:
 
 Installation will require two directories (1) the source directory, and (2) the installation directory. Each of these two directory trees requires about 15GB of storage. While preparing to install UCVMS, users should identify filesystems on their computer that have these amounts of free disk space.
