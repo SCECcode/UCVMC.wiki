@@ -183,4 +183,4 @@ Retrieving data. Please wait...
 </pre>
 
 The resulting plot is posted on a SCEC website at:
-[plot_cross_section.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms4_26_cross_section.png)
+[plot_cross_section.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cross_section_cvms4_26.png)
