@@ -118,12 +118,7 @@ lon1 = -118.0
 vertical_spacing = 10
 lon2 = -117.0
 starting_depth = 0
-
-Retrieving data. Please wait...
-Traceback (most recent call last):
-  File "./plot_cross_section.py", line 204, in <module>
-    d.plot(data_type)
-  File "/home/scec-00/maechlin/t1/utilities/pycvm/pycvm/cross_section.py", line 201, in plot
-    img = plt.imshow(datapoints, cmap=colormap, norm=norm)
-UnboundLocalError: local variable 'colormap' referenced before assignment
 </pre>
+
+The resulting plot is posted on a SCEC website at:
+[plot_cross_section.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms_cross_section.png)
