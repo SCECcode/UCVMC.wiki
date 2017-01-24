@@ -161,3 +161,26 @@ starting_depth = 0
 
 The resulting plot is posted on a SCEC website at:
 [plot_cross_section.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms_cross_section.png)
+
+A cross section of the CVM-S4.26 model is produced with this command:
+<pre>
+-bash-4.2$ ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvms5
+Using parameters:
+
+starting_depth = 0
+data_type = vs
+ending_depth = 500
+vertical_spacing = 5
+lat2 = 34.0
+horizontal_spacing = 500
+color = d
+lon1 = -118.75
+lat1 = 34.0
+cvm_selected = cvms5
+lon2 = -117.5
+
+Retrieving data. Please wait...
+</pre>
+
+The resulting plot is posted on a SCEC website at:
+[plot_cross_section.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms4_26_cross_section.png)
