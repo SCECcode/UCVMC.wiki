@@ -210,7 +210,7 @@ We posted the results on a SCEC Website at:
 We show this using a cross section plot, specifying the 1D model, for depths from 0-10km. We expect that the material properties will vary gradually between layers, showing interpolation. We use the following cross_section.py command to create the plots.
 
 <pre>
--bash-4.2$ ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 11000 -h 500 -v 50 -d vs -a d -c 1d
+-bash-4.2$ ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 11000 -h 500 -v 50 -d vs -a s -c bbp1d
 Using parameters:
 
 starting_depth = 0
@@ -219,10 +219,10 @@ ending_depth = 11000
 vertical_spacing = 50
 lat2 = 34.0
 horizontal_spacing = 500
-color = d
+color = s
 lon1 = -118.75
 lat1 = 34.0
-cvm_selected = 1d
+cvm_selected = bbp1d
 lon2 = -117.5
 
 Retrieving data. Please wait...
