@@ -117,6 +117,9 @@ lon2 = -117.5
 Retrieving data. Please wait...
 </pre>
 
+The resulting plot is posted on a SCEC website at:
+[plot_cross_section.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_cross_section.png)
+
 and
 
 <pre>
