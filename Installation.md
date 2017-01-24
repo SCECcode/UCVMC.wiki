@@ -1,4 +1,4 @@
-Standard UCVMC installation requires the following considerations:
+###Standard UCVMC installation requires the following considerations:
 
 Installation will require two directories (1) the source directory, and (2) the installation directory. Each of these two directory trees requires about 15GB of storage. While preparing to install UCVMS, users should identify filesystems on their computer that have these amounts of free disk space.
 
@@ -35,6 +35,7 @@ The basic steps to building the application are:
 
 This will run the unit_tests, acceptance_tests, and additional acceptance test scripts. If all the tests pass, UCVMC is ready to be used on your system.
 
+### Using a User Response File
 If you are performing repeated installations, you may want to put the required inputs into a file and run the installation as a script, something like the following:
  
 7. Create install_inputs.txt containing these lines:
