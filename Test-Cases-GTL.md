@@ -42,7 +42,7 @@ Retrieving data. Please wait...
 * [CVM-S4.26 with gtl=off](http://hypocenter.usc.edu/research/ucvmc/plots/cvm_4_26_gtl_off.png)
 
 We also check the return values in the ucvm combined data column to determine whether the gtl values are shown as native model values, or as combined gtl values.
-* [CVM-S4.26 with gtl=off] (http://hypocenter.usc.edu/research/ucvmc/cvm_4_26/ucvm_socal_test_pts.txt)
+* [CVM-S4.26 Input File] (http://hypocenter.usc.edu/research/ucvmc/cvm_4_26/ucvm_socal_test_pts.txt)
 * [CVM-S4.26 with gtl=off] (http://hypocenter.usc.edu/research/ucvmc/cvm_4_26/cvms5_gtl_off_res.txt)
 
 ### Show that CVM-S4.26 model can add a GTL by setting a configuration flag.
