@@ -18,10 +18,48 @@ ny = 992
 nz = 100
 </pre>
 
-We use plot_cross_section, and slice through the LA Basin CVM-S4.26 coverage area, and confirm that the returned Vs values have no values within
+We use plot_cross_section, and slice through the LA Basin CVM-S4.26 coverage area, and confirm that the returned Vs values have no values within the GTL region in the top 350m
+<pre>
+-bash-4.2$ ./plot_cross_section.py -b 34.0,-118.0 -u 34.5,-117.5 -h 100 -v 10 -d vs -c cvms5 -a s -s 0 -e 500
+Using parameters:
+
+lat1 = 34.0
+data_type = vs
+lat2 = 34.5
+cvm_selected = cvms5
+ending_depth = 500
+horizontal_spacing = 100
+color = s
+lon1 = -118.0
+vertical_spacing = 10
+lon2 = -117.5
+starting_depth = 0
+
+Retrieving data. Please wait...
+
+</pre>
 
 ### Show that CVM-S4.26 model can add a GTL by setting a configuration flag.
-We use 
+We use plot_cross_section.py to show GTL values from CVM-S4.26
+<pre>
+-bash-4.2$ ./plot_cross_section.py -b 34.0,-118.0 -u 34.5,-117.5 -h 100 -v 10 -d vs -c cvms5 -a s -s 0 -e 500
+Using parameters:
+
+lat1 = 34.0
+data_type = vs
+lat2 = 34.5
+cvm_selected = cvms5
+ending_depth = 500
+horizontal_spacing = 100
+color = s
+lon1 = -118.0
+vertical_spacing = 10
+lon2 = -117.5
+starting_depth = 0
+
+Retrieving data. Please wait...
+</pre>
+[CVM-S4.26 with gtl=0](http://hypocenter.usc.edu/research/ucvmc/plots/cvms4_2)
 
 ### Show that the CVM-H model with added GTL (not the ucvm.conf USE_GTL flag) impacts the combined data column.
 
