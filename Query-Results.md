@@ -15,13 +15,30 @@ cencal : crustal model - Central California 08.30 High Resolution and Low Resolu
 
 The model abbreviations in column 1 are used when calling UCVM to specify the model of interest. 
 
-### Command Line Query Program - ucvm_query
-ucvm_query is the basic interface to all registered CVMs in UCVM. This program returns a long string of values for each point. The meaning of each column is discussed below:
+###
+ucvm_query is the basic interface to all registered CVMs in UCVM. The usage format is as follows:
+
+<pre>
+Flags:
+    -h This help message.
+    -m Comma delimited list of crustal/GTL models to query in order
+       of preference.
+    -c Z coordinate mode: geo-depth (gd, default), geo-elev (ge).
+    -f Configuration file. Default is ./ucvm.conf.
+    -v Display model version information only.
+
+Input format is:
+    lon lat Z(meters) (e.g. -118.00 34.00 0.0)
+</pre>
+
+
+### Return Parameters for ucvm_query
+ucvm_query returns a 14 columns of data for each point. The meaning of each column is discussed below:
+
 <pre>
 Output format is:
         lon lat Z elevation vs30_from_Map cvm_name cvm_vp(m/s) cvm_vs(m/s) cvm_rho(kg/m3) gtl_name gtl_vp gtl_vs gtl_rho combining_algorithm_name combined_vp combined_vs combined_rho
 </pre>
-
 
 <pre>
 Col 0: lon - Input lon in decimal degrees
@@ -67,4 +84,3 @@ Using Geo Depth coordinates as default mode.
  -118.0000    34.0000    500.000    280.896    390.000       cvms   3097.562   1656.495   2354.105       none      0.000      0.000      0.000      crust   3097.562   1656.495   2354.105
  -118.0000    34.0000   1000.000    280.896    390.000       cvms   3660.809   2056.628   2443.042       none      0.000      0.000      0.000      crust   3660.809   2056.628   2443.042
 </pre>
-
