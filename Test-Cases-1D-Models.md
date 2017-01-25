@@ -64,6 +64,12 @@ We posted the input points file and results at:
 ### Show the CVM-S4.26 model has no background model
 The CVM-S4.26 model does not have a background model. We define a point outside of the model region, and expect the model to return no values.
 
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5 < cvms4_bkg_pts.txt > cvms5_bkg_res.txt
+</pre>
+
+* [Input Points Outside of CVM-S4 defined Region](http://hypocenter.usc.edu/research/ucvmc/1d_models/cvms4_bkg_pts.txt)
+* [Results from CVM-S4.26 for Points outside of defined Region](http://hypocenter.usc.edu/research/ucvmc/1d_models/cvms5_bkg_res.txt)
 
 
 ### Show the the CVM-S4.26.M01 model returns interpolated 1D background model when outside the defined region.
