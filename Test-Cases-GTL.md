@@ -39,9 +39,11 @@ Retrieving data. Please wait...
 
 </pre>
 
-* [CVM-S4.26 with gtl=0](http://hypocenter.usc.edu/research/ucvmc/plots/cvm_4_26_gtl_off.png)
+* [CVM-S4.26 with gtl=off](http://hypocenter.usc.edu/research/ucvmc/plots/cvm_4_26_gtl_off.png)
 
 We also check the return values in the ucvm combined data column to determine whether the gtl values are shown as native model values, or as combined gtl values.
+* [CVM-S4.26 with gtl=off] (http://hypocenter.usc.edu/research/ucvmc/cvm_4_26/ucvm_socal_test_pts.txt)
+* [CVM-S4.26 with gtl=off] (http://hypocenter.usc.edu/research/ucvmc/cvm_4_26/cvms5_gtl_off_res.txt)
 
 ### Show that CVM-S4.26 model can add a GTL by setting a configuration flag.
 We use plot_cross_section.py to show GTL values from CVM-S4.26
@@ -64,6 +66,9 @@ starting_depth = 0
 Retrieving data. Please wait...
 </pre>
 * [CVM-S4.26 with gtl=0](http://hypocenter.usc.edu/research/ucvmc/plots/cvms_4_26_gtl_on.png)
+
+Verify that the gtl=on flag returns the GTL as native model, and does not appear in the combined column.
+* [CVM-S4.26 with gtl=on] (http://hypocenter.usc.edu/research/ucvmc/cvm_4_26/cvms5_gtl_on_res.txt)
 
 ### Show that the CVM-H model with added GTL (not the ucvm.conf USE_GTL flag) impacts the combined data column.
 
