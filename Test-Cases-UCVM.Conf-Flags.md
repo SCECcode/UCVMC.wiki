@@ -1,4 +1,4 @@
-Tests showing 1D models query results### Show that the CVM-H USE_GTL model flag in ucvm.conf has effect
+### Show that the CVM-H USE_GTL model flag in ucvm.conf has effect
 The user can specify whether a geotechnical layer, based on Ely Vs30 technique is added to the top 300M of the cvm-h model, by editing a flag in the ucvm.conf file. We expect that Vs values in the top 300m will be lower for sites when the USE_GTL flag is set to true.
 We called ucvm_query this way:
 <pre>
