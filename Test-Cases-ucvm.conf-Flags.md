@@ -44,5 +44,5 @@ cvmh_param=USE_GTL,False
 </pre>
 
 We posted the results on a SCEC Website at:
-* [1D_BKG_True](http://hypocenter.usc.edu/research/ucvmc/cvmh_1d_bkg_flag)
-* [1D_BKG_False](http://hypocenter.usc.edu/research/ucvmc/cvmh_1d_bkg_flag)
+* [1D_BKG_True](http://hypocenter.usc.edu/research/ucvmc/cvmh_1d_bkg_flag/ucvm_cvmh_depth_1dtrue_results.txt)
+* [1D_BKG_False](http://hypocenter.usc.edu/research/ucvmc/cvmh_1d_bkg_flag/ucvm_cvmh_depth_1dfalse_results.txt)
