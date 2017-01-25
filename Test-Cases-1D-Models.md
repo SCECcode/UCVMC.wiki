@@ -30,7 +30,7 @@ Retrieving data. Please wait...
 </pre>
 
 We posted the results on a SCEC Website at:
-[Test results for 1D default](http://hypocenter.usc.edu/research/ucvmc/1d_default_flag.png)
+* [Test results for 1D default](http://hypocenter.usc.edu/research/ucvmc/1d_default_flag.png)
 
 ### Show the the BBP 1D model returns interpolated values by default
 We show this using a cross section plot, specifying the 1D model, for depths from 0-10km. We expect that the material properties will vary gradually between layers, showing interpolation. We use the following cross_section.py command to create the plots.
@@ -40,7 +40,7 @@ We show this using a cross section plot, specifying the 1D model, for depths fro
 </pre>
 
 We posted the results on a SCEC Website at:
-[Test results for BBP 1D default](http://hypocenter.usc.edu/research/ucvmc/1d_models/bbp1d_res.txt)
+* [Test results for BBP 1D default](http://hypocenter.usc.edu/research/ucvmc/1d_models/bbp1d_res.txt)
 
 <pre>
 -bash-4.2$ ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 11000 -h 500 -v 50 -d vs -a s -c bbp1d
@@ -62,14 +62,7 @@ Retrieving data. Please wait...
 
 </pre>
 We posted the results on a SCEC Website at:
-[Test results for BBP 1D default](http://hypocenter.usc.edu/research/ucvmc/BBP1d_default_flag.png)
-
-
-### Show that each UCVM model returns values within its defined geographical region.
-
-### Show that topography and vs30 values are defined in California area, and are not defined outside that region.
-
-### Show the effects of model tiling.
+* [Test results for BBP 1D default](http://hypocenter.usc.edu/research/ucvmc/BBP1d_default_flag.png)
 
 ### Show that cvm-s4.26 configuration file flag defaults to no GTL.
 
