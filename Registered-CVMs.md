@@ -1,4 +1,19 @@
-The following velocity models are registered in the current version of UCVMC.
+### Model Names and Abbreviations
+CVM names and naming conventions within UCVM can be confusing, largely because the CVM model names and abbreviations have changed during UCVM development, and there is not consistent use throughout the software and documentation. 
+
+From a users perspective, they need to know the model of interest, and the abbreviation that UCVM uses to refer to the CVM of interest. The following tables lists the standard CVM models available through UCVM, and the abbreviation used by the UCVM software to refer to each model. 
+
+<pre>
+1d : 1d crustal model based on Hadley-Kanamori
+bbp1d : 1d crustal model developed for the LA Basin region
+cvmh : crustal model - CVM-H v15.1
+cvms : crustal model  - CVM-S4
+cvms5 : crustal model - CVM-S4.25
+cvmsi : crustal model - CVM-S4.26.M01
+cencal : crustal model - Central California 08.30 High Resolution and Low Resolution Models
+</pre>
+
+The model abbreviations in column 1 are used when calling UCVM to specify the model of interest. The sections below describe each of these registered models.
 
 # CVM registration
 We call the process of adding a CVM model (or other models, like topography models) registering a model in UCVM. Certain model information is required in order to register a model into UCVM. This includes, the geographical coverage region, the native projection, the material properties the model returns, and whether topography is supported in the model. In some cases, other information such as interpolation method is specified.
