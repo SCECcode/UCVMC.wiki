@@ -19,6 +19,7 @@ cvmh_param=USE_GTL,True
 
 We posted the results on a SCEC Website at:
 [USE_GTL_FALSE](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag/ucvm_cvmh_depth_usegtl_false_results.txt)
+
 [USE_GTL_True](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag/ucvm_cvmh_depth_usegtl_true_results.txt)
 
 ### Show that the CVM-H USE_1D background model flag in ucvm.conf has effect
