@@ -28,11 +28,11 @@ Depths
 </pre>
 A KML file showing coverage regions is posted here. [KML File with CVM coverage regions and test points.](http://hypocenter.usc.edu/research/ucvmc/UCVMC_Coverage_Region_v2.kml)
 
-* Converting Test Points to Elevation Query
+### Converting Test Points to Elevation Query
 
 Two native models interface (CVM-H and cencal) input query points at lon,lat,elev. We create these models by querying UCVMC for the points, using query by depth. For each point, UCVMC returns an elevation value from its DEM. We then convert our query depth to elevation for these points, and use the converted values to query the CVM-H and Cencal models by elevation.
 
-* Retrieving Values from cencal
+### Retrieving Values from cencal
 
 We built an executable in the UCVMC/work/model/cencal/examples/query/c to query the cencal models natively.
 <pre>
@@ -64,7 +64,7 @@ We called ucvmc with elevation-based input points like this:
 Results are posted here:
 [UCVM_Cencal_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cencal)
 
-* Retrieving values from CVM-H
+### Retrieving values from CVM-H
 
 We query the CVM-H using the vx and vx_lite which are found in the installation_directory/model/cvmh1510/bin/. To use these, user must provide a path to the CVM-H data files. This provides only a query by elevation. We use the vx interface. The vx_lite provides some support for adding a GTL.
 
@@ -92,7 +92,7 @@ We called CVM-H through UCVM this way:
 Results are posted here:
 [UCVM_CVMH_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmh)
 
-* Retrieving values from CVM-S4
+### Retrieving values from CVM-S4
 
 We query the CVM-S model using the cvms_bin which is found in the installation_directory/model/cvms/src/cvms_bin. This provide only a query by depth. The format for the cvms native interface is different than the ucvm input file format, so we have converted the inputfile to cvms format.
 <pre>
@@ -104,11 +104,11 @@ Two calls to test cvm-s4
 Results are posted here:
 [UCVM_CVMS4_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvms4)
 
-* Retrieving values from CVM-S4.26 (aka cvms5)
+### Retrieving values from CVM-S4.26 (aka cvms5)
 
 The CVM-S4.26 model was provided as data files, without its own query interface. UCVM provides a query interface for this model, that includes interpolation for points between the meshes points on which the tomography models is defined.
 
-* Retrieving values from CVM-S4.26.M01 (aka cvmsi)
+### Retrieving values from CVM-S4.26.M01 (aka cvmsi)
 
 A native interface CVM-S4.26.M01 is provided in cvms426/bin. We call the CVM-S4.26.M01 native interface like this: 
 <pre>
@@ -119,4 +119,3 @@ Two calls to test cvms4.26.M01
 
 Results from UCVM for test points are posted here:
 [UCVM_CVMSI_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmsi)
-
