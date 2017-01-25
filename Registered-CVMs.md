@@ -3,8 +3,8 @@ CVM names and naming conventions within UCVM can be confusing, largely because t
 
 UCVM users need to know the velocity model of interest, and then the abbreviation that UCVM uses to refer to the CVM of interest. The following tables briefly describes the standard CVM models available through UCVM, and the abbreviation used by the UCVM software to refer to each model. 
 
-* 1d crustal model based on Hadley-Kanamori : **1d**
-* 1d crustal model for the LA Basin region : **bbp1d**
+* Hadley-Kanamori derived 1d crustal model : **1d**
+* LA Basin region 1d crustal model: **bbp1d**
 * CVM-H v15.1 : **cvmh**
 * CVM-S4 : **cvms**
 * CVM-S4.26 : **cvms5**
