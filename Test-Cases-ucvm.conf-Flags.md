@@ -44,4 +44,5 @@ cvmh_param=USE_GTL,False
 </pre>
 
 We posted the results on a SCEC Website at:
-[Test results for CVM-H 1d background model flag](http://hypocenter.usc.edu/research/ucvmc/cvmh_1d_bkg_flag)
+* [1D_BKG_True](http://hypocenter.usc.edu/research/ucvmc/cvmh_1d_bkg_flag)
+* [1D_BKG_False](http://hypocenter.usc.edu/research/ucvmc/cvmh_1d_bkg_flag)
