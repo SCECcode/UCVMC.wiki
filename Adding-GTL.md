@@ -1,5 +1,5 @@
 ### Geotechnical Layers
-The geotechnical characteristics of soils is an important aspect of the construction of buildings and structures such as tunnels, bridges, etc. To correctly identify geotechnical layers based on the measurement data, a wide range of human expertise is required. 
+The geotechnical characteristics of soils are an important aspect of the construction of buildings and structures such as tunnels, bridges, etc. To correctly identify geotechnical layers based on the measurement data, a wide range of human expertise is required. 
 
 ### Ely-Jordan GTL method
 UCVM provides a method for integrating low surface Vs values into the top 0-350m (user defined). UCVM supported GTL is based on the Ely-Jordan that uses the surface site characteristics as an observation that specifies an Vs value. The method then smoothly merges this surface-based Vs estimate into the underlying model Vs using a interpolation scheme develop by Ely.
