@@ -39,6 +39,8 @@ Retrieving data. Please wait...
 
 </pre>
 
+* [CVM-S4.26 with gtl=0](http://hypocenter.usc.edu/research/ucvmc/plots/cvm_4_26_gtl_off.png)
+
 We also check the return values in the ucvm combined data column to determine whether the gtl values are shown as native model values, or as combined gtl values.
 
 ### Show that CVM-S4.26 model can add a GTL by setting a configuration flag.
