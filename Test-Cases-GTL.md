@@ -70,6 +70,13 @@ Retrieving data. Please wait...
 Verify that the gtl=on flag returns the GTL as native model, and does not appear in the combined column.
 * [CVM-S4.26 with gtl=on] (http://hypocenter.usc.edu/research/ucvmc/cvm_4_26/cvms5_gtl_on_res.txt)
 
+### Show that UCVM can add an external GTL to the CVM-S4.26 model.
+The CVM-S4.26 model can add the Ely-Jordan GTL as an external modification.
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5,elygtl:ely -z 0,350 < ucvm_socal_test_pts.txt > cvms5_elygtl_res.txt
+
+</pre>
+
 ### Show that the CVM-H model with added GTL (not the ucvm.conf USE_GTL flag) impacts the combined data column.
 
 ### Show that the ucvm_query add GTL flag with CVM-H produces results equivalent to CVM-H USE_GTL flag
