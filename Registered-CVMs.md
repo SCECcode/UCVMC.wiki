@@ -3,13 +3,13 @@ CVM names and naming conventions within UCVM can be confusing, largely because t
 
 UCVM users need to know the velocity model of interest, and then the abbreviation that UCVM uses to refer to the CVM of interest. The following tables briefly describes the standard CVM models available through UCVM, and the abbreviation used by the UCVM software to refer to each model. 
 
-* 1d crustal model based on Hadley-Kanamori : 1d
-* 1d crustal model for the LA Basin region : bbp1d
-* CVM-H v15.1 : cvmh
-* CVM-S4 : cvms
-* CVM-S4.26 : cvms5
-* CVM-S4.26.M01 : cvmsi
-* USGS Central California Velocity Model v08.3 : cencal
+* 1d crustal model based on Hadley-Kanamori : **1d**
+* 1d crustal model for the LA Basin region : **bbp1d**
+* CVM-H v15.1 : **cvmh**
+* CVM-S4 : **cvms**
+* CVM-S4.26 : **cvms5**
+* CVM-S4.26.M01 : **cvmsi**
+* USGS Central California Velocity Model v08.3 : **cencal**
 
 This table shows the standard scientific name for each model (on the left), and the model abbreviations used by UCVM in column 2. It is the abbreviation listed in column 2 that is used to specify the model of interest when calling UCVM. The sections below describe each of these registered models.
 
