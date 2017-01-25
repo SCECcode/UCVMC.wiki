@@ -93,6 +93,75 @@ SEE ALSO
 
 Linux                                                      January 25, 2017                                                      
 </pre
+## ucvm2mesh
+<pre>
+NAME
+     ucvm2mesh
+
+SYNOPSIS
+     ucvm2mesh [-h] -f config
+
+DESCRIPTION
+     The command ucvm2mesh generates a mesh in either IJK-12, IJK-20, IJK-32, or SORD format.  
+     It does so by reading in the specifications in a given configuration file, config.
+
+     This mesh can then be used in forward 3D wave propagation simulation software such as AWP-ODC.
+
+     -h       Displays the help message.
+
+     -f       Uses configuration file, config.
+
+EXAMPLE
+     ucvm2mesh -f ./ucvm2mesh_example.conf
+
+     Where ucvm2mesh_example.conf is:
+
+     # List of CVMs to query
+     ucvmlist=cvmh
+
+     # UCVM conf file
+     ucvmconf=../conf/kraken/ucvm.conf
+
+     # Gridding cell centered or vertex
+     gridtype=CENTER
+
+     # Spacing of cells
+     spacing=2000.0
+
+     # Projection
+     proj=+proj=utm +datum=WGS84 +zone=11
+     rot=-40.0
+     x0=-122.3
+     y0=34.7835
+     z0=0.0
+
+     # Number of cells along each dim
+     nx=384
+     ny=248
+     nz=25
+
+     # Partitioning of grid among processors
+     px=2
+     py=2
+     pz=5
+
+     # Vs/Vp minimum
+     vp_min=0
+     vs_min=0
+
+     # Mesh and grid files, format
+     meshfile=/lustre/scratch/user/mesh_cvmh_ijk12_2000m.media
+     gridfile=/lustre/scratch/user/mesh_cvmh_ijk12_2000m.grid
+     meshtype=IJK-12
+
+     # Location of scratch dir
+     scratch=/lustre/scratch/user/scratch
+
+SEE ALSO
+     ucvm2mesh-mpi(1)
+
+Linux                                                      January 25, 2017                                                      
+</pre>
 
 * ucvm2mesh.1
 * ucvm2mesh-mpi.1
@@ -107,4 +176,3 @@ Linux                                                      January 25, 2017
 * grd2etree.1
 * ecompact.1
 * ecoalesce.1
-* basin_query.1
