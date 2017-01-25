@@ -15,7 +15,7 @@ cencal : crustal model - Central California 08.30 Velocity Model
 
 The model abbreviations in column 1 are used when calling UCVM to specify the model of interest. 
 
-###
+### ucvm_query is a Command Line Interface to All Registered CVMs
 ucvm_query is the basic interface to all registered CVMs in UCVM. The usage format is as follows:
 
 <pre>
