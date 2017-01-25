@@ -26,6 +26,8 @@ The UCVM default background model is a modified Hadley-Kanamori 1d model. By def
    vp_vals=5.0, 5.5, 6.3, 6.3, 6.4, 6.7, 6.75, 6.8, 7.8
 </pre>
 
+This model definition only gives Vp values. Vs and rho are scaled from this Vp. The rules UCVMC uses to produce the Vs, and rho values are giving in the ../src/ucvm/ucvm_model_1d.c files mentioned in this configuration file.
+
 An table from the original Hadley Kanamori paper, giving the original HK 1D model definition is posted on a SCEC website:
 [Hadley Kanamori 1D model description](http://scec.usc.edu/scecpedia/Hadley-Kanamori)
 
