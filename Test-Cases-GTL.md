@@ -61,7 +61,7 @@ starting_depth = 0
 
 Retrieving data. Please wait...
 </pre>
-[CVM-S4.26 with gtl=0](http://hypocenter.usc.edu/research/ucvmc/plots/cvms4_2)
+[CVM-S4.26 with gtl=0](http://hypocenter.usc.edu/research/ucvmc/plots/cvms4_26_gtl_on.png)
 
 ### Show that the CVM-H model with added GTL (not the ucvm.conf USE_GTL flag) impacts the combined data column.
 
