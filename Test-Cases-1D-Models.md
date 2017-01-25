@@ -38,11 +38,11 @@ We change the bbp1d.conf file, and set interplation=none. Then we run ucvm.query
 We will use a point outside of the define CVM-S4 region. We will use the Phoenix point defined earlier, input to ucvm_query, and expect CVM-S4 to return interpolated 1D values.
 
 <pre>
--bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m bbp1d < 1d_pts.txt > bbp1d_interpolcation_none_res.tx
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < cvms_bkg_pts.txt > cvms_bkg_res.txt
 </pre>
 
 We posted the results on a SCEC Website at:
-* [Test results for BBP 1D interpolation=none](http://hypocenter.usc.edu/research/ucvmc/1d_models/bbp1d_interpolcation_none_res.tx)
+* [Test results for BBP 1D interpolation=none](http://hypocenter.usc.edu/research/ucvmc/1d_models/bbp1d_interpolcation_none_res.txt)
 
 
 ### Show that cvm-s4.26 configuration file flag defaults to no GTL.
