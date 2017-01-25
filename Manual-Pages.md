@@ -163,8 +163,80 @@ SEE ALSO
 Linux                                                      January 25, 2017                                                      
 </pre>
 
-* ucvm2mesh.1
-* ucvm2mesh-mpi.1
+##ucvm2mesh-mpi
+
+<pre>
+NAME
+     ucvm2mesh-mpi
+
+SYNOPSIS
+     ucvm2mesh-mpi [-h] -f config
+
+DESCRIPTION
+     Notice: ucvm2mesh-mpi is meant to be run as a MPI job, not as a standalone executable.
+
+     The command ucvm2mesh-mpi generates a mesh in either IJK-12, IJK-20, IJK-32, or SORD format. 
+     Unlike its serial version, ucvm2mesh this command can use multiple cores to generate the mesh.
+     It does so by reading in the specifications in a given configuration file, config.
+
+     This mesh can then be used in forward 3D wave propagation simulation software such as AWP-ODC.
+
+     -h       Displays the help message.
+
+     -f       Uses configuration file, config.
+
+EXAMPLE
+     mpirun -np [procs] ucvm2mesh-mpi -f ./ucvm2mesh_example.conf
+
+     Where ucvm2mesh_example.conf is:
+
+     # List of CVMs to query
+     ucvmlist=cvmh
+
+     # UCVM conf file
+     ucvmconf=../conf/kraken/ucvm.conf
+
+     # Gridding cell centered or vertex
+     gridtype=CENTER
+
+     # Spacing of cells
+     spacing=2000.0
+
+     # Projection
+     proj=+proj=utm +datum=WGS84 +zone=11
+     rot=-40.0
+     x0=-122.3
+     y0=34.7835
+     z0=0.0
+
+     # Number of cells along each dim
+     nx=384
+     ny=248
+     nz=25
+
+     # Partitioning of grid among processors
+     px=2
+     py=2
+     pz=5
+
+     # Vs/Vp minimum
+     vp_min=0
+     vs_min=0
+
+     # Mesh and grid files, format
+     meshfile=/lustre/scratch/user/mesh_cvmh_ijk12_2000m.media
+     gridfile=/lustre/scratch/user/mesh_cvmh_ijk12_2000m.grid
+     meshtype=IJK-12
+
+     # Location of scratch dir
+     scratch=/lustre/scratch/user/scratch
+
+SEE ALSO
+     ucvm2mesh(1)
+
+Linux                                                      January 25, 2017
+</pre>
+
 * ucvm2etree.1
 * ucvm2etree-sort-MPI.1
 * ucvm2etree-merge-MPI.1
