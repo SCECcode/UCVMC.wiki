@@ -7,10 +7,8 @@ Using Geo Depth coordinates as default mode.
 </pre>
 
 We posted the test points input file on a SCEC Website at:
-[Test results for 1D default](http://hypocenter.usc.edu/research/ucvmc/1d_models/1d_pts.txt)
-
-We posted the results on a SCEC Website at:
-[Test results for 1D default](http://hypocenter.usc.edu/research/ucvmc/1d_models/1d_res.txt)
+* [Test points and depths for 1D default](http://hypocenter.usc.edu/research/ucvmc/1d_models/1d_pts.txt)
+* [Test results for 1D default](http://hypocenter.usc.edu/research/ucvmc/1d_models/1d_res.txt)
 
 <pre>
 -bash-4.2$ ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 11000 -h 500 -v 50 -d vs -a s -c 1d
