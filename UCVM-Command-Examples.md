@@ -21,6 +21,7 @@ Output format is:
 ## Plot_Cross_Section:
 run from utilities directory
 
+<pre>
 ./plot_cross_section.py -b 34.0,-118.0 -u 35.0,-117.0 -h 100 -v 10 -d vs -c cvms -a d -s 0 -e 500
 
 returns
@@ -39,6 +40,7 @@ lon2 = -117.0
 starting_depth = 0
 
 Retrieving data. Please wait...
+</pre>
 
 ## basin_query
 run from bin directory
