@@ -1,4 +1,3 @@
-* ucvm_query.1
 <pre>
 NAME
      ucvm_query
