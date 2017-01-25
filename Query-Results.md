@@ -10,7 +10,7 @@ cvmh : crustal model - CVM-H v15.1
 cvms : crustal model  - CVM-S4
 cvms5 : crustal model - CVM-S4.25
 cvmsi : crustal model - CVM-S4.26.M01
-cencal : crustal model - Central California 08.30 High Resolution and Low Resolution Models
+cencal : crustal model - Central California 08.30 Velocity Model
 </pre>
 
 The model abbreviations in column 1 are used when calling UCVM to specify the model of interest. 
