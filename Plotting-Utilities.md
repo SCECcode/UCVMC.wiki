@@ -18,7 +18,7 @@ Unless you are logged into a terminal on a Linux system where UCVMC is installed
 
 Then, ssh into the UCVM server, with this command:
 
-%ssh -X maechlin@hpc.usc.edu
+%ssh -X username@hpc.usc.edu
 
 Then, once logged into the remote server, you can test your xwindows connection, by exporting a simple Xwindow application. On most linux systems, you can type:
 
