@@ -85,5 +85,4 @@ We posted the input points file and results at:
 * [Input Points Outside of CVM-S4.26.M01 defined Region](http://hypocenter.usc.edu/research/ucvmc/1d_models/cvms4_bkg_pts.txt)
 * [Results from CVM-S4 for Points outside of defined Region](http://hypocenter.usc.edu/research/ucvmc/1d_models/cvmsi_bkg_res.txt)
 
-### Show that cvm-s4.26 configuration file flag defaults to no GTL.
-### Compare the vs30 values returned by vs30_query (based on slowness of material properties in model) and vs30 values from ucvm topograhpy and vs30 values (based on vs30 values from wills-wald site types converted to vs30).
+
