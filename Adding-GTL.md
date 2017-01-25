@@ -1,5 +1,5 @@
 ### Geotechnical Layers
-The geotechnical characteristics of soils are an important aspect of the construction of buildings and structures such as tunnels, bridges, etc. To correctly identify geotechnical layers based on the measurement data, a wide range of human expertise is required. 
+The geotechnical characteristics of soils are an important aspect of the construction of buildings and structures such as tunnels, bridges, etc. These low velocity upper surface regions have significant effect on ground motion simulations, particularly at higher frequencies, above 0.5Hz and higher. For that reason, ground motion simulation modelers often want material properties from CVMs to contain accurate Vs values in the top 300-500 meters.
 
 ### Ely-Jordan GTL method
 UCVM provides a method for integrating low surface Vs values into the top 0-350m (user defined). UCVM supported GTL is based on the Ely-Jordan that uses the surface site characteristics as an observation that specifies an Vs value. The method then smoothly merges this surface-based Vs estimate into the underlying model Vs using a interpolation scheme develop by Ely.
