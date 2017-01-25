@@ -1,3 +1,20 @@
+### Model Names and Abbreviations
+CVM names and naming conventions within UCVM can be confusing, largely because the CVM model names and abbreviations have changed during UCVM development, and there is not consistent use throughout the software and documentation. 
+
+From a users perspective, they need to know the model of interest, and the abbreviation that UCVM uses to refer to the CVM of interest. The following tables lists the standard CVM models available through UCVM, and the abbreviation used by the UCVM software to refer to each model. 
+
+<pre>
+1d : 1d crustal model based on Hadley-Kanamori
+bbp1d : 1d crustal model developed for the LA Basin region
+cvmh : crustal model - CVM-H v15.1
+cvms : crustal model  - CVM-S4
+cvms5 : crustal model - CVM-S4.25
+cvmsi : crustal model - CVM-S4.26.M01
+cencal : crustal model - Central California 08.30 High Resolution and Low Resolution Models
+</pre>
+
+The model abbreviations in column 1 are used when calling UCVM to specify the model of interest. 
+
 ### Command Line Query Program - ucvm_query
 ucvm_query is the basic interface to all registered CVMs in UCVM. This program returns a long string of values for each point. The meaning of each column is discussed below:
 <pre>
