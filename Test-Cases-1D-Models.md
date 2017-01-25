@@ -1,5 +1,5 @@
 ### Show that SCEC 1D model returns interpolated values by default
-The default setting for We expect that the material properties will vary gradually between layers, showing interpolation. We use the following cross_section.py command to create the plots. This model has several layers between 0-10km, so the plot should show smooth values between each defined layer. We also use the smooth colormap scheme so the color scale is not discretized.
+The model/1d/1d.conf file defines the SCEC 1d model. That files states the 1d model is returned as interpolated. If so, we expect that the material properties will vary gradually between layers, showing interpolation.We use ucvm_query This model has several layers between 0-10km, so the plot should show smooth values between each defined layer.
 
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m 1d < 1d_pts.txt > 1d_res.txt
@@ -13,7 +13,7 @@ We expect to see the layers of the 1D model, with smoothly varying material prop
 * [Test results for 1D default](http://hypocenter.usc.edu/research/ucvmc/1d_models/1d_res.txt)
 
 ### Show the the BBP 1D model returns interpolated values by default
-We show this using a cross section plot, specifying the 1D model, for depths from 0-10km. We expect that the material properties will vary gradually between layers, showing interpolation. We use the following cross_section.py command to create the plots.
+We query the bbp1d model, using the default model/1d/bbp1d.conf model file. We
 
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m bbp1d < 1d_pts.txt > bbp1d_res.tx
@@ -22,6 +22,28 @@ We show this using a cross section plot, specifying the 1D model, for depths fro
 We posted the results on a SCEC Website at:
 * [Test results for BBP 1D default](http://hypocenter.usc.edu/research/ucvmc/1d_models/bbp1d_res.txt)
 
-### Show that cvm-s4.26 configuration file flag defaults to no GTL.
+### Show the the BBP 1D model returns non-interpolated values when the bb1d.conf interpolation flag is changed.
+We change the bbp1d.conf file, and set interplation=none. Then we run ucvm.query, specifying the 1D model, for depths from 0-10km. We expect that the material properties will vary in steps between layers.
 
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m bbp1d < 1d_pts.txt > bbp1d_interpolcation_none_res.tx
+</pre>
+
+We posted the results on a SCEC Website at:
+* [Test results for BBP 1D interpolation=none](http://hypocenter.usc.edu/research/ucvmc/1d_models/bbp1d_interpolcation_none_res.tx)
+
+### Show the the CVM-S4 model returns interpolated 1D background model when outside the defined region.
+We change the bbp1d.conf file, and set interplation=none. Then we run ucvm.query, specifying the 1D model, for depths from 0-10km. We expect that the material properties will vary in steps between layers.
+
+We will use a point outside of the define CVM-S4 region. We will use the Phoenix point defined earlier, input to ucvm_query, and expect CVM-S4 to return interpolated 1D values.
+
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m bbp1d < 1d_pts.txt > bbp1d_interpolcation_none_res.tx
+</pre>
+
+We posted the results on a SCEC Website at:
+* [Test results for BBP 1D interpolation=none](http://hypocenter.usc.edu/research/ucvmc/1d_models/bbp1d_interpolcation_none_res.tx)
+
+
+### Show that cvm-s4.26 configuration file flag defaults to no GTL.
 ### Compare the vs30 values returned by vs30_query (based on slowness of material properties in model) and vs30 values from ucvm topograhpy and vs30 values (based on vs30 values from wills-wald site types converted to vs30).
