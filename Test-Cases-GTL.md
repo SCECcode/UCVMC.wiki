@@ -92,3 +92,13 @@ When UCVM adds an external GTL to the CVM-H model, the combined_data columns ret
 ### Show that the ucvm_query add GTL flag with CVM-H produces results equivalent to CVM-H USE_GTL flag
 Query CVM-H with USE_GTL flag. Query it again adding external GTL. Show final results are identical.
 
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh,elygtl:ely -z 0,350 < ucvm_socal_test_pts.txt > cvmh_elygtl_res.txt
+Using Geo Depth coordinates as default mode.
+</pre>
+* [CVM-H with external GTL added](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag/cvmh_elygtl_res.txt)
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh < ucvm_socal_test_pts.txt > cvmh_gtl_true_res.txt
+Using Geo Depth coordinates as default mode.
+</pre>
+* [CVM-H with external GTL added](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag/cvmh_gtl_true_res.txt)
