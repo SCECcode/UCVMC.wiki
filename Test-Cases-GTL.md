@@ -80,6 +80,15 @@ The CVM-S4.26 model can add the Ely-Jordan GTL as an external modification.
 * [CVM-S4.26 with external GTL added](http://hypocenter.usc.edu/research/ucvmc/cvm_4_26/cvms5_elygtl_res.txt)
 
 ### Show that the CVM-H model with added GTL (not the ucvm.conf USE_GTL flag) impacts the combined data column.
+When UCVM adds an external GTL to the CVM-H model, the combined_data columns return the results.
+
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5,elygtl:ely -z 0,350 < ucvm_socal_test_pts.txt > cvms5_elygtl_res.txt
+
+</pre>
+
+* [CVM-H with external GTL added](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag/cvmh_elygtl_res.txt)
 
 ### Show that the ucvm_query add GTL flag with CVM-H produces results equivalent to CVM-H USE_GTL flag
+Query CVM-H with USE_GTL flag. Query it again adding external GTL. Show final results are identical.
 
