@@ -39,6 +39,8 @@ Retrieving data. Please wait...
 
 </pre>
 
+We also check the return values in the ucvm combined data column to determine whether the gtl values are shown as native model values, or as combined gtl values.
+
 ### Show that CVM-S4.26 model can add a GTL by setting a configuration flag.
 We use plot_cross_section.py to show GTL values from CVM-S4.26
 <pre>
