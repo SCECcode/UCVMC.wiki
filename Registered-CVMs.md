@@ -5,12 +5,12 @@ From a users perspective, they need to know the model of interest, and the abbre
 
 <pre>
 1d : 1d crustal model based on Hadley-Kanamori
-bbp1d : 1d crustal model developed for the LA Basin region
-cvmh : crustal model - CVM-H v15.1
-cvms : crustal model  - CVM-S4
-cvms5 : crustal model - CVM-S4.25
-cvmsi : crustal model - CVM-S4.26.M01
-cencal : crustal model - Central California 08.30 High Resolution and Low Resolution Models
+bbp1d : 1d crustal model for the LA Basin region
+cvmh : CVM-H v15.1
+cvms : CVM-S4
+cvms5 : CVM-S4.25
+cvmsi : CVM-S4.26.M01
+cencal : Central California 08.30 High Resolution and Low Resolution Models
 </pre>
 
 The model abbreviations in column 1 are used when calling UCVM to specify the model of interest. The sections below describe each of these registered models.
@@ -144,6 +144,14 @@ top_left_corner_n               = 4241072.1151732076
 This is a version of the CVM-S4.26 model that combines the tomography improved CVM-S4.26 model with some elements of the CVM-S rule-based geotechnical layer in the top 350m. This provides more realistic low Vs values often wanted in 3D ground motion simulations in the Los Angeles Region. The algorithm used to combine the tomography mesh, and the geotechnical layer are defined the UCVM site.
 
 # Cencal v08.3.0
+
+The Cencal Seismic Velocity Model is defined in two files, formatted as etrees.
+
+* Detailed model USGSBayAreaVM-08.3.0.etree.gz (1.6 GB)
+Etree database file for inner, fine resolution model covering the San Francisco Bay area
+
+* Regional model USGSBayAreaVMExt-08.3.0.etree.gz(1.1 GB)
+Etree database file for outer, coarser resolution model. The model fits around the detailed model and extends the region covered by the model. If you are only interested in the volume covered by the detailed model, you do not need to download this model.
 
 ## Coverage Region
 
