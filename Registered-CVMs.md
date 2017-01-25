@@ -1,29 +1,27 @@
 ### Model Names and Abbreviations
 CVM names and naming conventions within UCVM can be confusing, largely because the CVM model names and abbreviations have changed during UCVM development, and there is not consistent use throughout the software and documentation. 
 
-From a users perspective, they need to know the model of interest, and the abbreviation that UCVM uses to refer to the CVM of interest. The following tables lists the standard CVM models available through UCVM, and the abbreviation used by the UCVM software to refer to each model. 
+UCVM users need to know the velocity model of interest, and then the abbreviation that UCVM uses to refer to the CVM of interest. The following tables briefly describes the standard CVM models available through UCVM, and the abbreviation used by the UCVM software to refer to each model. 
 
-<pre>
-1d : 1d crustal model based on Hadley-Kanamori
-bbp1d : 1d crustal model for the LA Basin region
-cvmh : CVM-H v15.1
-cvms : CVM-S4
-cvms5 : CVM-S4.25
-cvmsi : CVM-S4.26.M01
-cencal : Central California 08.30 High Resolution and Low Resolution Models
-</pre>
+* 1d crustal model based on Hadley-Kanamori : 1d
+* 1d crustal model for the LA Basin region : bbp1d
+* CVM-H v15.1 : cvmh
+* CVM-S4 : cvms
+* CVM-S4.26 : cvms5
+* CVM-S4.26.M01 : cvmsi
+* USGS Central California Velocity Model v08.3 : cencal
 
-The model abbreviations in column 1 are used when calling UCVM to specify the model of interest. The sections below describe each of these registered models.
+This table shows the standard scientific name for each model (on the left), and the model abbreviations used by UCVM in column 2. It is the abbreviation listed in column 2 that is used to specify the model of interest when calling UCVM. The sections below describe each of these registered models.
 
-# CVM registration
+### CVM registration
 We call the process of adding a CVM model (or other models, like topography models) registering a model in UCVM. Certain model information is required in order to register a model into UCVM. This includes, the geographical coverage region, the native projection, the material properties the model returns, and whether topography is supported in the model. In some cases, other information such as interpolation method is specified.
 
-# Model Configuration
+### Model Configuration
 UCVMC defines a configuration file for each registered model. The model configuration files are collected in the installation directory in UCVMC/model/model_abbreviation/model_name.conf (e.g. UCVMC/model/1d/1d.conf)
 
 Users can examine these .conf files to determine basic information about a model. In most cases, these model configuration files are static, and should not be modified by the user. In a few cases, such as bbp1d.conf file, there are user configuration options in the bbp1d.conf file (specifically a flag to specify whether the model should be delivered with interpolation).
 
-# Hadley-Kanamori 1D Model
+### Hadley-Kanamori 1D Model
 The UCVM default background model is a modified Hadley-Kanamori 1d model. By default, ucvmc delivers this model using linear interpolation between layers. However, users can edit the 1d/1d.conf file and set the interpolation flag off, in which case the model will be delivered as a series of layers, with no interpolation of material property values between layers.
 <pre>
     # 1D Velocity Model configuration
@@ -46,7 +44,7 @@ This model definition only gives Vp values. Vs and rho are scaled from this Vp. 
 An table from the original Hadley Kanamori paper, giving the original HK 1D model definition is posted on a SCEC website:
 [Hadley Kanamori 1D model description](http://scec.usc.edu/scecpedia/Hadley-Kanamori)
 
-# BBP1D LA Basin 1D Model
+### BBP1D LA Basin 1D Model
 The BBP1D model was originally constructed by R. Graves as a 1d model for the Los Angeles basin. It was developed by averaging velocity profiles from a series of site around the Los Angeles basin. The resulting model is used in the SCEC Broadband Platform when simulating regional Los Angeles area earthquakes. This model configuration file provides a user specified flag specifying whether linear interpolation is used for material properties between layers. By default, linear interpolation is used.
 <pre>
     # Broadband Platform 1D Velocity Model Configuration
@@ -85,13 +83,13 @@ The following SCEC website provides more information about this model.
 https://scec.usc.edu/scecpedia/BBP_1D_LA_Basin_Model
 [BBP1D LA Basin 1D Model](https://scec.usc.edu/scecpedia/BBP_1D_LA_Basin_Model)
 
-# CVM-H v15.1
+### CVM-H v15.1
 This is the most recent version of a southern California velocity model developed by the Harvard structural geology group.
 
 More information about the CVM-H velocity model is available on a SCEC Website:
 [SCEC Community Velocity Model - Harvard Website](https://scec.usc.edu/scecpedia/CVM-H)
 
-# CVM-S4
+### CVM-S4
 This is the latest (and last) version of the rule-based SCEC southern California velocity model. SCEC produced several iteration of this model from about 1995-2004. The later version are considered improvements on earlier models, so this replaces earlier version.
 
 This models provides two high resolution regions, and a geotechnical layer, with low Vs values in the Los Angeles region and in the Salton Sea area.
@@ -99,7 +97,7 @@ This models provides two high resolution regions, and a geotechnical layer, with
 More information about the SCEC CVM-S4 is available on a SCEC Website at:
 [SCEC CVM-S4 Website](http://scec.usc.edu/scecpedia/CVM-S4)
 
-# CVM-S4.26
+### CVM-S4.26
 This is a tomography improved model of the CVM-S4 model. The tomography was performed on a 500m x 500m x 500m resolution mesh for the full region. The results are delivered on this fairly low resolution mesh, with linear interpolation used to determine material properties between mesh points. The tomography used a minimum Vs value for the region at about 900m/s, so this model does not deliver any low (or realistic) Vs values.
 
 <pre>
@@ -140,20 +138,25 @@ top_left_corner_e               = 329711.22891251586
 top_left_corner_n               = 4241072.1151732076
 </pre>
 
-# CVM-S4.26.M01
+### CVM-S4.26.M01
 This is a version of the CVM-S4.26 model that combines the tomography improved CVM-S4.26 model with some elements of the CVM-S rule-based geotechnical layer in the top 350m. This provides more realistic low Vs values often wanted in 3D ground motion simulations in the Los Angeles Region. The algorithm used to combine the tomography mesh, and the geotechnical layer are defined the UCVM site.
 
-# Cencal v08.3.0
+### Cencal v08.3.0
+Cencal is The USGS 3-D Geologic and Seismic Velocity Models of the San Francisco Bay region. This model provide a three-dimensional view of the geologic structure and physical properties of the region down to a depth of 45 km (28 miles). Construction of this 3D Bay Area model was a joint effort of the USGS Earthquake Hazards Program and the USGS National Cooperative Geologic Mapping Program.
+
+Computational research has shown that the 3-D structure of the earth has a significant impact on how strongly an earthquake is felt at different locations and on the duration of the shaking. Because seismic waves propagate through different rock types with differing speeds that depend on the rock properties, the waves can be reflected and refracted as they travel through various rock types. These effects need to be understood in order to predict the shaking in future large earthquakes.
+
+The Cencal 3-D models combine 100 years of surface geologic mapping by the USGS, the California Geological Survey, and many other institutions together with decades of research into the seismic properties of the rocks in the Bay Area. Traditional two-dimensional geologic maps show only the distribution of rock units at Earth's surface.
 
 The Cencal Seismic Velocity Model is defined in two files, formatted as etrees.
 
 * Detailed model USGSBayAreaVM-08.3.0.etree.gz (1.6 GB)
-Etree database file for inner, fine resolution model covering the San Francisco Bay area
+This is an Etree database file for inner, fine resolution model covering the San Francisco Bay area
 
 * Regional model USGSBayAreaVMExt-08.3.0.etree.gz(1.1 GB)
-Etree database file for outer, coarser resolution model. The model fits around the detailed model and extends the region covered by the model. If you are only interested in the volume covered by the detailed model, you do not need to download this model.
+This is an Etree database file for outer, coarser resolution model. The model fits around the detailed model and extends the region covered by the model. If you are only interested in the volume covered by the detailed model, you do not need to download this model.
 
-## Coverage Region
+* Cencal Coverage Region
 
 <pre>
 	Detailed	Regional (Extended)
@@ -164,9 +167,9 @@ NW corner (lon,lat)	-123.858493	38.424179	-126.353173	39.680558
 NE corner (lon,lat)	-122.562365	39.174505	-123.273199	41.484869
 </pre>
 
-## Topography Support
+* Topography Support
 
-## Native Model Resolution
+* Native Model Resolution
 <pre>
   Detailed model
   Elevation1	Horiz. Resolution	Vertical Resolution
@@ -191,7 +194,7 @@ NE corner (lon,lat)	-122.562365	39.174505	-123.273199	41.484869
   Elevation is given with respect to mean sea level, so -400m corresponds to 400m below mean sea level.
 </pre>
 
-## Native Projection:
+* Native Projection:
 The detailed and regional velocity models are rectangular volumes in a Transverse Mercator (TM) projection with the following parameters:
 
 <pre>
@@ -203,10 +206,10 @@ False northing: 0.00000
 Azimuths of sides: 53.638, 323.638
 </pre>
 
-## Model External Website
+* Model External Website
 https://earthquake.usgs.gov/data/3dgeologic/
 
-# State-wide Topography and Vs30 Model
+### State-wide Topography and Vs30 Model
 To provide query by depth and query by elevation and Vs30 values for all models, UCVMC provides a statewide topography and Vs30 model. This is constructed as an etree data structure that stores the topography and vs30 values. The topography data is provided by USGS DEM. The Vs30 data is provide by converting Wills-Wald california site classifications to Vs30 values where ever the Wills-Wald map is defined. For regions outside of California, the Vs30 values were derived from the Wald vs30 topography relationship. The regional specification for the UCVMC topography and Vs30 etree are:
 <pre>
 # UCVM model config file
@@ -216,5 +219,3 @@ proj_origin=-129.75,40.75
 proj_rot=55.0
 proj_size=1800000.0,900000.0
 </pre>
-
-
