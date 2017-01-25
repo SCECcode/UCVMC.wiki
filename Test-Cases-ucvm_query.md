@@ -12,4 +12,11 @@ We called CVM-H through ucvm_query by depth this way:
 </pre>
 
 We posted the resulting material properties file on a SCEC Website at:
-[Compare UCVM/CVM-H Query by Elevation and Query by Depth](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmh_ge_gd)
+* [UCVM Query by elevation w/ elevation input file] (http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmh_ge_gd)
+* [CVM-H Query by elevation w/ elevation input file] (http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmh_ge_gd)
+
+### Show that each UCVM model returns values within its defined geographical region.
+
+### Show that topography and vs30 values are defined in California area, and are not defined outside that region.
+
+### Show the effects of model tiling.
