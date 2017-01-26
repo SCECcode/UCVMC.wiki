@@ -76,7 +76,7 @@ DESCRIPTION
 EXAMPLE
      basin_query -f ../conf/ucvm.conf -m cvms -v 2500
 
-          Input: -118 34 Ctrl-D
+          Input: -118.0 34.0
 
           Output: -118.0000    34.0000   4780.000   4780.000
 
