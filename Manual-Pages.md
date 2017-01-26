@@ -53,7 +53,7 @@ NAME
      basin_query
 
 SYNOPSIS
-     basin_query [-h] [-f config-file] [-m model] [-v vs-threshold] [-p usermap] 
+     basin_query [-h] [-f config-file] [-m model] [-v vs-threshold] 
            [-z zmin,zmax] [-d max-depth] [-i interval] < file.in
 
 DESCRIPTION
@@ -67,10 +67,6 @@ DESCRIPTION
      -m       Model to query. Usually model is either cvms, cvmh, cvmsi, or cencal.
 
      -v       Vs threshold to use. By default this is 1000m/s, but other common values include 2500m/s and 3000m/s.
-
-     Less Used Parameters
-
-     -p       Custom vs30 and elevation map location.
 
      -z       Custom depth range for GTL/crust interpolation.
 
