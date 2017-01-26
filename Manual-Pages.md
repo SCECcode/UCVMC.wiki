@@ -40,8 +40,6 @@ EXAMPLE
      Output format is:
           lon lat Z surf vs30 crustal cr_vp cr_vs cr_rho gtl gtl_vp gtl_vs gtl_rho cmb_algo cmb_vp cmb_vs cmb_rho
 
-     If running in interactive mode, please use Ctrl-D to end the input.
-
 SEE ALSO
      basin_query(1)
 
