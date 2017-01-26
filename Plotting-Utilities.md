@@ -26,7 +26,12 @@ Then, once logged into the remote server, you can test your xwindows connection,
 
 If this program runs, on the remote system, and clock is displayed on your local system, you xwindows are working properly and UCVMC plots should be exported correctly. You can close the clock, it is not needed for UCVMC plotting.
 
-Then cd into the installation_dir/utilities subdirectory that contains the python plotting scripts. 
+### Running plotting scripts
+In a correctly installed UCVM system, the user runs the plotting scripts by moving into the installation_dir/utilities. This is the subdirectory that contains the python plotting scripts. 
+
+There are two ways to run the plotting scripts. In the first, the user invokes the script without any parameters, and the script prompts the user for each required parameters.
+
+In the second way of running the scripts, the user invokes the script and defines the required parameters on the command line. This is more effiecent and makes it possible to script multiple plots, and repeat plots, without requiring the user to type information into a terminal window. The command line tends to reduce entry errors when creating multiple plots. The examples below use the command line parameter approach.
 
 ###plot_horizontal.py
 Usage:
