@@ -29,6 +29,20 @@ If this program runs, on the remote system, and clock is displayed on your local
 Then cd into the installation_dir/utilities subdirectory that contains the python plotting scripts. 
 
 ###plot_horizontal.py
+Usage:
+<pre>
+    print "Plots a horizontal slice given two bounding latitude and longitude co-ordinates,"
+    print "the CVM to plot, and a couple of other settings."
+    print "\nValid arguments:"
+    print "\t-b, --bottomleft: bottom-left latitude, longitude (e.g. 34,-118)"
+    print "\t-u, --upperright: upper-right latitude, longitude (e.g. 35,-117)"
+    print "\t-s, --spacing: grid spacing in degrees (typically 0.01)"
+    print "\t-e, --depth: depth for horizontal slice in meters (e.g. 1000)"
+    print "\t-d, --datatype: either 'vs', 'vp', 'rho', or 'poisson', without quotation marks"
+    print "\t-c, --cvm: one of the installed velocity models"
+    print "\t-a, --scale: color scale, either 's' for smooth or 'd' for discretized, without quotes"
+    print "UCVM %s\n" % VERSION
+</pre>
 The following command will produce a horizontal plot that will appear on your local screen.
 
 <pre>
