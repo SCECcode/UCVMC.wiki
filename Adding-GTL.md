@@ -26,7 +26,7 @@ The GTL works if you explicitly specify where the GTL starts and ends (which for
 Therefore, the command to query the 1d model with the Ely GTL using the Ely interpolation function from 0m to 350m depth is:
 
 <pre>
-./ucvm_query -f ../conf/ucvm.conf -m elygtl:ely,1d -z 0,350
+./ucvm_query -f ../conf/ucvm.conf -m 1d,elygtl:ely -z 0,350
 Using Geo Depth coordinates as default mode.
 -118 34 0
 -118 34 100
