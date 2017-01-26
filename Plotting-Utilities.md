@@ -131,23 +131,20 @@ Usage:
 </pre>
 The following command will produce a cross section plot.
 <pre>
-./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvmh
-
+-bash-4.2$ ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 5000 -h 500 -v 50 -d vs -a s -c cvmh
 Using parameters:
 
 starting_depth = 0
 data_type = vs
-ending_depth = 500
-vertical_spacing = 5
+ending_depth = 5000
+vertical_spacing = 50
 lat2 = 34.0
 horizontal_spacing = 500
-color = d
+color = s
 lon1 = -118.75
 lat1 = 34.0
 cvm_selected = cvmh
 lon2 = -117.5
-
-Retrieving data. Please wait...
 </pre>
 
 The resulting plot is posted on a SCEC website at:
