@@ -51,8 +51,7 @@ Usage:
 The following command will produce a horizontal plot that will appear on your local screen.
 
 <pre>
- ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a s -c cvmh
-
+-bash-4.2$ ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a s -c cvmh
 Using parameters:
 
 lat1 = 33.5
@@ -68,7 +67,29 @@ lon2 = -117.5
 Retrieving data. Please wait...
 </pre>
 The resulting plot is posted on a SCEC website at:
-[plot_horizontal.py](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_horiz_500m_map.png)
+[plot_horizontal.py](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_vs_500m.png)
+
+The following command will produce a horizontal slice of Vp from cvmh
+<pre>
+-bash-4.2$ ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vp -a d -c cvmh
+Using parameters:
+
+lat1 = 33.5
+data_type = vp
+lat2 = 34.5
+color = d
+spacing = 0.1
+cvm_selected = cvmh
+depth = 500
+lon1 = -118.75
+lon2 = -117.5
+
+Retrieving data. Please wait...
+
+</pre>
+The resulting plot is posted on a SCEC website at:
+[plot_horizontal.py](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_vp_500m.png)
+
 
 The following command will produce a horizontal slice from cvms-4
 <pre>
