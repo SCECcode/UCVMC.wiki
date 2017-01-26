@@ -86,6 +86,23 @@ The resulting plot is posted on a SCEC website at:
 [plot_horizontal_slice.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms4_slice_1000m.png)
 
 ###plot_cross_section.py
+Usage:
+<pre>
+    print "Plots a cross-section given two latitude, longitude points, a depth,"
+    print "the CVM to plot, and a couple of other settings."
+    print "\nValid arguments:"
+    print "\t-s, --starting: starting depth for cross-section (meters)"
+    print "\t-e, --ending: ending depth for cross-section (meters)"
+    print "\t-h, --horizontal: horizontal spacing for cross-section (meters)"
+    print "\t-v, --vertical: vertical spacing for cross-section (meters)"
+    print "\t-d, --datatype: either 'vs', 'vp', 'rho', or 'poisson', without quotation marks"
+    print "\t-c, --cvm: one of the installed CVMs"
+    print "\t-a, --scale: color scale, either 's' for smooth or 'd' for discretized, without quotes"
+    print "\t-o, --origin: origin latitude, longitude from which to start plot (e.g. 34,-118)"
+    print "\t-f, --final: destination latitude, longitude to end plot (e.g. 35,-117)"
+    print "UCVM %s\n" % VERSION
+
+</pre>
 The following command will produce a cross section plot.
 <pre>
 ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvmh
