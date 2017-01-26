@@ -153,14 +153,14 @@ The resulting plot is posted on a SCEC website at:
 and
 
 <pre>
--bash-4.2$ ./plot_cross_section.py -b 34.0,-118.0 -u 35.0,-117.0 -h 100 -v 10 -d vs -c cvms -a d -s 0 -e 500
+-bash-4.2$ ./plot_cross_section.py -b 34.0,-118.0 -u 35.0,-117.0 -h 100 -v 10 -d vs -c cvms -a d -s 0 -e 5000
 Using parameters:
 
 lat1 = 34.0
 data_type = vs
 lat2 = 35.0
 cvm_selected = cvms
-ending_depth = 500
+ending_depth = 5000
 horizontal_spacing = 100
 color = d
 lon1 = -118.0
