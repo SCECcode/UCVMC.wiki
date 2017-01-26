@@ -4,7 +4,7 @@ NAME
      ucvm_query
 
 SYNOPSIS
-     ucvm_query [-h] [-f config] [-m model] [-c coordtype] [-p map] [-v] [-z zmin,zmax]
+     ucvm_query [-h] [-f config] [-m model] [-c coordtype] [-v] [-z zmin,zmax]
 
 DESCRIPTION
      The command ucvm_query queries an installed velocity model to retreive its material properties 
@@ -26,8 +26,6 @@ DESCRIPTION
 
      -c       Z-coordinate mode. Geo-depth (default) is "gd", 
               but queries can also be done by elevation as specified by "ge".
-
-     -p       User-defined map of vs30 and elevation data.
 
      -v       Display model version information only.
 
