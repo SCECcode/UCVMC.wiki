@@ -48,7 +48,7 @@ Then we run ucvm_query and specify the bbp1d model.
 </pre>
 
 We posted the results on a SCEC Website at:
-* [Test results for BBP 1D interpolation=none](http://hypocenter.usc.edu/research/ucvmc/1d_models/bbp1d_interpolation_none_res.tx)
+* [Test results for BBP 1D interpolation=none](http://hypocenter.usc.edu/research/ucvmc/1d_models/bbp1d_interpolation_none_res.txt)
 
 ### Show the the CVM-S4 model returns interpolated 1D background model when outside the defined region.
 We will use a point outside of the define CVM-S4 region. We will use the Phoenix point defined earlier, input to ucvm_query, and expect CVM-S4 to return interpolated 1D values.
