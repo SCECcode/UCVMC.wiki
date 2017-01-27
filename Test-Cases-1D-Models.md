@@ -44,7 +44,7 @@ interpolation=none
 
 Then we run ucvm_query and specify the bbp1d model.
 <pre>
--bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m bbp1d < 1d_pts.txt > bbp1d_interpolcation_none_res.tx
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m bbp1d < 1d_pts.txt > bbp1d_interpolation_none_res.tx
 </pre>
 
 We posted the results on a SCEC Website at:
