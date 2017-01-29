@@ -78,15 +78,16 @@ Thank you for installing UCVM. Please export the following library paths (note t
 We recommend adding the above lines to the end of your ~/.bashrc file so that
 they are preserved for the next time you login.
 
-To try out ucvm, type the following commands into your shell:
-cd /home/scec-00/maechlin/t1/bin
-./ucvm_query -f ../conf/ucvm.conf -m [model] < list_of_points.txt
-(where model is one of the models you installed: cvms, cvmsi, cvmh, or cencal)
+Once you have set these environment variables, return to the UCVMC source directory and type
+make check
+This will run the UCVMC unite and acceptance tests. If all tests pass. UCVMC is correctly installed
+and ready to use on your computer.
 
+To try out ucvm, once the tests pass, move to the UCVMC installation directory, and run an example query.
 
-Please try this example:
-cd /home/scec-00/maechlin/t1/bin
-./ucvm_query -f ../conf/ucvm.conf -m cvms < ../tests/test_latlons.txt
+As an example:
+cd /home/scec-00/maechlin/t1
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/test_latlons.txt
 You will then see the following output:
 Using Geo Depth coordinates as default mode.
  -118.0000    34.0000      0.000    280.896    390.000       cvms 696.491    213.000   1974.976       none      0.000      0.000 0.000      crust    696.491    213.000   1974.976
