@@ -37,6 +37,12 @@ git clone https://github.com/SCECCode/UCVMC.git
 4. To check that the downloaded files are intact, the user will run:
 ./check_largefile_md5.py
 
+The script will display the message below. If the script reports and errors, please re-download that file, and try again. If you get repeated errors, please contact us for help.
+<pre>
+...
+Checked 10 UCVM large files with: 10 OK, and: 0 errors
+</pre>
+
 4. Still in the UCVMC/largefiles subdirectory, to move the largefiles to the required directories for installation, the user will run:
 ./stage_large_files.py
 
