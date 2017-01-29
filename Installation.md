@@ -64,6 +64,36 @@ All required library and model files staged in ucvmc work directories.
 
 7. The automake tools will run, configure, make, install, which will build the system, and install it in the installation directory. The config, make, install process takes about 10 minutes.
 
+The script completes successfully, it will display the following instructions:
+<pre>
+Done installing UCVM!
+
+Thank you for installing UCVM. Please export the following library paths (note this is in Bash format):
+	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/lib/euclid3/lib:$LD_LIBRARY_PATH
+	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/lib/proj-4/lib:$LD_LIBRARY_PATH
+	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/model/cvms426/lib:$LD_LIBRARY_PATH
+	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/model/cencal/lib:$LD_LIBRARY_PATH
+	export LD_LIBRARY_PATH
+
+We recommend adding the above lines to the end of your ~/.bashrc file so that
+they are preserved for the next time you login.
+
+To try out ucvm, type the following commands into your shell:
+cd /home/scec-00/maechlin/t1/bin
+./ucvm_query -f ../conf/ucvm.conf -m [model] < list_of_points.txt
+(where model is one of the models you installed: cvms, cvmsi, cvmh, or cencal)
+
+
+Please try this example:
+cd /home/scec-00/maechlin/t1/bin
+./ucvm_query -f ../conf/ucvm.conf -m cvms < ../tests/test_latlons.txt
+You will then see the following output:
+Using Geo Depth coordinates as default mode.
+ -118.0000    34.0000      0.000    280.896    390.000       cvms 696.491    213.000   1974.976       none      0.000      0.000 0.000      crust    696.491    213.000   1974.976
+
+A copy of all the commands to setup UCVM has been saved at ./setup_log.sh
+</pre>
+
 8. Edit your .bash_profile and add LD_libary_path information to it. Edit your python path to include the python utility directory. The environment variable paths that must be set are shown below.
 
 9. Move back to the UCVMC source home directory and type:
