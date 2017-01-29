@@ -34,6 +34,12 @@ git clone https://github.com/SCECCode/UCVMC.git
 3. Move to the UCVMC/largefiles subdirectory, the user will run:
 ./get_large_files.py
 
+The script will display the message below when all required large files are downloaded:
+<pre>
+...
+Completed all required downloads. This computer is now ready to build and install the UCVMC programs and scripts.
+</pre>
+
 4. To check that the downloaded files are intact, the user will run:
 ./check_largefile_md5.py
 
