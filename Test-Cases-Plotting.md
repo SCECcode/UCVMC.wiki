@@ -23,7 +23,7 @@ Retrieving data. Please wait...
 Resulting Image:
 [Cross Section Smooth Color](http://hypocenter.usc.edu/research/ucvmc/plots/cs_smooth.png)
 
-Discrete Call
+### Discrete Colorscale Plotting Call
 <pre>
 -bash-4.2$ ./plot_cross_section.py -b 34.0,-118.0 -u 35.0,-117.0 -h 100 -v 10 -d vs -c cvms -a d -s 0 -e 500
 Using parameters:
@@ -47,4 +47,4 @@ Resulting Image:
 
 ### Show effect of smooth versus discrete color scale in plot_horizontal.py
 
-## Show effect of smooth versus discrete color scale in plot_vs30_map.py
+### Show effect of smooth versus discrete color scale in plot_vs30_map.py
