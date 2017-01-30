@@ -11,6 +11,6 @@ UCVMC currently builds on Linux systems with GNU software stack including automa
 
 UCVMC was developed with support from National Science Foundation (NSF), US Geological Survey (USGS), and other sources. UCVMC software and documentation are available on the SCEC github wiki at [UCVM Github Wiki](https://github.com/SCECcode/UCVMC/wiki). 
 
-Additional, documentation on previous version of the UCVMC software are posted on a SCEC website at [SCEC UCVM Documentation](http://scec.usc.edu/scecpedia/UCVMC)
+Additional, documentation on previous versions of the UCVMC software are posted on a SCEC website at [SCEC UCVM Documentation](http://scec.usc.edu/scecpedia/UCVMC)
 
 For software support, please email software@scec.usc.edu
