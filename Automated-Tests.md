@@ -1,4 +1,4 @@
-UCVMC distribution contains a set of test programs and scripts. The individual models (e.g. CVM-S4, CVM-H, Cencal) have their own test methods. The UCVMC distribution provides its own automated tests.
+UCVMC distribution contains a set of test programs and scripts. The UCVMC distribution provides its own automated tests. In addition, the individual models (e.g. CVM-S4, CVM-H, Cencal) have their own test methods. The tests from the individual models are not discussed below. In general, the individual models (e.g. CVM-S4, CVM-H etc) codebases, and their associated tests are installed in the UCVMC installation directory under UCVMC/model/model_name.
 
 ## Invoking Model Tests
 
