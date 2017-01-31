@@ -28,5 +28,18 @@ Then ideally we'd link statically. Not sure this is currently supported.
 
 Then test runs need to run on the compute nodes, not the head nodes. so we must submit our test jobs through the queue
 
+### Installation Steps
 
+* Log into titan
 
+* move to $PROJWORK/geo112/pmaech
+
+* This resolves to absolute path of /lustre/atlas/proj-shared/geo112/pmaech/
+
+* Create directory ucvmc_src 
+
+* cd there and git clone https://github.com/SCECcode/UCVMC.git
+
+* cd largefiles/ and run ./get_large_files.py
+
+* 
