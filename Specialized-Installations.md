@@ -40,7 +40,7 @@ Then test runs need to run on the compute nodes, not the head nodes. so we must 
 
 * cd there and git clone https://github.com/SCECcode/UCVMC.git
 
-* cd largefiles/ and run ./get_large_files.py This download took at least 30 minutes.
+* cd largefiles/ and run ./get_large_files.py This download took at almost one hour.
 
 * ./check_largefiles_md5.py
 
