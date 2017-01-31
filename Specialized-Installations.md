@@ -128,3 +128,51 @@ Using Geo Depth coordinates as default mode.
 A copy of all the commands to setup UCVM has been saved at ./setup_log.sh
 
 </pre>
+
+### Create BASH files
+Default bash environment on Titan does not include a .bashrc or .bash_profile. We created these files to preserve the required LD_LIB paths. This may change if we learn there is a preferred way to set environment variables, such as through the module interface. We log out and in, and the proper path is found in the env, so these new .bash files appear to meet our needs.
+
+Our.bashrc file is:
+<pre>
+# This is the .bashrc. This runs on non-interactive sessions. Define
+#  paths and others here. The interactive shell calls this one.
+#
+#
+#export PATH=$PATH:.
+source .bash_profile
+</pre>
+Our .bash_profile is:
+<pre>
+#
+# Setup path to UCVM files
+#
+LD_LIBRARY_PATH=/lustre/atlas/proj-shared/geo112/pmaech/ucvm/lib/euclid3/lib:$LD_LIBRARY_PATH
+LD_LIBRARY_PATH=/lustre/atlas/proj-shared/geo112/pmaech/ucvm/lib/proj-4/lib:$LD_LIBRARY_PATH
+LD_LIBRARY_PATH=/lustre/atlas/proj-shared/geo112/pmaech/ucvm/model/cvms426/lib:$LD_LIBRARY_PATH
+LD_LIBRARY_PATH=/lustre/atlas/proj-shared/geo112/pmaech/ucvm/model/cencal/lib:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH
+#
+#
+export PYTHONPATH=/lustre/atlas/proj-shared/geo112/pmaech/ucvm/utilities/pycvm
+</pre>
+
+### Submit to compute nodes
+Titan builds executables that run on the compute nodes, but not on the head nodes. So we can't run the acceptance tests the standard way. To run the unittest and accepttest binaries. We create a .pbs file like this: It's not certain we need both the atlas1 and altas2 files systems mounted, but we'll use that as the default for now.
+<pre>
+pmaech@titan-ext2:~> more ucvm_test.pbs
+#!/bin/bash
+#    Begin PBS directives
+#PBS -A geo112
+#PBS -N ucvm_accept_test
+#PBS -j oe
+#PBS -l walltime=0:15:00,nodes=1
+#PBS -l gres=atlas1%atlas2
+#    End PBS directives and begin shell commands
+cd $PROJWORK/geo112/pmaech/ucvm/tests
+date
+aprun -n 1 ./unittest
+aprun -n 1 ./accepttest
+</pre>
+
+### Referencing the bin directories
+The UCVMC binaries require command line parameters to the binary, and to the ucvm.conf file. a script that runs the ucvm_query pointing at a shared directory looks like this:
