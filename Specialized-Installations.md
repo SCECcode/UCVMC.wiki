@@ -174,5 +174,28 @@ aprun -n 1 ./unittest
 aprun -n 1 ./accepttest
 </pre>
 
+### Storage systems
+<pre>
+Data Retention, Purge, & Quota Summary
+User-Centric Storage Areas
+Area	Path	Type	Permissions	Quota	Backups	Purged	Retention
+User Home	$HOME	NFS	User-controlled	10 GB	Yes	No	90 days
+User Archive	/home/$USER	HPSS	User-controlled	2 TB [1]	No	No	90 days
+Project-Centric Storage Areas
+Area	Path	Type	Permissions	Quota	Backups	Purged	Retention
+Project Home	/ccs/proj/[projid]	NFS	770	50 GB	Yes	No	90 days
+Member Work	$MEMBERWORK/[projid]	Lustre®	700 [2]	10 TB	No	14 days	14 days
+Project Work	$PROJWORK/[projid]	Lustre®	770	100 TB	No	90 days	90 days
+World Work	$WORLDWORK/[projid]	Lustre®	775	10 TB	No	90 days	90 days
+Project Archive	/proj/[projid]	HPSS	770	100 TB [3]	No	No	90 days
+Area	The general name of storage area.
+Path	The path (symlink) to the storage area's directory.
+Type	The underlying software technology supporting the storage area.
+Permissions	UNIX Permissions enforced on the storage area's top-level directory.
+Quota	The limits placed on total number of bytes and/or files in the storage area.
+Backups	States if the data is automatically duplicated for disaster recovery purposes.
+Purged	Period of time, post-file-creation, after which a file will be marked as eligible for permanent deletion.
+Retention	Period of time, post-account-deactivation or post-project-end, after which data will be marked as eligible for permanent deletion.
+</pre>
 ### Referencing the bin directories
 The UCVMC binaries require command line parameters to the binary, and to the ucvm.conf file. a script that runs the ucvm_query pointing at a shared directory looks like this:
