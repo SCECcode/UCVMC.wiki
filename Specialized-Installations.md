@@ -24,3 +24,7 @@ Then swap Gnu for PGI
 
 Then ideally we'd link statically. Not sure this is currently supported.
 
+Then test runs need to run on the compute nodes, not the head nodes. so we must submit our test jobs through the queue
+
+
+
