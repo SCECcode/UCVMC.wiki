@@ -46,7 +46,7 @@ Then test runs need to run on the compute nodes, not the head nodes. so we must 
 
 * Create install_inputs.txt containing
 <pre>
-/lustre/atlas/proj-shared/geo112/pmaech/
+/lustre/atlas/proj-shared/geo112/pmaech/ucvmc
 yes
 yes
 yes
