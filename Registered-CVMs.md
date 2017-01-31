@@ -108,7 +108,7 @@ utm_zone = 11
 model_dir = s5
 
 # GTL on or off?
-gtl = on
+gtl = off
 
 # Number of cells in x, y, and z.
 nx = 1536
