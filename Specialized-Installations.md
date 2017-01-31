@@ -54,4 +54,43 @@ yes
 yes
 </pre>
 
-* 
+* Check which modules are loaded
+<pre>
+pmaech@titan-ext7:/lustre/atlas/proj-shared/geo112/pmaech/ucvmc_src/UCVMC> module list
+Currently Loaded Modulefiles:
+  1) eswrap/1.3.3-1.020200.1278.0           9) dmapp/7.0.1-1.0502.11080.8.74.gem     17) cray-mpich/7.4.0
+  2) craype-network-gemini                 10) gni-headers/4.0-1.0502.10859.7.8.gem  18) craype-interlagos
+  3) pgi/16.5.0                            11) xpmem/0.1-2.0502.64982.5.3.gem        19) lustredu/1.4
+  4) craype/2.5.5                          12) dvs/2.5_0.9.0-1.0502.2188.1.113.gem   20) xalt/0.5.3
+  5) cray-libsci/16.06.1                   13) alps/5.2.4-2.0502.9774.31.12.gem      21) module_msg/0.1
+  6) udreg/2.3.2-1.0502.10518.2.17.gem     14) rca/1.0.0-2.0502.60530.1.63.gem       22) modulator/1.2.0
+  7) ugni/6.0-1.0502.10863.8.28.gem        15) atp/2.0.2                             23) hsi/5.0.2.p1
+  8) pmi/5.0.9-1.0000.10911.175.4.gem      16) PrgEnv-pgi/5.2.82                     24) DefApps
+pmaech@titan-ext7:/lustre/atlas/proj-shared/geo112/pmaech/ucvmc_src/UCVMC> module unload iobuf
+pmaech@titan-ext7:/lustre/atlas/proj-shared/geo112/pmaech/ucvmc_src/UCVMC> module swap PrgEnv-pgi PrgEnv-gnu
+pmaech@titan-ext7:/lustre/atlas/proj-shared/geo112/pmaech/ucvmc_src/UCVMC> module list
+Currently Loaded Modulefiles:
+  1) eswrap/1.3.3-1.020200.1278.0           9) module_msg/0.1                        17) dmapp/7.0.1-1.0502.11080.8.74.gem
+  2) craype-network-gemini                 10) modulator/1.2.0                       18) gni-headers/4.0-1.0502.10859.7.8.gem
+  3) gcc/4.9.3                             11) hsi/5.0.2.p1                          19) xpmem/0.1-2.0502.64982.5.3.gem
+  4) craype/2.5.5                          12) DefApps                               20) dvs/2.5_0.9.0-1.0502.2188.1.113.gem
+  5) cray-mpich/7.4.0                      13) cray-libsci/16.06.1                   21) alps/5.2.4-2.0502.9774.31.12.gem
+  6) craype-interlagos                     14) udreg/2.3.2-1.0502.10518.2.17.gem     22) rca/1.0.0-2.0502.60530.1.63.gem
+  7) lustredu/1.4                          15) ugni/6.0-1.0502.10863.8.28.gem        23) atp/2.0.2
+  8) xalt/0.5.3                            16) pmi/5.0.9-1.0000.10911.175.4.gem      24) PrgEnv-gnu/5.2.82
+</pre>
+
+* python -v returns /usr/lib64/python2.6/site.pyc matches /usr/lib64/python2.6/site.py
+
+* using install_inputs.txt invoke ./ucvm_setup.py
+
+<pre>
+/lustre/atlas/proj-shared/geo112/pmaech/ucvmc_src/UCVMC> ./ucvm_setup.py < install_inputs.txt &> install_results.txt &
+[1] 37167
+pmaech@titan-ext7:/lustre/atlas/proj-shared/geo112/pmaech/ucvmc_src/UCVMC> tail -f install_results.txt
+configure.ac:6: installing `./install-sh'
+configure.ac:6: installing `./missing'
+libsrc/Makefile.am:29: `%'-style pattern rules are a GNU make extension
+checking for a BSD-compatible install... /usr/bin/install -c
+checking whether build environment is sane... yes
+</pre>
