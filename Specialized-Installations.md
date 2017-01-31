@@ -197,5 +197,19 @@ Backups	States if the data is automatically duplicated for disaster recovery pur
 Purged	Period of time, post-file-creation, after which a file will be marked as eligible for permanent deletion.
 Retention	Period of time, post-account-deactivation or post-project-end, after which data will be marked as eligible for permanent deletion.
 </pre>
-### Referencing the bin directories
+### Example Calling UCVM installed in Shared directory
 The UCVMC binaries require command line parameters to the binary, and to the ucvm.conf file. a script that runs the ucvm_query pointing at a shared directory looks like this:
+<pre>
+#!/bin/bash
+#    Begin PBS directives
+#PBS -A geo112
+#PBS -N ucvm_accept_test
+#PBS -j oe
+#PBS -l walltime=0:15:00,nodes=1
+#PBS -l gres=atlas1%atlas2
+#    End PBS directives and begin shell commands
+cd $PROJWORK/geo112/pmaech/ucvm
+date
+aprun -n 1 ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmsi < $HOME/meshes/test_latlons.txt > $HOME/meshes/query_results.txt
+</pre>
+This points to ucvm installatioin directory, invokes the binary and points to the ucvm.conf in the shared directory, but references input and outputs from a personal account directory.
