@@ -13,6 +13,8 @@ The olcf file system home directories are on /ccs/home/$USER. These directories 
 
 * We identify a lustre filesystem for the UCVM source and installation directories. Recommended are $PROJWORK/projid with 100GB storage. $memberwork/projid is only 10GB storage.
 
+* It would be nice if Titan has a git client. Otherwise we will need to upload a tar of the distribution.
+
 ### Determine modules
 Previous installations on Titan suggest the UCVM will build with the GNU compilers.
 
