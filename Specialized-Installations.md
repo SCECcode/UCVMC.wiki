@@ -94,3 +94,37 @@ libsrc/Makefile.am:29: `%'-style pattern rules are a GNU make extension
 checking for a BSD-compatible install... /usr/bin/install -c
 checking whether build environment is sane... yes
 </pre>
+
+Eventually printed this:
+
+<pre>
+
+Done installing UCVM!
+
+Thank you for installing UCVM. Please export the following library paths (note this is in Bash format):
+	LD_LIBRARY_PATH=/lustre/atlas/proj-shared/geo112/pmaech/ucvm/lib/euclid3/lib:$LD_LIBRARY_PATH
+	LD_LIBRARY_PATH=/lustre/atlas/proj-shared/geo112/pmaech/ucvm/lib/proj-4/lib:$LD_LIBRARY_PATH
+	LD_LIBRARY_PATH=/lustre/atlas/proj-shared/geo112/pmaech/ucvm/model/cvms426/lib:$LD_LIBRARY_PATH
+	LD_LIBRARY_PATH=/lustre/atlas/proj-shared/geo112/pmaech/ucvm/model/cencal/lib:$LD_LIBRARY_PATH
+	export LD_LIBRARY_PATH
+
+We recommend adding the above lines to the end of your ~/.bashrc file so that
+they are preserved for the next time you login.
+
+Once you have set these environment variables, return to the UCVMC source directory and type
+make check
+This will run the UCVMC unite and acceptance tests. If all tests pass. UCVMC is correctly installed
+and ready to use on your computer.
+
+To try out ucvm, once the tests pass, move to the UCVMC installation directory, and run an example query.
+
+As an example:
+cd /lustre/atlas/proj-shared/geo112/pmaech/ucvm
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/test_latlons.txt
+You will then see the following output:
+Using Geo Depth coordinates as default mode.
+ -118.0000    34.0000      0.000    280.896    390.000       cvms 696.491    213.000   1974.976       none      0.000      0.000 0.000      crust    696.491    213.000   1974.976
+
+A copy of all the commands to setup UCVM has been saved at ./setup_log.sh
+
+</pre>
