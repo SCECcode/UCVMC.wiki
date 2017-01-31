@@ -40,6 +40,18 @@ Then test runs need to run on the compute nodes, not the head nodes. so we must 
 
 * cd there and git clone https://github.com/SCECcode/UCVMC.git
 
-* cd largefiles/ and run ./get_large_files.py
+* cd largefiles/ and run ./get_large_files.py This download took at least 30 minutes.
+
+* ./check_largefiles_md5.py
+
+* Create install_inputs.txt containing
+<pre>
+/lustre/atlas/proj-shared/geo112/pmaech/
+yes
+yes
+yes
+yes
+yes
+</pre>
 
 * 
