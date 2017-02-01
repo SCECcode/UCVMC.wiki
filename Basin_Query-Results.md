@@ -1,15 +1,12 @@
-## basin_query
+### basin_query
 The input file to the basin_query is slightly different than the input file to ucvm_query. The basin_query input file does not include the depth, only the lat/lon.
 
 On the command line, the user specifies the Vs value, and the input file.
 <pre>
-
 -bash-4.2$ ./bin/basin_query -f ./conf/ucvm.conf -m cvmsi -v 2500 < ./tests/test_latlonsonly.txt > ./basin_query_results.txt
 
 This query returns
-
  -118.0000    34.0000   1940.000   4660.000
-
 <pre>
 
 ### Return parameters
