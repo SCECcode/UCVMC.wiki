@@ -1,4 +1,4 @@
-UCVMC standard installation is on a recent Linux system. In some cases, we note details of the process of installing UCVM on alternative systems here.
+UCVMC standard installation is on an current Linux system. On this page, we describe details involved in installing UCVM on alternative systems, including supercomputers.
 
 ## OLCF Titan
 General guidance is to avoid use of IOBUF modules on Titan due to naming conflicts with some of the UCVM packages. We document our installation process for Titan below.
