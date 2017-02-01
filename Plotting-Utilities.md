@@ -1,5 +1,30 @@
 UCVMC distribution contains a number of plotting utilities. These can be run using user input prompts, or they can use command line parameter to specify the CVM information to be plotted. In most cases, these routines write to an XWindow. The following examples may help use these routines.
 
+### Plotting Example
+An example of a UCVM cross_section plot. In a properly configured UCVM computer, the user can run the following command:
+<pre>
+
+-bash-4.2$ ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.75 -h 100 -v 10 -d vs -c cvms -a s -s 0 -e 4000
+Using parameters:
+
+lat1 = 34.0
+data_type = vs
+lat2 = 34.0
+cvm_selected = cvms
+ending_depth = 4000
+horizontal_spacing = 100
+color = s
+lon1 = -118.75
+vertical_spacing = 10
+lon2 = -117.75
+starting_depth = 0
+
+Retrieving data. Please wait...
+</pre>
+
+The resulting plot, showing Vs variations from the CVM-S4 velocity model is shown here:
+[Cross Section Plot CVM-S4 of Vs values (0-4000km)](http://hypocenter.usc.edu/research/ucvmc/plots/CVMS4_Vs_0_4000.png)
+
 ### Plotting Tools Overview
 Current UCVMC plotting scripts combine several function into specialized plotting scripts. The user defines a region of interest, usually by defining the bottom point (southern and eastern most) lat,lon and then an upper point (the northern, and most eastern point), and resolution information. Then the plotting scripts discritized the region, determined a collectionon of lat,lons, depths to query the model. Then for each geographical point, it queries the selected model through UCVM, and collects the returned values. It then calls a matplotlib script to display the plots. The colors in the plots show how some velocity model parameter such as Vp, Vs, or rho varies throughout the region.
 
