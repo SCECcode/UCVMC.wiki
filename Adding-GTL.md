@@ -8,6 +8,7 @@ ucvm_query returns both the original model Vs values, and the modified Vs values
 
 In this example, the native material properties are returned in columns 6,7,8 and the modified (or combined) values are returned in columns 14,15,16. In nearly all cases, the GTL modifications are made for material properties in top 300-500m, and do not effect properties below that.
 
+ucvm_query return values are:
 <pre>
 Col 0: lon - Input lon in decimal degrees
 Col 1: lat - Input latitude in decimal degree
