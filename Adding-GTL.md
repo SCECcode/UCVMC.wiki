@@ -6,11 +6,32 @@ The basic ucvm_query method provides a command line (and API) option to add GTL 
 
 ucvm_query returns both the original model Vs values, and the modified Vs values when this option is used. The modified values are returned in the "combined" data columns of the ucvm_query return string.
 
-In this example, the native material properties are returned in columns 11,12,13 and the modified (or combined) values are returned in columns 14,15,16. In nearly all cases, the GTL modifications are made for material properties in top 300-500m, and do not effect properties below that.
+In this example, the native material properties are returned in columns 6,7,8 and the modified (or combined) values are returned in columns 14,15,16. In nearly all cases, the GTL modifications are made for material properties in top 300-500m, and do not effect properties below that.
+
+<pre>
+Col 0: lon - Input lon in decimal degrees
+Col 1: lat - Input latitude in decimal degree
+Col 2: Z  - Input depth (or elevation) in meters
+Col 3: elevation - Returned elevation (m) from UCVMC Digital Elevation Map
+Col 4: vs30_from_Map - Returned Vs30 (m/s) from a Wills-Wald site type to Vs30 relationship (for points in California), or from Wald topography relation (outside of California)
+Col 5: cvm_name - Input name of user specified CVM that was queried
+Col 6: cvm_vp(m/s) - Returned Vp (m/s) from specified CVM
+Col 7: cvm_vs(m/s) - Returned Vs (m/s) from specified CVM
+Col 8: cvm_rho(kg/m3) - Returned density (kg/m3) from specified CVM
+Col 9: gtl_name - Geotechnical used to modify values in top 350m
+Col 10: gtl_vp - Geotechnical layer Vp
+Col 11: gtl_vs - Geotechnical Layer Vs
+Col 12: gtl_rho - Geotechincal layer rho
+Col 13: combining_algorithm_name - Name of algorigthm used to combine base model and GTL
+Col 14: combined_vp - Returned Vp based on base model and GTL
+Col 15: combined_vs - Returned Vs based on base model and GTL
+Col 16: combined_rho - Returned rho based on base model and GTL
+</pre>
 
 <pre>
  -118.0000    34.0000      0.000    280.896    390.000         1d   5000.000   2886.751   2654.500     elygtl      0.000    390.000      0.000        ely    824.177    195.000   1084.062
 </pre>
+
 
 ### Ely-Jordan GTL method
 UCVM provides a method for integrating low surface Vs values into the top 0-350m (user defined) of existing velocity models. This is useful because in some cases, existing velocity models do not provide detailed near surface velocity values. The UCVM supported optional GTL is based on the Ely-Jordan method that uses the surface site characteristics as an observation that can be used to provide an estimated near surface Vs value. The method then smoothly merges this surface-based Vs estimate into the underlying model Vs using a interpolation scheme developed by Ely.
