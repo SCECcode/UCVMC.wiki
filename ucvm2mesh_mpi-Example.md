@@ -4,6 +4,13 @@ ucvm can be used to generate large meshes. a parallel version of the meshing cod
 ### Example mesh
 The configuration below create the following mesh, using ucvm2mesh_mpi
 
+### Submitting job on Titan
+
+Notice: ucvm2mesh-mpi is meant to be run as a MPI job, not as a standalone executable.
+The command ucvm2mesh-mpi generates a mesh in either IJK-12, IJK-20, IJK-32, or SORD format. Unlike its serial version, ucvm2mesh this command can use multiple cores to generate the mesh. It does so by reading in the specifications in a given configuration file.
+This mesh can then be used in forward 3D wave propagation simulation software such as AWP-ODC.
+mpirun -np 768 ucvm2mesh-mpi -f ./ucvm2mesh_example.conf
+
 ### configuration file
 <pre>
 
