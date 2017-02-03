@@ -2,17 +2,34 @@
 UCVMC is developed for computers that use recent Linux distributions. It uses GNU automake, C and Fortran compilers, and Python 2.7. It is possible that UCVM will build and run on other computers, but we currently support only Linux distributions with specific compiler and software versions. The target computing environment is the USC HPC system.
 
 We define a reference target computing environment. We use the reference environment for development and testing. This is the supported computing environment. The software may work in other environments, but the reference environment is the supported environment. This environment matches the USC HPC cluster computing environment.
-* Centos 5.6
-* gnu C, 
-* gfortran 4.5
-* Python 2.7
-* Anaconda Python packages
-* Git client
-* vi or emacs
 
-To build the parallel UCVMC binaries, the following libraries are needed:
-* MPI
-* MPICH
+* Linux operating system (e.g. CentOS 7 Linux) x86_64-linux
+* vi or emacs
+* Automake, Autoconf build tools for Linux
+* Git client
+* GNU gcc/gfortran compilers version 4.8.5
+* Python 2.7.11 (Anaconda 4.0.0 (64-bit)
+* Autotools build software for Linux
+* Euclid Etree library: http://www.cs.cmu.edu/~euclid/ (provided during installation)
+* Proj.4 projection library: http://trac.osgeo.org/proj/ (provided during installation)
+
+Optional Software for building MPI binaries:
+
+* mpich 1.2.6
+* openmpi 1.8.8
+
+The following California velocity models packages are included as part of a standard UCVMC installation. Each of these models is downloaded during the installation process:
+
+* SCEC CVM-H v15.1
+* SCEC CVM-S4
+* SCEC CVM-S4.26
+* SCEC CVM-S4.26.M01
+* USGS BayArea Velocity Model 0.8.3
+
+Two 1D models are defined in the ucvm codebase:
+
+* Southern California 1D Velocity Model
+* Northridge Region 1D Velocity Model
 
 ###Standard UCVMC installation requires the following considerations:
 
@@ -26,7 +43,7 @@ The UCVMC application is built using gnu automake tools. These automake tools ex
 
 The basic steps to building the application are:
 
-1. Identify the directories on the installation computer that have sufficient storage for the source directory, the installation directory, and the largefiles collection. Users should also confirm that the installation system has the required compilers (GNU C and Fortran) and Python 2.7 (we recommend anaconda distribution) installed.
+1. Identify the directories on the installation computer that have sufficient storage for the source directory, the installation directory, and the largefiles collection. Users should also confirm that the installation system has the required compilers (GNU C and Fortran) and Python 2.7 (we recommend the Anaconda distribution, a free commercial python distribution that includes many optional python packages) installed.
 
 2. Check the distribution out from github with:
 git clone https://github.com/SCECCode/UCVMC.git
@@ -79,7 +96,9 @@ We recommend adding the above lines to the end of your ~/.bashrc file so that
 they are preserved for the next time you login.
 
 Once you have set these environment variables, return to the UCVMC source directory and type
+
 make check
+
 This will run the UCVMC unite and acceptance tests. If all tests pass. UCVMC is correctly installed
 and ready to use on your computer.
 
@@ -88,11 +107,12 @@ To try out ucvm, once the tests pass, move to the UCVMC installation directory, 
 As an example:
 cd /home/scec-00/maechlin/t1
 ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/test_latlons.txt
+
 You will then see the following output:
+
 Using Geo Depth coordinates as default mode.
  -118.0000    34.0000      0.000    280.896    390.000       cvms 696.491    213.000   1974.976       none      0.000      0.000 0.000      crust    696.491    213.000   1974.976
 
-A copy of all the commands to setup UCVM has been saved at ./setup_log.sh
 </pre>
 
 8. Edit your .bash_profile and add LD_libary_path information to it. Edit your python path to include the python utility directory. The environment variable paths that must be set are shown below.
