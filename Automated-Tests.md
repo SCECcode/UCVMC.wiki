@@ -3,7 +3,7 @@ UCVMC distribution contains a set of test programs and scripts. The UCVMC distri
 ## Invoking Model Tests
 
 ## Invoking UCVMC 
-The standard method for running the UCVMC tests is to build the distribution, setup the required environment variables in .bash_profile including LD_LOIBRAY_PATH and PYTHON_PATH. Then in the home source directory home, the user runs 
+The standard method for running the UCVMC tests is to build the distribution, setup the required environment variables in .bash_profile including LD_LIBRARY_PATH and PYTHON_PATH. Then in the home source directory home, the user runs 
 %make check
 
 This command will run the UCVMC unittest, acceptance test suite, and a python acceptance test script. When these are run, the following tests are performed:
