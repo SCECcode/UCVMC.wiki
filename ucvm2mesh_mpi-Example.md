@@ -55,3 +55,6 @@ meshtype=IJK-12
 # Location of scratch dir
 scratch=/lustre/scratch/user/scratch
 </pre>
+
+Older, but more detailed documentation on ucvm2mesh is posted on a SCEC website at:
+[UCVM Documentation](https://scec.usc.edu/scecpedia/UCVM_13.9.0_User_Guide#ucvm2mesh_Configuration_File_Format)
