@@ -45,10 +45,12 @@ The basic steps to building the application are:
 
 1. Identify the directories on the installation computer that have sufficient storage for the source directory, the installation directory, and the largefiles collection. Users should also confirm that the installation system has the required compilers (GNU C and Fortran) and Python 2.7 (we recommend the Anaconda distribution, a free commercial python distribution that includes many optional python packages) installed.
 
-2. Check the distribution out from github with:
+2. Move to the UCVM source directory. This should be on a filesystem with at least 25GB of free disk space. Check the UCVMC distribution out from github with:
+
 git clone https://github.com/SCECCode/UCVMC.git
 
 3. Move to the UCVMC/largefiles subdirectory, the user will run:
+
 ./get_large_files.py
 
 The script will display the message below when all required large files are downloaded:
@@ -92,8 +94,8 @@ Thank you for installing UCVM. Please export the following library paths (note t
 	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/model/cencal/lib:$LD_LIBRARY_PATH
 	export LD_LIBRARY_PATH
 
-We recommend adding the above lines to the end of your ~/.bashrc file so that
-they are preserved for the next time you login.
+We recommend adding the above lines to your ~/.bash_profile file, and invoking your .bash_profile from our .bashrc so that
+these environment variables are set the next time you login.
 
 Once you have set these environment variables, return to the UCVMC source directory and type
 
@@ -118,6 +120,7 @@ Using Geo Depth coordinates as default mode.
 8. Edit your .bash_profile and add LD_libary_path information to it. Edit your python path to include the python utility directory. The environment variable paths that must be set are shown below.
 
 9. Move back to the UCVMC source home directory and type:
+
 make check
 
 This will run the unit_tests, acceptance_tests, and additional acceptance test scripts. If all the tests pass, UCVMC is ready to be used on your system.
@@ -133,7 +136,8 @@ yes
 yes
 yes
 
-8. in ucvm src home directory
+8. In ucvm src home directory
+
 ./ucvm_setup.py < install_inputs.txt &> install_results.log &
 
 9. The automake, configure, install process takes about 10 minutes on a recent laptop level system.
