@@ -1,15 +1,17 @@
 ### Model Names and Abbreviations
 CVM names and naming conventions within UCVM can be confusing, largely because the CVM model names and abbreviations have changed during UCVM development, and there is not consistent use throughout the software and documentation. 
 
-UCVM users need to know the velocity model of interest, and then the abbreviation that UCVM uses to refer to the CVM of interest. The following tables briefly describes the standard CVM models available through UCVM, and the abbreviation used by the UCVM software to refer to each model. 
+UCVM users need to know the velocity model of interest, and then the abbreviation that UCVM uses to refer to the CVM of interest. The following tables briefly describes the standard CVM models available through UCVM, and the abbreviation used by the UCVM software to refer to each model.
 
-* Hadley-Kanamori derived 1d crustal model : **1d**
-* LA Basin region 1d crustal model: **bbp1d**
-* CVM-H v15.1 : **cvmh**
-* CVM-S4 : **cvms**
-* CVM-S4.26 : **cvms5**
-* CVM-S4.26.M01 : **cvmsi**
-* USGS Central California Velocity Model v08.3 : **cencal**
+Model Name | Description | UCVM Abbreviation
+-----------|-------------|------------------
+CVM-H      | Southern California Velocity Model developed by Harvard Structural Geology Group with optional geotechnical layer | cvmh
+CVM-S4     | Southern California Velocity Model developed by SCEC, Caltech, USGS Group with geotechnical layer | cvms
+CVM-S4.26  | Tomography improved version of CVM-S4 with no geotechnical layer | cvms5
+CVM-S4.26.M01 | CVM-S4.26 with added geotechnical layer | cvmsi
+USGS Bay Area | USGS developed San Francisco and Central California velocity model | cencal
+Modified Hadley Kanamori 1D  | Southern California regional 1D model based on Hadley-Kanamori model | 1d
+Northridge Region 1D | Los Angeles Region 1D model used in SCEC Broadband Platform | bbp1d
 
 This table shows the standard scientific name for each model (on the left), and the model abbreviations used by UCVM in column 2. It is the abbreviation listed in column 2 that is used to specify the model of interest when calling UCVM. The sections below describe each of these registered models.
 
