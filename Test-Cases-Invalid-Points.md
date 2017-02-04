@@ -33,6 +33,7 @@ We define point in the air, and query by elevation.
 
 ### CVMS Air Values
 
+We define a point above ground, and query by depth
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < invalid_pts.txt
 Using Geo Depth coordinates as default mode.
