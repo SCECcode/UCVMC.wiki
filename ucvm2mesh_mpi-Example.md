@@ -36,6 +36,12 @@ Some cluster require that all executables are statically linked. The default ucv
 
 ### Example processor division.
 To figure our how to divide your ucvm2mesh-mpi job onto multiple processors, first calculate the total mesh points. We will use the following example, which defines a 1760800 mesh point mesh.
+<pre>
+# Number of cells along each dim
+nx=384
+ny=248
+nz=25
+</pre>
 
 To divide the ucvm queries among several processors, we need to specify the length, width, and depth of our simulation volume. The length of the volume is defined as nx * spacing, the width is ny * spacing, and the depth is nz * spacing.
 
