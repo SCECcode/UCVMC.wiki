@@ -23,6 +23,12 @@ If we use query by elevation, CVM-H returns Vs value of zero, and a Vp value of 
  -118.5000    33.8750      0.000    -59.997    180.000       cvmh      0.000      0.000   1000.000       none      0.000      0.000      0.000      crust      0.000      0.000   1000.000
 </pre>
 
+If we define a point with a negative elevation, and cvm-h returns properties at that elevation:
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh -c ge < invalid_pts.txt
+ -118.2860    34.0330   -500.000     60.386    280.000       cvmh   2071.023    612.951   1936.457       none      0.000      0.000      0.000      crust   2071.023    612.951   1936.457
+</pre>
+
 ### CVMH Air Values
 We define point in the air, and query by elevation. 
 
@@ -39,3 +45,7 @@ We define a point above ground, and query by depth
 Using Geo Depth coordinates as default mode.
  -118.2860    34.0330   -500.000     60.386    280.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
 </pre>
+
+### Points outside coverage region without background model
+Models without background models include cvmh, cvm-s4.26, cvms5, and cencal. We test these for a point outside their defined regions. Use Phoenix AZ as the query point.
+
