@@ -7,7 +7,7 @@ where: -h This help message
 -f Configuration file. Default is ./ucvm.conf. 
 -i Interval between query points along z-axis (m, default is 1) 
 -m Comma delimited list of crustal/GTL models to query in order
-<pre>
+</pre>
 
 Example of query uses this input file:
 <pre>
