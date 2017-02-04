@@ -47,6 +47,15 @@ Model CVM-S4.26 with no gtl
  -120.0000    33.0000      0.000
 </pre>
 
+Model CVM-S4.26 with 1D background model
+<pre>
+-bash-4.2$ ./bin/vs30_query -f ./conf/ucvm.conf -m cvms5,1d < test_latlonsonly.txt
+ -118.0000    34.0000    925.255
+ -118.5000    34.5000   1131.339
+ -119.0000    33.0000   2860.827
+ -120.0000    33.0000   2886.751
+</pre>
+
 Model CVM-S4.26.M01 with gtl
 <pre>
 -bash-4.2$ ./bin/vs30_query -f ./conf/ucvm.conf -m cvmsi < test_latlonsonly.txt
