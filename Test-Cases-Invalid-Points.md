@@ -23,4 +23,16 @@ If we use query by elevation, CVM-H returns Vs value of zero, and a Vp value of 
  -118.5000    33.8750      0.000    -59.997    180.000       cvmh      0.000      0.000   1000.000       none      0.000      0.000      0.000      crust      0.000      0.000   1000.000
 </pre>
 
-###
+### CVMH Air Values
+We define point in the air, and query by elevation. 
+
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh -c ge < invalid_pts.txt
+ -118.2860    34.0330    500.000     60.386    280.000       cvmh      0.000      0.000   1000.000       none      0.000      0.000      0.000      crust      0.000      0.000   1000.000
+</pre>
+
+### CVMS Air Values
+
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < invalid_pts.txt
+Using Geo Depth coordinates as default mode.
+ -118.2860    34.0330   -500.000     60.386    280.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
