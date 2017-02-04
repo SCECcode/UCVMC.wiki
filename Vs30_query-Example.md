@@ -18,11 +18,40 @@ Example of query uses this input file:
 -120.0 33.0
 </pre>
 
-and returns these results.
+The follow calls show return values from different CVMs.
+
+Model CVM-H with no gtl
 <pre>
 -bash-4.2$ ./bin/vs30_query -f ./conf/ucvm.conf -m cvmh < test_latlonsonly.txt
  -118.0000    34.0000    969.300
  -118.5000    34.5000   2381.450
  -119.0000    33.0000   3087.574
  -120.0000    33.0000   3035.540
+</pre>
+
+Model CVM-S4 with gtl
+<pre>
+-bash-4.2$ ./bin/vs30_query -f ./conf/ucvm.conf -m cvms < test_latlonsonly.txt
+ -118.0000    34.0000    350.963
+ -118.5000    34.5000    446.394
+ -119.0000    33.0000   2886.751
+ -120.0000    33.0000   2886.751
+</pre>
+
+Model CVM-S4.26 with no gtl
+<pre>
+-bash-4.2$ ./bin/vs30_query -f ./conf/ucvm.conf -m cvms5 < test_latlonsonly.txt
+ -118.0000    34.0000    925.255
+ -118.5000    34.5000   1131.339
+ -119.0000    33.0000   2860.827
+ -120.0000    33.0000      0.000
+</pre>
+
+Model CVM-S4.26.M01 with gtl
+<pre>
+-bash-4.2$ ./bin/vs30_query -f ./conf/ucvm.conf -m cvmsi < test_latlonsonly.txt
+ -118.0000    34.0000    350.963
+ -118.5000    34.5000    490.469
+ -119.0000    33.0000   2809.372
+ -120.0000    33.0000   2886.751
 </pre>
