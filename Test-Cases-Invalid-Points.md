@@ -33,6 +33,8 @@ We define point in the air, and query by elevation.
 
 ### CVMS Air Values
 
+<pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < invalid_pts.txt
 Using Geo Depth coordinates as default mode.
  -118.2860    34.0330   -500.000     60.386    280.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
+</pre>
