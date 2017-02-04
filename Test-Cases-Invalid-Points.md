@@ -23,6 +23,25 @@ Using Geo Depth coordinates as default mode.
  -118.5000    33.8750      0.000    -59.997    180.000      cvms5   1370.812    825.000   2017.052       none      0.000      0.000      0.000      crust   1370.812    825.000   2017.052
 </pre>
 
+Change the query to a negative depth of -500m:
+
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < invalid_pts.txt
+Using Geo Depth coordinates as default mode.
+ -118.5000    33.8750   -500.000    -59.997    180.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
+
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmsi < invalid_pts.txt
+Using Geo Depth coordinates as default mode.
+ -118.5000    33.8750   -500.000    -59.997    180.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
+
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5 < invalid_pts.txt
+Using Geo Depth coordinates as default mode.
+ -118.5000    33.8750   -500.000    -59.997    180.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
+
+</pre>
+
+
+### Query by Elevation Model
 CVM-H provides query by elevation and query by depth. When query by depth (the default) is used, the query is interpretted to mean depth below surface of the earth, not depth below surface of the water.
 
 
