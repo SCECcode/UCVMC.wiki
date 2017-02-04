@@ -2,13 +2,30 @@ Users may provide data points outside the defined region for the specified model
 
 We will start with CVM-H because is has a define error returns for points in the air, points in water, and outside its defined coverage region.
 
-### CVM-H Water values
-CVM-H provides query by elevation and query by depth. When query by depth (the default) is used, the query is interpretted to mean depth below surface of the earth, not depth below surface of the water.
-
+### Points in Water
 We select a point in the Santa Monica Bay:
 <pre>
 -118.5 33.875 0.0
 </pre>
+
+Models that query by depth (CVM-S4, CVM-S4.26, CVM-S4.26.M01) interpret depth as depth below ground, so points in water are negative above ground
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < invalid_pts.txt
+Using Geo Depth coordinates as default mode.
+ -118.5000    33.8750      0.000    -59.997    180.000       cvms    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.97
+
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmsi < invalid_pts.txt
+Using Geo Depth coordinates as default mode.
+ -118.5000    33.8750      0.000    -59.997    180.000      cvmsi    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
+
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5 < invalid_pts.txt
+Using Geo Depth coordinates as default mode.
+ -118.5000    33.8750      0.000    -59.997    180.000      cvms5   1370.812    825.000   2017.052       none      0.000      0.000      0.000      crust   1370.812    825.000   2017.052
+</pre>
+
+CVM-H provides query by elevation and query by depth. When query by depth (the default) is used, the query is interpretted to mean depth below surface of the earth, not depth below surface of the water.
+
+
 
 We query a point in water, and query by depth
 <pre>
