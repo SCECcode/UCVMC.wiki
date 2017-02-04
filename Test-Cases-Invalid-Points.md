@@ -47,5 +47,34 @@ Using Geo Depth coordinates as default mode.
 </pre>
 
 ### Points outside coverage region without background model
-Models without background models include cvmh, cvm-s4.26, cvms5, and cencal. We test these for a point outside their defined regions. Use Phoenix AZ as the query point.
+Models without background models include cvmh, cvm-s4.26, and cencal. We test these for a point outside their defined regions. Use Phoenix AZ as the query point.
 
+<pre>
+-112.0749   33.4494  330.0   Phoenix, AZ
+</pre>
+
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh < invalid_pts.txt
+Using Geo Depth coordinates as default mode.
+ -112.0749    33.4494    330.000    330.634    249.606       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
+
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5 < invalid_pts.txt
+Using Geo Depth coordinates as default mode.
+ -112.0749    33.4494    330.000    330.634    249.606       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
+
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cencal < invalid_pts.txt
+Using Geo Depth coordinates as default mode.
+ -112.0749    33.4494    330.000    330.634    249.606       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
+</pre>
+
+CVM-S4 and CVM-S4.26.M01 add a background model, so they return values for this point
+
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmsi < invalid_pts.txt
+Using Geo Depth coordinates as default mode.
+ -112.0749    33.4494    330.000    330.634    249.606      cvmsi   5000.000   2886.751   2654.500       none      0.000      0.000      0.000      crust   5000.000   2886.751   2654.500
+
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < invalid_pts.txt
+Using Geo Depth coordinates as default mode.
+ -112.0749    33.4494    330.000    330.634    249.606       cvms   5000.000   2886.751   2654.500       none      0.000      0.000      0.000      crust   5000.000   2886.751   2654.500
+</pre>
