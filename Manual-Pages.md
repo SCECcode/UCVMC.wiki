@@ -334,8 +334,66 @@ Linux                                                      January 25, 2017
 * ucvm2etree-extract-MPI.1
 
 # UCVM Mesh Utilities
-* mesh-strip-ijk.1
-* mesh-op.1
+##mesh-strip-ijk.1
+<pre>
+UCVM(1)                   BSD General Commands Manual                  UCVM(1)
+
+NAME
+     mesh-strip-ijk
+
+SYNOPSIS
+     mesh-strip-ijk inmesh format outmesh
+
+DESCRIPTION
+     The command mesh-strip-ijk converts an IJK-20 or IJK-32 mesh, inmesh, to an IJK-12 formatted mesh, outmesh.
+
+     inmesh   The input mesh in IJK-20 or IJK-32 format.
+
+     format   The format of the input mesh (IJK-20 or IJK-32).
+
+     outmesh  The resulting IJK-12 mesh.
+
+EXAMPLE
+     mesh-strip-ijk ijk20_mesh IJK-20 output_mesh
+
+SEE ALSO
+     mesh-check(1), mesh-op(1)
+
+Linux                          February 6, 2017                          Linux
+</pre>
+
+##mesh-op.1
+<pre>
+UCVM(1)                   BSD General Commands Manual                  UCVM(1)
+
+NAME
+     mesh-op
+
+SYNOPSIS
+     mesh-op op inmesh1 inmesh2 format outmesh
+
+DESCRIPTION
+     The command mesh-op subtracts inmesh2 from inmesh1 and outputs the difference to outmesh.
+
+     op       The operation. Currently the only supported operation is "diff".
+
+     inmesh1  The first mesh to read.
+
+     inmesh2  The second mesh to read.
+
+     format   Supported formats include IJK-12, IJK-20, and IJK-32.
+
+     outmesh  The mesh that represents inmesh1 - inmesh2.
+
+EXAMPLE
+     mesh-op diff ./inmesh1 ./inmesh2 IJK-12 ./outmesh
+
+SEE ALSO
+     mesh-check(1), mesh-strip-ijk(1)
+
+Linux                          February 6, 2017                          Linux
+</pre>
+
 ##mesh-check.1
 <pre>
 UCVM(1)                   BSD General Commands Manual                  UCVM(1)
@@ -363,6 +421,7 @@ SEE ALSO
 
 Linux                          February 6, 2017                          Linux
 </pre>
+
 # UCVM Topography and Vs30 Programs
 ##grd_query
 <pre>
@@ -399,6 +458,7 @@ SEE ALSO
 
 Linux                          February 6, 2017                          Linux
 </pre>
+
 ##grd2etree
 <pre>
 UCVM(1)                   BSD General Commands Manual                  UCVM(1)
@@ -444,6 +504,7 @@ SEE ALSO
 
 Linux                          February 6, 2017                          Linux
 </pre>
+
 #Display Man Pages
 Man pages not on man path can be displayed with this command
 * man ./grd_query.1
