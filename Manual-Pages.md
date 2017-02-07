@@ -336,9 +336,35 @@ Linux                                                      January 25, 2017
 # UCVM Mesh Utilities
 * mesh-strip-ijk.1
 * mesh-op.1
-* mesh-check.1
+##mesh-check.1
+<pre>
+UCVM(1)                   BSD General Commands Manual                  UCVM(1)
 
+NAME
+     mesh-check
+
+SYNOPSIS
+     mesh-check input format
+
+DESCRIPTION
+     The command mesh-check does a basic quality assurance check of a mesh file. It checks to make sure that each
+     record in the file is of the correct size. Furthermore, it checks to make sure that each value is not NaN, infin-
+     ity, or negative.
+
+     input    The input mesh to check.
+
+     format   The mesh format. Can be either IJK-12, IJK-20, or IJK-32
+
+EXAMPLE
+     mesh-check new_mesh.mesh IJK-12
+
+SEE ALSO
+     mesh-op(1), mesh-strip-ijk(1)
+
+Linux                          February 6, 2017                          Linux
+</pre>
 # UCVM Topography and Vs30 Programs
+##grd_query
 <pre>
 UCVM(1)                   BSD General Commands Manual                  UCVM(1)
 
@@ -373,7 +399,7 @@ SEE ALSO
 
 Linux                          February 6, 2017                          Linux
 </pre>
-* grd2etree.1
+##grd2etree
 <pre>
 UCVM(1)                   BSD General Commands Manual                  UCVM(1)
 
