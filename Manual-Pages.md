@@ -327,11 +327,407 @@ SEE ALSO
 
 Linux                                                      January 25, 2017 
 </pre>
-* ecompact.1
-* ecoalesce.1
-* ucvm2etree-sort-MPI.1
-* ucvm2etree-merge-MPI.1
-* ucvm2etree-extract-MPI.1
+
+##ecompact.1
+<pre>
+
+UCVM(1)                   BSD General Commands Manual                  UCVM(1)
+
+NAME
+     ecompact
+
+SYNOPSIS
+     ecompact [-h] input output
+
+DESCRIPTION
+     The command ecompact helps compact an e-tree file that conforms either to CMU or SCEC standards.  It does this by
+     removing empty space in the Etree data structure. Usually, this command is run with ecoalesce as well.
+
+     Common Paramters
+
+     -h       Shows the help message.
+
+     input    E-tree input file. Typically, this was just extracted with the ucvm2etree utilities.
+
+     output   Compacted e-tree output.
+
+EXAMPLE
+     ecompact chino_hills.etree compacted_chino_hills.etree
+
+SEE ALSO
+     ecoalesce(1), ucvm2etree(1), ucvm2etree-extract-MPI(1), ucvm2etree-merge-MPI(1), ucvm2etree-sort-MPI(1)
+
+Linux                          February 6, 2017                          Linux
+</pre>
+
+##ecoalesce
+<pre>
+
+UCVM(1)                   BSD General Commands Manual                  UCVM(1)
+
+NAME
+     ecoalesce
+
+SYNOPSIS
+     ecoalesce [-h] input output
+
+DESCRIPTION
+     The command ecoalesce helps compact an e-tree file that conforms either to CMU or SCEC standards. It does this by
+     replacing eight adjacent octants with identical material properties at level N with a single octant containing
+     the same material properties at level N-1. Usually, this command is run with ecompact as well.
+
+     Common Paramters
+
+     -h       Shows the help message.
+
+     input    E-tree input file. Typically, this was just extracted with the ucvm2etree utilities.
+
+     output   Compacted e-tree output.
+
+EXAMPLE
+     ecoalesce chino_hills.etree compacted_chino_hills.etree
+
+SEE ALSO
+     ecompact(1), ucvm2etree(1), ucvm2etree-extract-MPI(1), ucvm2etree-merge-MPI(1), ucvm2etree-sort-MPI(1)
+
+Linux                          February 6, 2017                          Linux
+</pre>
+
+##ucvm2etree-sort-MPI
+<pre>
+UCVM(1)                   BSD General Commands Manual                  UCVM(1)
+
+NAME
+     ucvm2etree-sort-MPI
+
+SYNOPSIS
+     ucvm2etree-sort-MPI [-h] -f config
+
+DESCRIPTION
+     Notice: This command is intended to be run as a MPI job (e.g. mpirun ./ucvm-sort-MPI).  Please do not attempt to
+     run it as a regular process.
+
+     The command ucvm2etree-sort-MPI sorts the extracted components of an e-tree from the ucvm2etree-extract-MPI com-
+     mand. It does so by reading in the specifications in a given configuration file, config.
+
+     Specifically, it sorts the sub-etrees produced by ucvm2etree-extract-MPI so that each file is in local pre-order
+     (Z-order). Again, the is an embarrassingly parallel operation. Each rank in the job reads in one of the sub-
+     etrees produced by the previous program, sorts the octants in Z-order, and writes the sorted octants to a new
+     sub-etree.  The sorter must be run on 2^Y cores where Y>0. The worker pool must be large enough to allow each
+     worker to load all the octants from its assigned file into memory. By default, this octant limit is 20M octants.
+     If a rank reports that the size of the sub-etree exceeds memory capacity, the 20M buffer size constant may be
+     increased if memory allows, or alternatively, cvmbycols-extract-MPI may be rerun with a larger job size to reduce
+     the number of octants per file.
+
+     You would typically run this command after ucvm2etree-extract-MPI and before ucvm2etree-merge-MPI.
+
+     -h       Displays the help message.
+
+     -f       Uses configuration file, config.
+
+EXAMPLE
+     mpirun -np 768 ucvm2etree-sort-MPI -f ./ucvm2etree_example.conf
+
+     Where ucvm2etree_example.conf is:
+
+     # Domain corners coordinates (clockwise, degrees):
+
+     proj=geo-bilinear
+     lon_0=-119.288842
+     lat_0=34.120549
+
+     lon_1=-118.354016
+     lat_1=35.061096
+
+     lon_2=-116.846030
+     lat_2=34.025873
+
+     lon_3=-117.780976
+     lat_3=33.096503
+
+     # Domain dimensions (meters):
+     x-size=180000.0000
+     y-size=135000.0000
+     z-size=61875.0000
+
+     # Blocks partition parameters:
+     nx=32
+     ny=24
+
+     # Max freq, points per wavelength, Vs min
+     max_freq=0.5
+     ppwl=4.0
+     vs_min=200.0
+
+     # Max allowed size of octants in meters
+     max_octsize=10000.0
+
+     # Etree parameters and info
+     title=ChinoHills_0.5Hz_200ms
+     author=D_Gill
+     date=05/2011
+     outputfile=./cmu_cvmh_chino_0.5hz_200ms.e
+     format=etree
+
+     # UCVM parameters
+     ucvmstr=cvms
+     ucvm_interp_zrange=0.0,350.0
+     ucvmconf=../../conf/kraken/ucvm.conf
+
+     # Scratch
+     scratch=/lustre/scratch/scecdave/scratch
+
+     #
+     # Buffering parameters used by MPI version only
+     #
+     # Etree buffer size in MB
+     buf_etree_cache=128
+     # Max octants to buffer for flat file during extraction
+     buf_extract_mem_max_oct=4194304
+     # Max octants to save in flat file before reporting full during extraction
+     buf_extract_ffile_max_oct=16000000
+     # Max octants to read from input flat file during sorting
+     buf_sort_ffile_max_oct=20000000
+     # Minimum number of octants between reports during merging
+     buf_merge_report_min_oct=10000000
+     # MPI send/recv octant buffer size during merging
+     buf_merge_sendrecv_buf_oct=4096
+     # Etree read/write octant buffer size during merging
+     buf_merge_io_buf_oct=4194304
+
+SEE ALSO
+     ucvm2etree-sort-MPI(1), ucvm2etree-merge-MPI(1), ucvm2etree(1)
+
+Linux                          February 6, 2017                          Linux
+</pre>
+
+##ucvm2etree-merge-MPI
+<pre>
+UCVM(1)                   BSD General Commands Manual                  UCVM(1)
+
+NAME
+     ucvm2etree-merge-MPI
+
+SYNOPSIS
+     ucvm2etree-merge-MPI [-h] -f config
+
+DESCRIPTION
+     Notice: This command is intended to be run as a MPI job (e.g. mpirun ./ucvm-merge-MPI).  Please do not attempt to
+     run it as a regular process.
+
+     The command ucvm2etree-merge-MPI merges the sorted components of an e-tree from the ucvm2etree-sort-MPI command.
+     It does so by reading in the specifications in a given configuration file, config.
+
+     Specifically, it merges N locally sorted etrees in flat file format into a final, compacted etree. This is essen-
+     tially a merge sort on the keys from the addresses read from the local files. The cores at the lowest level of
+     the merge tree each read in octants from two flat files in pre-order, merge sort the two sets of addresses, then
+     pass the locally sorted list of addresses to a parent node for additional merging. This proceeds until the points
+     rise to rank 1 which has a completely sorted list of etree addresses. Rank 0 takes this sorted list and performs
+     a transactional append on the final Etree.
+
+     The merger must be run on 2^N cores. The program reads in input files that are in flat file format. In can output
+     a merged Etree in either Etree format or flat file format. Although, due to space considerations, it strips the
+     output flat file format to a pre-order list ot octants(16 byte key, 12 byte payload). The missing addr field is
+     redundant and can be regenerated from the key field.
+
+     You would typically run this command after ucvm2etree-extract-MPI and ucvm2etree-merge-MPI.
+
+     -h       Displays the help message.
+
+     -f       Uses configuration file, config.
+
+EXAMPLE
+     mpirun -np 768 ucvm2etree-merge-MPI -f ./ucvm2etree_example.conf
+
+     Where ucvm2etree_example.conf is:
+
+     # Domain corners coordinates (clockwise, degrees):
+
+     proj=geo-bilinear
+     lon_0=-119.288842
+     lat_0=34.120549
+
+     lon_1=-118.354016
+     lat_1=35.061096
+
+     lon_2=-116.846030
+     lat_2=34.025873
+
+     lon_3=-117.780976
+     lat_3=33.096503
+
+     # Domain dimensions (meters):
+     x-size=180000.0000
+     y-size=135000.0000
+     z-size=61875.0000
+
+     # Blocks partition parameters:
+     nx=32
+     ny=24
+
+     # Max freq, points per wavelength, Vs min
+     max_freq=0.5
+     ppwl=4.0
+     vs_min=200.0
+
+     # Max allowed size of octants in meters
+     max_octsize=10000.0
+
+     # Etree parameters and info
+     title=ChinoHills_0.5Hz_200ms
+     author=D_Gill
+     date=05/2011
+     outputfile=./cmu_cvmh_chino_0.5hz_200ms.e
+     format=etree
+
+     # UCVM parameters
+     ucvmstr=cvms
+     ucvm_interp_zrange=0.0,350.0
+     ucvmconf=../../conf/kraken/ucvm.conf
+
+     # Scratch
+     scratch=/lustre/scratch/scecdave/scratch
+
+     #
+     # Buffering parameters used by MPI version only
+     #
+     # Etree buffer size in MB
+     buf_etree_cache=128
+     # Max octants to buffer for flat file during extraction
+     buf_extract_mem_max_oct=4194304
+     # Max octants to save in flat file before reporting full during extraction
+     buf_extract_ffile_max_oct=16000000
+     # Max octants to read from input flat file during sorting
+     buf_sort_ffile_max_oct=20000000
+     # Minimum number of octants between reports during merging
+     buf_merge_report_min_oct=10000000
+     # MPI send/recv octant buffer size during merging
+     buf_merge_sendrecv_buf_oct=4096
+     # Etree read/write octant buffer size during merging
+     buf_merge_io_buf_oct=4194304
+
+SEE ALSO
+     ucvm2etree-extract-MPI(1), ucvm2etree-sort-MPI(1), ucvm2etree(1)
+
+Linux                          February 6, 2017                          Linux
+</pre>
+
+##ucvm2etree-extract-MPI
+<pre>
+UCVM(1)                   BSD General Commands Manual                  UCVM(1)
+
+NAME
+     ucvm2etree-extract-MPI
+
+SYNOPSIS
+     ucvm2etree-extract-MPI [-h] -f config
+
+DESCRIPTION
+     Notice: This command is intended to be run as a MPI job (e.g. mpirun ./ucvm-extract-MPI).  Please do not attempt
+     to run it as a regular process.
+
+     The command ucvm2etree-extract-MPI extracts components of an e-tree from the specifications in a given configura-
+     tion file, config.
+
+     Specifically, it divides the etree region into C columns for extraction. This is an embarrassingly parallel oper-
+     ation. A dispatcher (rank 0) farms out each column to a worker in a pool of N cores for extraction. Each worker
+     queries UCVM for the points in its column and writes a flat-file formatted etree. After program execution, there
+     are N sub-etree files, each locally unsorted. The extractor must be run on 2^Y + 1 cores where Y>0 and (2^Y) < C.
+     The output flat file format is a list of octants(24 byte addr, 16 byte key, 12 byte payload) in arbitrary Z-
+     order.
+
+     Since the number of points in a column depends on the minimum Vs values within that column, some columns will
+     have high octant counts and others will have very low octant counts. Having sub-etrees that vary greatly in size
+     is not optimal for the sorting operations that follow, so ucvm2etree-extract-MPI implements a simple octant bal-
+     ancing mechanism. When a worker has extracted more than X octants (the default 16M octants), it reports to the
+     dispatcher that it cannot extract any more columns and terminates.  This strategy approximately balances the sub-
+     etrees so that they may be loaded into memory by ucvm2etree-sort-MPI. In the case of very large extractions where
+     the dispatcher reports that all workers have reported they are full yet columns remain to be extracted, increase
+     the job size by a factor of 2 until there is room for all the columns.
+
+     You would typically run this command, followed by ucvm2etree-sort-MPI and ucvm2etree-merge-MPI.
+
+     -h       Displays the help message.
+
+     -f       Uses configuration file, config.
+
+EXAMPLE
+     mpirun -np 768 ucvm2etree-extract-MPI -f ./ucvm2etree_example.conf
+
+     Where ucvm2etree_example.conf is:
+
+     # Domain corners coordinates (clockwise, degrees):
+
+     proj=geo-bilinear
+     lon_0=-119.288842
+     lat_0=34.120549
+
+     lon_1=-118.354016
+     lat_1=35.061096
+
+     lon_2=-116.846030
+     lat_2=34.025873
+
+     lon_3=-117.780976
+     lat_3=33.096503
+
+     # Domain dimensions (meters):
+     x-size=180000.0000
+     y-size=135000.0000
+     z-size=61875.0000
+
+     # Blocks partition parameters:
+     nx=32
+     ny=24
+
+     # Max freq, points per wavelength, Vs min
+     max_freq=0.5
+     ppwl=4.0
+     vs_min=200.0
+
+     # Max allowed size of octants in meters
+     max_octsize=10000.0
+
+     # Etree parameters and info
+     title=ChinoHills_0.5Hz_200ms
+     author=D_Gill
+     date=05/2011
+     outputfile=./cmu_cvmh_chino_0.5hz_200ms.e
+     format=etree
+
+     # UCVM parameters
+     ucvmstr=cvms
+     ucvm_interp_zrange=0.0,350.0
+     ucvmconf=../../conf/kraken/ucvm.conf
+
+     # Scratch
+     scratch=/lustre/scratch/scecdave/scratch
+
+     #
+     # Buffering parameters used by MPI version only
+     #
+     # Etree buffer size in MB
+     buf_etree_cache=128
+     # Max octants to buffer for flat file during extraction
+     buf_extract_mem_max_oct=4194304
+     # Max octants to save in flat file before reporting full during extraction
+     buf_extract_ffile_max_oct=16000000
+     # Max octants to read from input flat file during sorting
+     buf_sort_ffile_max_oct=20000000
+     # Minimum number of octants between reports during merging
+     buf_merge_report_min_oct=10000000
+     # MPI send/recv octant buffer size during merging
+     buf_merge_sendrecv_buf_oct=4096
+     # Etree read/write octant buffer size during merging
+     buf_merge_io_buf_oct=4194304
+
+SEE ALSO
+     ucvm2etree-sort-MPI(1), ucvm2etree-merge-MPI(1), ucvm2etree(1)
+
+Linux                          February 6, 2017                          Linux
+
+</pre>
+
 
 # UCVM Mesh Utilities
 ##mesh-strip-ijk.1
@@ -362,7 +758,7 @@ SEE ALSO
 Linux                          February 6, 2017                          Linux
 </pre>
 
-##mesh-op.1
+##mesh-op
 <pre>
 UCVM(1)                   BSD General Commands Manual                  UCVM(1)
 
@@ -394,7 +790,7 @@ SEE ALSO
 Linux                          February 6, 2017                          Linux
 </pre>
 
-##mesh-check.1
+##mesh-check
 <pre>
 UCVM(1)                   BSD General Commands Manual                  UCVM(1)
 
