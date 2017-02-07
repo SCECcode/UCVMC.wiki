@@ -1,3 +1,4 @@
+### UCVM Query Programs
 ## ucvm_query
 <pre>
 NAME
@@ -85,6 +86,8 @@ SEE ALSO
 
 Linux                                                      January 25, 2017                                                      
 </pre>
+
+#UCVM Regular Meshing Programs
 ## ucvm2mesh
 <pre>
 NAME
@@ -229,6 +232,7 @@ SEE ALSO
 Linux                                                      January 25, 2017
 </pre>
 
+#UCVM Etree Mesh Programs
 ## ucvm2etree
 <pre>
 NAME
@@ -323,14 +327,17 @@ SEE ALSO
 
 Linux                                                      January 25, 2017 
 </pre>
-
+* ecompact.1
+* ecoalesce.1
 * ucvm2etree-sort-MPI.1
 * ucvm2etree-merge-MPI.1
 * ucvm2etree-extract-MPI.1
+
+# UCVM Mesh Utilities
 * mesh-strip-ijk.1
 * mesh-op.1
 * mesh-check.1
+
+# UCVM Topography and Vs30 Programs
 * grd_query.1
 * grd2etree.1
-* ecompact.1
-* ecoalesce.1
