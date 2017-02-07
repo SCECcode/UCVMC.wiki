@@ -339,5 +339,85 @@ Linux                                                      January 25, 2017
 * mesh-check.1
 
 # UCVM Topography and Vs30 Programs
-* grd_query.1
+<pre>
+UCVM(1)                   BSD General Commands Manual                  UCVM(1)
+
+NAME
+     grd_query
+
+SYNOPSIS
+     grd_query [-h] [-e] [-v] -d datadir [-b bkgdir] < file.in
+
+DESCRIPTION
+     The command grd_query queries data from a set of ArcGIS grid files in GridFloat format.
+
+     -h       Shows the help message.
+
+     -e       Employ GRD bathymetry heuristic.
+
+     -v       Employ GRD vs30 heuristic.
+
+     -d       Main ArcGIS Gridfloat data directory. Default is ./ned.
+
+     -b       Background/Bathymetry data directory. Default is ./bath.
+
+EXAMPLE
+     Input format is:
+             lon lat
+
+     Output format is:
+             lon lat val valid
+
+SEE ALSO
+     grd2etree(1)
+
+Linux                          February 6, 2017                          Linux
+</pre>
 * grd2etree.1
+<pre>
+UCVM(1)                   BSD General Commands Manual                  UCVM(1)
+
+NAME
+     grd2etree
+
+SYNOPSIS
+     grd2etree [-h] -f config
+
+DESCRIPTION
+     The command grd2etree extracts a SCEC-formatted Etree map from a set of DEM and Vs30 grid files in ArcGIS Grid-
+     float format.
+
+     Common Paramters
+
+     -h       Shows the help message.
+
+     -f       Specifies the location of the configuration file to use.
+
+EXAMPLE
+     grd2etree -f ./grd2float_sample.conf
+
+     Where grd2float_sample.conf looks like:
+
+     # grd2etree UCM Map config file
+
+     # Domain corners coordinates (degrees): proj=+proj=aeqd +lat_0=36.0 +lon_0=-120.0 +x_0=0.0 +y_0=0.0 lon_0=-129.75
+     lat_0=40.75 rot=55.0
+
+     # Domain dimensions (meters): x-size=1800000.0 y-size=900000.0
+
+     # Spacing spacing=250.0
+
+     # Etree parameters and info title=UCVM_Elev_Vs30_Map_Wills_Wald author=P_Small date=05/2011 output-
+     file=../../model/ucvm/ucvm.e
+
+     # Grid data directories elev_hr_dir=/home/scec-00/USER/opt/ned elev_lr_dir=/home/scec-00/USER/opt/bath
+     vs30_hr_dir=/home/scec-00/USER/opt/vs30/wills_gridfloat vs30_lr_dir=/home/scec-00/USER/opt/vs30/wald_gridfloat
+
+SEE ALSO
+     grd_query(1)
+
+Linux                          February 6, 2017                          Linux
+</pre>
+#Display Man Pages
+Man pages not on man path can be displayed with this command
+* man ./grd_query.1
