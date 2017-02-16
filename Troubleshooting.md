@@ -50,3 +50,7 @@ This is also caused by the file not staged. Return to the largefiles directory a
 <pre>
 ERROR: NumPy and Matplotlib must be installed on your system in order to generate these plots.
 </pre>
+This error means that the required python optional libraries are not installed, or not accessible, on your system. We recommend use of the anaconda distribution that includes most of the required optional libraries.
+
+With anaconda, if a missing library is identified, it can be added with the conda installer,
+%conda install Matplotlib
