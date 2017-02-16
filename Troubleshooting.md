@@ -45,3 +45,8 @@ Work directory does not exist. Error, exitting...
 </pre>
 
 This is also caused by the file not staged. Return to the largefiles directory and run ./stage_large_files.py
+
+### Plotting Error
+<pre>
+ERROR: NumPy and Matplotlib must be installed on your system in order to generate these plots.
+</pre>
