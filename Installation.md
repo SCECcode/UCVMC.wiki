@@ -60,7 +60,8 @@ Completed all required downloads. This computer is now ready to build and instal
 </pre>
 
 4. To check that the downloaded files are intact, the user will run:
-./check_largefile_md5.py
+
+./check_largefiles_md5.py
 
 The script will display the message below. If the script reports and errors, please re-download that file, and try again. If you get repeated errors, please contact us for help.
 <pre>
@@ -69,6 +70,7 @@ Checked 10 UCVM large files with: 10 OK, and: 0 errors
 </pre>
 
 4. Still in the UCVMC/largefiles subdirectory, to move the largefiles to the required directories for installation, the user will run:
+
 ./stage_large_files.py
 
 The script will display the message below:
@@ -77,6 +79,7 @@ All required library and model files staged in ucvmc work directories.
 </pre>
 
 5. Move back to the UCVMC src home directory and run:
+
 ./ucvm_setup.py
 
 6. It will ask you questions about the installation directory, and which models you wish to install. The default installation is to install all the models. The installation script will try to create the specified installation directory. The specified directory does not need to exist.
@@ -107,7 +110,9 @@ and ready to use on your computer.
 To try out ucvm, once the tests pass, move to the UCVMC installation directory, and run an example query.
 
 As an example:
+
 cd /home/scec-00/maechlin/t1
+
 ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/test_latlons.txt
 
 You will then see the following output:
