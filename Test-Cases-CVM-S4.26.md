@@ -3,6 +3,8 @@ CVM-S4.26 is a southern California seismic velocity model. En Jui Lee and Po Che
 
 The inversion results are defined on a grid-based rectangular volume mesh-based representation of a large region of southern California from 0 depth down to about 50km. This model can be accessed through UCVM standard query interface, including the command line ./ucvm_query.py script. The UCVM query software will return material properties for locations between CVM-S4.26 grid points using tri-linear interpolation of values on grid points nearest the given location.
 
+###Test projection correction
+Late 2016, a modification was made to the CVM-S4.26 projection algorithm. Changes in meters are full 
 ### Test invalid pts
 <pre>
 -112.0749  33.4494 300.
