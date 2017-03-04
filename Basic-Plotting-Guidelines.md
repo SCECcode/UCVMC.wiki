@@ -44,3 +44,164 @@ make_plots.py  plot_horizontal_slice.py  plot_z10_map.py   pycvm
 </pre>
 
 ###Plotting help
+<pre>
+-bash-4.2$ ./make_plots.py -h
+./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvmh
+Using parameters:
+
+starting_depth = 0
+data_type = vs
+ending_depth = 500
+vertical_spacing = 5
+lat2 = 34.0
+horizontal_spacing = 500
+color = d
+lon1 = -118.75
+lat1 = 34.0
+cvm_selected = cvmh
+lon2 = -117.5
+
+Retrieving data. Please wait...
+ : cannot connect to X server localhost:10.0
+./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvms
+Using parameters:
+
+starting_depth = 0
+data_type = vs
+ending_depth = 500
+vertical_spacing = 5
+lat2 = 34.0
+horizontal_spacing = 500
+color = d
+lon1 = -118.75
+lat1 = 34.0
+cvm_selected = cvms
+lon2 = -117.5
+
+Retrieving data. Please wait...
+ : cannot connect to X server localhost:10.0
+./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvsi
+Using parameters:
+
+starting_depth = 0
+data_type = vs
+ending_depth = 500
+vertical_spacing = 5
+lat2 = 34.0
+horizontal_spacing = 500
+color = d
+lon1 = -118.75
+lat1 = 34.0
+cvm_selected = cvsi
+lon2 = -117.5
+
+Retrieving data. Please wait...
+Traceback (most recent call last):
+  File "./plot_cross_section.py", line 204, in <module>
+    d.plot(data_type)
+  File "/home/scec-00/maechlin/t1/utilities/pycvm/pycvm/cross_section.py", line 128, in plot
+    self.getplotvals()
+  File "/home/scec-00/maechlin/t1/utilities/pycvm/pycvm/cross_section.py", line 90, in getplotvals
+    data = u.query(point_list, self.cvm)
+  File "/home/scec-00/maechlin/t1/utilities/pycvm/pycvm/common.py", line 342, in query
+    properties.append(MaterialProperties.fromUCVMOutput(line))
+  File "/home/scec-00/maechlin/t1/utilities/pycvm/pycvm/common.py", line 246, in fromUCVMOutput
+    return cls(new_line[14], new_line[15], new_line[16])
+IndexError: list index out of range
+./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvms5
+Using parameters:
+
+starting_depth = 0
+data_type = vs
+ending_depth = 500
+vertical_spacing = 5
+lat2 = 34.0
+horizontal_spacing = 500
+color = d
+lon1 = -118.75
+lat1 = 34.0
+cvm_selected = cvms5
+lon2 = -117.5
+
+Retrieving data. Please wait...
+ : cannot connect to X server localhost:10.0
+./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c 1d
+Using parameters:
+
+starting_depth = 0
+data_type = vs
+ending_depth = 500
+vertical_spacing = 5
+lat2 = 34.0
+horizontal_spacing = 500
+color = d
+lon1 = -118.75
+lat1 = 34.0
+cvm_selected = 1d
+lon2 = -117.5
+
+Retrieving data. Please wait...
+ : cannot connect to X server localhost:10.0
+./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c 1dgtl
+Using parameters:
+
+starting_depth = 0
+data_type = vs
+ending_depth = 500
+vertical_spacing = 5
+lat2 = 34.0
+horizontal_spacing = 500
+color = d
+lon1 = -118.75
+lat1 = 34.0
+cvm_selected = 1dgtl
+lon2 = -117.5
+
+Retrieving data. Please wait...
+Traceback (most recent call last):
+  File "./plot_cross_section.py", line 204, in <module>
+    d.plot(data_type)
+  File "/home/scec-00/maechlin/t1/utilities/pycvm/pycvm/cross_section.py", line 128, in plot
+    self.getplotvals()
+  File "/home/scec-00/maechlin/t1/utilities/pycvm/pycvm/cross_section.py", line 90, in getplotvals
+    data = u.query(point_list, self.cvm)
+  File "/home/scec-00/maechlin/t1/utilities/pycvm/pycvm/common.py", line 342, in query
+    properties.append(MaterialProperties.fromUCVMOutput(line))
+  File "/home/scec-00/maechlin/t1/utilities/pycvm/pycvm/common.py", line 246, in fromUCVMOutput
+    return cls(new_line[14], new_line[15], new_line[16])
+  File "/home/scec-00/maechlin/t1/utilities/pycvm/pycvm/common.py", line 201, in __init__
+    raise TypeError("Vp must be a number.")
+TypeError: Vp must be a number.
+./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c bbp1d
+Using parameters:
+
+starting_depth = 0
+data_type = vs
+ending_depth = 500
+vertical_spacing = 5
+lat2 = 34.0
+horizontal_spacing = 500
+color = d
+lon1 = -118.75
+lat1 = 34.0
+cvm_selected = bbp1d
+lon2 = -117.5
+
+Retrieving data. Please wait...
+ : cannot connect to X server localhost:10.0
+./plot_horizontal_slice.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0.1 -e 500 -d vs -a d -c cvmh
+Using parameters:
+
+lat1 = 34.0
+data_type = vs
+lat2 = 34.0
+color = d
+spacing = 0.1
+cvm_selected = cvmh
+depth = 500
+lon1 = -118.75
+lon2 = -117.5
+
+Retrieving data. Please wait...
+ : cannot connect to X server localhost:10.0
+</pre>
