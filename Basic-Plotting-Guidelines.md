@@ -43,6 +43,29 @@ make_mesh.py   plot_cross_section.py	 plot_vs30_map.py  plot_z25_map.py
 make_plots.py  plot_horizontal_slice.py  plot_z10_map.py   pycvm
 </pre>
 
+### Commands
+*  plot_cross_section.py
+*  plot_vs30_map.py
+*  plot_z25_map.py
+*  plot_horizontal_slice.py
+*  plot_z10_map.py
+
+*  pycvm - utilities directory and library methods called by plotting scripts.
+*  make_plots.py - A test script that generates a series of cross section plots for each supported model and one horizontal slice for cvmh:
+<pre> 
+#  cmd="./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvmh"
+#  cmd="./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvms"
+#  cmd="./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvsi"
+#  cmd="./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvms5"
+#  cmd="./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c 1d"
+#  cmd="./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c 1dgtl"
+#  cmd="./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c bbp1d"
+#  cmd="./plot_horizontal_slice.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0.1 -e 500 -d vs -a d -c cvmh"
+</pre>
+
+*  make_mesh.py
+This utility
+
 ###Plotting help
 <pre>
 -bash-4.2$ ./make_plots.py -h
