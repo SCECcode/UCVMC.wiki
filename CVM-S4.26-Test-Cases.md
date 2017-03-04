@@ -3,6 +3,29 @@ CVM-S4.26 is a southern California seismic velocity model. En Jui Lee and Po Che
 
 The inversion results are defined on a grid-based rectangular volume, represention a large region of southern California from 0 depth down to about 50km. This model can be accessed through UCVM standard query interface, including the command line ./ucvm_query.py script. The UCVM query software will return material properties for locations between CVM-S4.26 grid points using tri-linear interpolation of values on grid points nearest the given location.
 
+### Test invalid pts
+<pre>
+-112.0749  33.4494 300.
+-118.5     33.875  0.0
+-118.5000  33.8750 -500.000 
+-118.5000  33.8750 0.000
+-118.5000  33.8750 1000.000 
+-118.5000  33.8750 4000.000 
+-118.5000  33.8750 50000.000 
+-118.5000  33.8750 60000.000
+</pre>
+<pre>
+scecadms-MacBook-Pro-2:t1 maechlin$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5 < invalid_pts.txt
+Using Geo Depth coordinates as default mode.
+ -112.0749    33.4494    300.000    330.634    249.606       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
+ -118.5000    33.8750      0.000    -59.997    180.000      cvms5    646.448     90.000   1403.678       none      0.000      0.000      0.000      crust    646.448     90.000   1403.678
+ -118.5000    33.8750   -500.000    -59.997    180.000      cvms5    646.448     90.000   1403.678       none      0.000      0.000      0.000       none      0.000      0.000      0.000
+ -118.5000    33.8750      0.000    -59.997    180.000      cvms5   2530.551   1480.922   2256.492       none      0.000      0.000      0.000      crust   2530.551   1480.922   2256.492
+ -118.5000    33.8750   1000.000    -59.997    180.000      cvms5   5066.577   2945.165   2512.605       none      0.000      0.000      0.000      crust   5066.577   2945.165   2512.605
+ -118.5000    33.8750   4000.000    -59.997    180.000      cvms5   7915.702   4649.773   3312.814       none      0.000      0.000      0.000      crust   7915.702   4649.773   3312.814
+ -118.5000    33.8750  50000.000    -59.997    180.000      cvms5   7915.702   4649.773   3312.814       none      0.000      0.000      0.000      crust   7915.702   4649.773   3312.814
+ -118.5000    33.8750  60000.000    -59.997    180.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
+</pre>
 ### test no background model for cvm-s4.26
 Pick a point outside the cvm-s4.26 area and show it return no data.
 
