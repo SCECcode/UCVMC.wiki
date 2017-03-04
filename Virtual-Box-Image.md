@@ -4,6 +4,7 @@ Using a virtual box on a Mac Sierra with virtual box: 5.0.32
 Create a new image based:
 *  Operating system: Linux
 *  Distribution: 64-bit Ubuntu
+* Ubuntu 16.04.2 LTS
 *  Memory Size: 2048 GB
 *  Virtual Disk Size: 8GB
 *  Hard disk file type: vdi (virtualbox disk image)
