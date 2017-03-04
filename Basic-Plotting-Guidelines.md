@@ -26,9 +26,6 @@ Installation Directory contents:
 -bash-4.2$ ls
 bin  conf  include  lib  man  model  tests  utilities
 </pre>
-
-
-
 ### Commands
 Plotting routines are in the installation utilities directory
 
@@ -63,46 +60,32 @@ make_plots.py  plot_horizontal_slice.py  plot_z10_map.py   pycvm
 #  cmd="./plot_horizontal_slice.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0.1 -e 500 -d vs -a d -c cvmh"
 </pre>
 
+### makegrid.sh
+This utility creates an ASCII grid file with 3272481 mesh points and writes it to file grd.out. This can take 30 minutes to complete when you run it.
+
+*  Starting Directory: ucvm installation/utilities
+*  Usage: ./makagrid.sh
+
+The grd.out file is used as input to the make_mesh.py script. That script inputs the grd.out file and queries each velocity model for material properties at each of the grid points. It also times how long it takes to do each retrieve.
+
+*  HOR_SPACING=0.1
+*  VERT_SPACING=250
+*  MIN_DEPTH=0
+*  MAX_DEPTH=20000
+*  MIN_LON=-130.0
+*  MAX_LON=-110.0
+*  MIN_LAT=26.0
+*  MAX_LAT=46.0
+
 *  make_mesh.py
-This utility
+This utility will use the grd.out file, and query each velocity model and time the results.
+
 
 ###Plotting help
 <pre>
--bash-4.2$ ./make_plots.py -h
+-bash-4.2$ ./make_plots.py
 ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvmh
-Using parameters:
-
-starting_depth = 0
-data_type = vs
-ending_depth = 500
-vertical_spacing = 5
-lat2 = 34.0
-horizontal_spacing = 500
-color = d
-lon1 = -118.75
-lat1 = 34.0
-cvm_selected = cvmh
-lon2 = -117.5
-
-Retrieving data. Please wait...
- : cannot connect to X server localhost:10.0
 ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvms
-Using parameters:
-
-starting_depth = 0
-data_type = vs
-ending_depth = 500
-vertical_spacing = 5
-lat2 = 34.0
-horizontal_spacing = 500
-color = d
-lon1 = -118.75
-lat1 = 34.0
-cvm_selected = cvms
-lon2 = -117.5
-
-Retrieving data. Please wait...
- : cannot connect to X server localhost:10.0
 ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvsi
 Using parameters:
 
@@ -132,39 +115,9 @@ Traceback (most recent call last):
     return cls(new_line[14], new_line[15], new_line[16])
 IndexError: list index out of range
 ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvms5
-Using parameters:
 
-starting_depth = 0
-data_type = vs
-ending_depth = 500
-vertical_spacing = 5
-lat2 = 34.0
-horizontal_spacing = 500
-color = d
-lon1 = -118.75
-lat1 = 34.0
-cvm_selected = cvms5
-lon2 = -117.5
-
-Retrieving data. Please wait...
- : cannot connect to X server localhost:10.0
 ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c 1d
-Using parameters:
 
-starting_depth = 0
-data_type = vs
-ending_depth = 500
-vertical_spacing = 5
-lat2 = 34.0
-horizontal_spacing = 500
-color = d
-lon1 = -118.75
-lat1 = 34.0
-cvm_selected = 1d
-lon2 = -117.5
-
-Retrieving data. Please wait...
- : cannot connect to X server localhost:10.0
 ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c 1dgtl
 Using parameters:
 
@@ -195,36 +148,9 @@ Traceback (most recent call last):
   File "/home/scec-00/maechlin/t1/utilities/pycvm/pycvm/common.py", line 201, in __init__
     raise TypeError("Vp must be a number.")
 TypeError: Vp must be a number.
+
 ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c bbp1d
-Using parameters:
 
-starting_depth = 0
-data_type = vs
-ending_depth = 500
-vertical_spacing = 5
-lat2 = 34.0
-horizontal_spacing = 500
-color = d
-lon1 = -118.75
-lat1 = 34.0
-cvm_selected = bbp1d
-lon2 = -117.5
-
-Retrieving data. Please wait...
- : cannot connect to X server localhost:10.0
 ./plot_horizontal_slice.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0.1 -e 500 -d vs -a d -c cvmh
-Using parameters:
 
-lat1 = 34.0
-data_type = vs
-lat2 = 34.0
-color = d
-spacing = 0.1
-cvm_selected = cvmh
-depth = 500
-lon1 = -118.75
-lon2 = -117.5
-
-Retrieving data. Please wait...
- : cannot connect to X server localhost:10.0
 </pre>
