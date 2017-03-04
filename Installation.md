@@ -210,3 +210,124 @@ See any operating system documentation about shared libraries for
 more information, such as the ld(1) and ld.so(8) manual pages.
 ----------------------------------------------------------------------
 </pre>
+
+### Successful Installation Log File
+<pre>
+-bash-4.2$ pwd
+/home/scec-00/maechlin/icvm/rc6/UCVMC
+-bash-4.2$ make check
+Making check in aux-config
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/aux-config'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/aux-config'
+Making check in conf
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/conf'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/conf'
+Making check in conf/example
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/conf/example'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/conf/example'
+Making check in model/ucvm
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/model/ucvm'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/model/ucvm'
+Making check in model/1d
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/model/1d'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/model/1d'
+Making check in src/ucvm
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/ucvm'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/ucvm'
+Making check in src/ucvm2etree
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/ucvm2etree'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/ucvm2etree'
+Making check in src/ucvm2mesh
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/ucvm2mesh'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/ucvm2mesh'
+Making check in src/grd
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/grd'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/grd'
+Making check in src/grd2etree
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/grd2etree'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/grd2etree'
+Making check in src/patch
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/patch'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/patch'
+Making check in src/ecoalesce
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/ecoalesce'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/ecoalesce'
+Making check in src/ecompact
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/ecompact'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/ecompact'
+Making check in src/basin
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/basin'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/basin'
+Making check in test
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/test'
+cd /home/scec-00/maechlin/t1/tests
+./unittest
+Test: UCVM lib initialization
+PASS
+Test: UCVM lib add model 1D
+PASS
+Test: UCVM lib query 1D
+PASS
+Test: UCVM lib get model label 1D
+PASS
+Test: UCVM lib setparam querymode geo-depth 1D
+PASS
+Test: UCVM lib setparam querymode geo-elev 1D
+PASS
+Test: UCVM lib model version 1D
+PASS
+Test: UCVM lib add model USGS CenCal
+PASS
+Test: UCVM lib add model SCEC CVM-H
+PASS
+Test: UCVM lib add model SCEC CVM-S
+PASS
+Test: UCVM lib add model SCEC CVM-SI
+PASS
+./accepttest
+Test: ucvm library 1d model w/ large grid
+PASS
+./accept_test.py /home/scec-00/maechlin/t1/tests
+Runnning test test_ssh_generate
+[SUCCESS]
+Runnning test test_vs30_query
+[SUCCESS]
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/test'
+Making check in examples
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/examples'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/examples'
+Making check in man
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/man'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/man'
+Making check in src/ssh
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/ssh'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/ssh'
+Making check in src/vs30
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/vs30'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/src/vs30'
+Making check in utilities
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/utilities'
+make[1]: Nothing to be done for `check'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC/utilities'
+make[1]: Entering directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC'
+make[1]: Nothing to be done for `check-am'.
+make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/rc6/UCVMC'
+</pre>
