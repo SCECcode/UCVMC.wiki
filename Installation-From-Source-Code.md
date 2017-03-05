@@ -3,13 +3,16 @@ UCVMC is developed for computers that use recent Linux distributions. It uses GN
 
 We define a reference target computing environment. We use the reference environment for development and testing. This is the supported computing environment. The software may work in other environments, but the reference environment is the supported environment. This environment matches the USC HPC cluster computing environment.
 
-* Linux operating system (e.g. CentOS 7 Linux) x86_64-linux
+* Linux operating system (e.g. Ubuntu Desktop LTS) x86_64-linux
 * vi or emacs
 * Automake, Autoconf build tools for Linux
 * Git client
 * GNU gcc/gfortran compilers version 4.8.5
 * Python 2.7.11 (Anaconda 4.0.0 (64-bit)
 * Autotools build software for Linux
+
+External Libraries Installed by UCVMC:
+
 * Euclid Etree library: http://www.cs.cmu.edu/~euclid/ (provided during installation)
 * Proj.4 projection library: http://trac.osgeo.org/proj/ (provided during installation)
 
