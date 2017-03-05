@@ -83,8 +83,8 @@ The grd.out file is used as input to the make_mesh.py script. That script inputs
 *  MIN_LAT=26.0
 *  MAX_LAT=46.0
 
-*  make_mesh.py
-This utility will use the grd.out file, and query each velocity model and time the results.
+### make_mesh.py
+This utility will input the out.grd file, and query each velocity model and time the results.
 
 ### Testing Speed to populate grid from different CVM
 * First, run the ./make_grid.sh script. This is a time consuming script that makes a mesh for a large region of western US. This will create an grd.out file that can be used in the next step.
@@ -95,5 +95,6 @@ This invokes commands like this one:
 
 *  ../bin/ucvm_query -f ../conf/ucvm.conf -m %s < ../utilities/out.grd > mesh_%s.out
 
-Inputs the out.grd file and creates and mesh_[cvm_name].out that has material properties assigned. The grid/mesh is 13 million points.
+Inputs the out.grd file and creates and mesh_[cvm_name].out that has material properties assigned. The grid/mesh is 32 million points.
+
 
