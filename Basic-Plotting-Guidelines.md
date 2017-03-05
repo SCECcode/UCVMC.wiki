@@ -89,4 +89,11 @@ This utility will use the grd.out file, and query each velocity model and time t
 ### Testing Speed to populate grid from different CVM
 * First, run the ./make_grid.sh script. This is a time consuming script that makes a mesh for a large region of western US. This will create an grd.out file that can be used in the next step.
 * Seconds, run the ./make_mesh.py script, using the grd.out as input file like this:
-*  ./make_mesh.py < grd.out > 
+*  ./make_mesh.py
+
+This invokes commands like this one:
+
+*  ../bin/ucvm_query -f ../conf/ucvm.conf -m %s < ../utilities/out.grd > mesh_%s.out
+
+Inputs the out.grd file and creates and mesh_[cvm_name].out that has material properties assigned. The grid/mesh is 13 million points.
+
