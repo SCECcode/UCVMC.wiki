@@ -18,8 +18,7 @@ Download two UCVM File
 ### Check the Downloaded .ova file
 Check the downloaded .ova file. In a directory that contains both the .ova file and the .ova.md5 file.
 
-*  md5sum -c UCVMC_17_1.ova.md5 
-
+*  md5sum -c UCVMC_17_1.ova.md5  should return: "UCVMC_17_1.ova: OK"
 
 ### Start Virtual Box on Local Computer
 Start-up the Virtual Box Hypervisor application program
@@ -37,5 +36,15 @@ Start the appliance. A Version of Ubuntu will boot. One account will exist (UCVM
 ### First Usage
 Once logged in, move to the ucvm_bin directory
 *  cd ucvm_bin
-*  cd utilities
+*  ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/test_latlons.txt
 
+This should produce five lines of results like this:
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/test_latlons.txt
+Using Geo Depth coordinates as default mode.
+ -118.0000    34.0000      0.000    280.896    390.000       cvms    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
+ -118.0000    34.0000     50.000    280.896    390.000       cvms   1669.540    548.000   2128.620       none      0.000      0.000      0.000      crust   1669.540    548.000   2128.620
+ -118.0000    34.0000    100.000    280.896    390.000       cvms   1683.174    603.470   2130.773       none      0.000      0.000      0.000      crust   1683.174    603.470   2130.773
+ -118.0000    34.0000    500.000    280.896    390.000       cvms   3097.562   1656.495   2354.105       none      0.000      0.000      0.000      crust   3097.562   1656.495   2354.105
+ -118.0000    34.0000   1000.000    280.896    390.000       cvms   3660.809   2056.628   2443.042       none      0.000      0.000      0.000      crust   3660.809   2056.628   2443.042
+</pre>
