@@ -64,7 +64,7 @@ make_plots.py  plot_horizontal_slice.py  plot_z10_map.py   pycvm
 This utility creates an ASCII grid file with 3272481 mesh points and writes it to file grd.out. This can take 30 minutes to complete when you run it.
 
 *  Starting Directory: ucvm installation/utilities
-*  Usage: ./makagrid.sh
+*  Usage: ./make_grid.sh
 
 The grd.out file is used as input to the make_mesh.py script. That script inputs the grd.out file and queries each velocity model for material properties at each of the grid points. It also times how long it takes to do each retrieve.
 
@@ -81,15 +81,7 @@ The grd.out file is used as input to the make_mesh.py script. That script inputs
 This utility will use the grd.out file, and query each velocity model and time the results.
 
 
-###Plotting help
-<pre>
--bash-4.2$ ./make_plots.py
-./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvmh
-./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvms
-./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvsi
-./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvms5
-./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c 1d
-./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c 1dgtl
-./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c bbp1d
-./plot_horizontal_slice.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0.1 -e 500 -d vs -a d -c cvmh
-</pre>
+### Testing Speed to populate grid from different CVM
+* First, run the ./make_grid.sh script. This is a time consuuming script that makes a mesh for a large region of western US. This will create an grd.out file that can be used in the next step.
+* Seconds, run the ./make_mesh.py script, using the grd.out as input file like this:
+*  ./make_mesh.py < grd.out > 
