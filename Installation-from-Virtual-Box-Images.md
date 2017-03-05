@@ -11,8 +11,15 @@ Make sure virtual box is installed on your computer.
 
 ### Download UCVM Appliance
 Download two UCVM File
-*  UCVM_17_1.ova (50GB!) - Warning 50Gb. Could be hours to download
-*  UCVM_17_1.ova.md5 - MD5 sum to check the .ova file after download
+*  UCVMC_17_1.ova (50GB!) - Warning 50Gb. Could be hours to download
+*  [http://hypocenter.usc.edu/research/ucvmc/UCVMC_17_1.ova 50Gb Virtual Box Image File Type (*.ova)]
+*  [http://hypocenter.usc.edu/research/ucvmc/UCVMC_17_1.ova.md5 - MD5 sum file]
+
+### Check the Downloaded .ova file
+Check the downloaded .ova file. In a directory that contains both the .ova file and the .ova.md5 file.
+
+*  md5sum -c UCVMC_17_1.ova.md5 
+
 
 ### Start Virtual Box on Local Computer
 Start-up the Virtual Box Hypervisor application program
