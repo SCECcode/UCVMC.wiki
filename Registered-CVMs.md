@@ -15,6 +15,10 @@ Northridge Region 1D | Los Angeles Region 1D model used in SCEC Broadband Platfo
 
 This table shows the standard scientific name for each model (on the left), and the model abbreviations used by UCVM in column 2. It is the abbreviation listed in column 2 that is used to specify the model of interest when calling UCVM. The sections below describe each of these registered models.
 
+### Map Regions
+![Coverage Regions for registered CVMs.](http://scec.usc.edu/scecwiki/images/c/ca/UCVM_Models_paper.png)
+Map shows coverage region for California CVMs registered into UCVMC. Coverage region for UCVM 2D maps (cyan) overlayed upon regions of various California 3D velocity models (CVM-S4: red,  CVM-S4 geotechnical regions: Red Polygons, CVM-H high resolution: small blue, CVM-H low resolution: larger blue, USGS High Resolution Bay Area: small white, USGS Low Resolution Bay Area: larger white)
+
 ### CVM registration
 We call the process of adding a CVM model (or other models, like topography models) registering a model in UCVM. Certain model information is required in order to register a model into UCVM. This includes, the geographical coverage region, the native projection, the material properties the model returns, and whether topography is supported in the model. In some cases, other information such as interpolation method is specified.
 
