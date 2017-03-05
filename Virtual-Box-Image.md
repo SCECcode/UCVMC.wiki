@@ -13,8 +13,10 @@ Create a new image based:
 * Creating a virtual optical disk. select one?
 * 
 ### Install Sequence and selections
+
 <pre>
-./cMy name: UCVM
+During ubuntu .iso installation:
+My name: UCVM
 Computer name: UCVM.17.1.VirtualBox
 Username:ucvm
 Password:scecucvm
@@ -23,10 +25,7 @@ Use account:ucvm for installation
 Create image from Ubuntu iso file
 Used Ubuntu-16.04.2-desktop-amd64.iso
 
-
-
 Download the 64bit linux anaconda installer
-
 
 Install in default:
 /home/ucvm/anaconda2
@@ -53,7 +52,6 @@ sudo apt-get install automake autoconf
 conda install matplotlib
 conda install basemap
 conda install pyproj
-
 
 In ucvm_src/
 git clone https://github.com/SCECcode/UCVMC.git
