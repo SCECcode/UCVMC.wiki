@@ -274,3 +274,8 @@ lon2 = -117.5
 </pre>
 The resulting plot is posted on a SCEC website at:
 [plot_z25_map.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms_z25_map.png)
+
+### make_plots.py Results
+the make_plots scripts produces a plot for each cvm
+* []
+* []
