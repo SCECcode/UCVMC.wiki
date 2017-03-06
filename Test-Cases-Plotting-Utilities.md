@@ -1,11 +1,10 @@
 The ucvm_bin/utilities directory contains two test scripts
-* ./make_plots.py
+*  ./make_plots.py
 *  ./make_mesh.py
 
-To use the UCVM plotting utilities:
 
 ### UCVM Installation Diretory
-Move to the UCVMC installation directory. This is the target directory where the codes and models were installed. It is not the same as the CUVMC source directory. The UCVM souce directory contains the source codes and utilities needed to build the UCVM software and the models. Everything needed to run UCVMC is transffered over to the installation directory when UCVM is built. The source directory can be deleted to save disk space, unless the user plans to modify the source code, add new CVMs.
+To use the UCVM plotting utilities, move to the UCVMC installation directory. This is the target directory where the codes and models were installed. It is not the same as the CUVMC source directory. The UCVM souce directory contains the source codes and utilities needed to build the UCVM software and the models. Everything needed to run UCVMC is transffered over to the installation directory when UCVM is built. The source directory can be deleted to save disk space, unless the user plans to modify the source code, add new CVMs.
 
 Examples:
 *  source_directory: /home/scec-00/maechlin/icvm/rc6/UCVMC
@@ -44,16 +43,19 @@ make_mesh.py   plot_cross_section.py	 plot_vs30_map.py  plot_z25_map.py
 make_plots.py  plot_horizontal_slice.py  plot_z10_map.py   pycvm
 </pre>
 
-### Commands
+### User Commands
 *  plot_cross_section.py
 *  plot_vs30_map.py
 *  plot_z25_map.py
 *  plot_horizontal_slice.py
 *  plot_z10_map.py
 
+### Utility Commands
 *  pycvm - utilities directory and library methods called by plotting scripts.
-*  make_plots.py - A test script that generates a series of cross section plots for each supported model and one horizontal slice for cvmh:
 
+
+### Test Commands
+*  make_plots.py - A test script that generates a series of cross section plots for each supported model and one horizontal slice for cvmh:
 <pre>
 cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvmh
 cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvms
@@ -104,7 +106,6 @@ This invokes commands like this one:
 Inputs the out.grd file and creates and mesh_[cvm_name].out that has material properties assigned. The grid/mesh is 32 million points.
 
 ### Example Results (USC HPC Center)
-
 
 ### Verify modifications to plotting scripts
 
