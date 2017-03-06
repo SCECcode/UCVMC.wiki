@@ -279,7 +279,7 @@ The resulting plot is posted on a SCEC website at:
 the make_plots scripts produces a plot for each cvm:
 
 *  cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvmh
-*  [http://hypocenter.usc.edu/research/ucvmc/cross_sections/cvmh_figure_1.png CVM_H_15_1]
+*  [CVM_H_15_1](http://hypocenter.usc.edu/research/ucvmc/cross_sections/cvmh_figure_1.png)
 
 *  cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvms
 *  [http://hypocenter.usc.edu/research/ucvmc/cross_sections/cvms4_figure_1.png CVM_S4]
