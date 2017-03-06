@@ -14,9 +14,11 @@ This is the basic UCVM interface that queries velocity model of interest.
 *  Invoke basic ucvm_query, specifying CVM-S4.26.M01 (as cvmsi):
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmsi < ./tests/test_latlons.txt > ./ucvm_query_results.txt
+</pre>
 
 cat ucvm_query_results.txt
 
+<pre>
  -118.0000    34.0000      0.000    280.896    390.000      cvmsi    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
  -118.0000    34.0000     50.000    280.896    390.000      cvmsi   1669.540    548.000   2128.620       none      0.000      0.000      0.000      crust   1669.540    548.000   2128.620
  -118.0000    34.0000    100.000    280.896    390.000      cvmsi   1683.174    603.470   2130.773       none      0.000      0.000      0.000      crust   1683.174    603.470   2130.773
