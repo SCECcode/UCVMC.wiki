@@ -91,6 +91,20 @@ All required library and model files staged in ucvmc work directories.
 
 The script completes successfully, it will display the following instructions:
 <pre>
+Installing UCVM software...
+
+Running aclocal
+
+Running automake
+
+Running autoconf
+
+Running ./configure for UCVM
+
+Making UCVM
+
+Installing UCVM
+
 Done installing UCVM!
 
 Thank you for installing UCVM. Please export the following library paths (note this is in Bash format):
@@ -100,32 +114,31 @@ Thank you for installing UCVM. Please export the following library paths (note t
 	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/model/cencal/lib:$LD_LIBRARY_PATH
 	export LD_LIBRARY_PATH
 
-We recommend adding the above lines to your ~/.bash_profile file, and invoking your .bash_profile from our .bashrc so that
-these environment variables are set the next time you login.
+We recommend adding the above lines to the end of your ~/.bashrc file so that
+they are preserved for the next time you login.
 
 Once you have set these environment variables, return to the UCVMC source directory and type
-
 make check
-
 This will run the UCVMC unite and acceptance tests. If all tests pass. UCVMC is correctly installed
 and ready to use on your computer.
 
 To try out ucvm, once the tests pass, move to the UCVMC installation directory, and run an example query.
 
 As an example:
-
 cd /home/scec-00/maechlin/t1
-
 ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/test_latlons.txt
-
 You will then see the following output:
-
 Using Geo Depth coordinates as default mode.
- -118.0000    34.0000      0.000    280.896    390.000       cvms 696.491    213.000   1974.976       none      0.000      0.000 0.000      crust    696.491    213.000   1974.976
+ -118.0000    34.0000      0.000    280.896    390.000       cvms    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
+ -118.0000    34.0000     50.000    280.896    390.000       cvms   1669.540    548.000   2128.620       none      0.000      0.000      0.000      crust   1669.540    548.000   2128.620
+ -118.0000    34.0000    100.000    280.896    390.000       cvms   1683.174    603.470   2130.773       none      0.000      0.000      0.000      crust   1683.174    603.470   2130.773
+-118.0000    34.0000    500.000    280.896    390.000       cvms   3097.562   1656.495   2354.105       none      0.000      0.000      0.000      crust   3097.562   1656.495   2354.105
+ -118.0000    34.0000   1000.000    280.896    390.000       cvms   3660.809   2056.628   2443.042       none      0.000      0.000      0.000      crust   3660.809   2056.628   2443.042
 
+Installation complete. Installation log file saved at ./setup_log.sh
 </pre>
 
-8. Edit your .bash_profile and add LD_libary_path information to it. Edit your python path to include the python utility directory. The environment variable paths that must be set are shown below.
+8. Edit your .bash_profile and add LD_library_path information to it. Edit your python path to include the python utility directory. The environment variable paths that must be set are shown below.
 
 9. Move back to the UCVMC source home directory and type:
 
