@@ -1,6 +1,26 @@
 ### ucvm_query
 This is the basic UCVM interface that queries velocity model of interest.
 
+*  Review input file as:
+<pre>
+-bash-4.2$ cat ./tests/test_latlons.txt
+-118.0 34.0 0.0
+-118.0 34.0 50.0
+-118.0 34.0 100.0
+-118.0 34.0 500.0
+-118.0 34.0 1000.0
+</pre>
+
+*  Invoke basic ucvm_query, specifying CVM-S4.26.M01 (as cvmsi):
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmsi < ./tests/test_latlons.txt > ./ucvm_query_results.txt
+<pre>
+ -118.0000    34.0000      0.000    280.896    390.000      cvmsi    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
+ -118.0000    34.0000     50.000    280.896    390.000      cvmsi   1669.540    548.000   2128.620       none      0.000      0.000      0.000      crust   1669.540    548.000   2128.620
+ -118.0000    34.0000    100.000    280.896    390.000      cvmsi   1683.174    603.470   2130.773       none      0.000      0.000      0.000      crust   1683.174    603.470   2130.773
+ -118.0000    34.0000    500.000    280.896    390.000      cvmsi   2701.217   1475.609   2354.105       none      0.000      0.000      0.000      crust   2701.217   1475.609   2354.105
+ -118.0000    34.0000   1000.000    280.896    390.000      cvmsi   3330.909   1945.594   2443.042       none      0.000      0.000      0.000      crust   3330.909   1945.594   2443.042
+</pre>
+
 ### plot_cross_section.py
 This is the basic UCVM plotting script, based on matplotlib.
 
