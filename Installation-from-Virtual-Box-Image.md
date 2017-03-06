@@ -11,8 +11,7 @@ You will need to download and installed a Virtual Box Hypervisor onto your compu
 Make sure virtual box is installed on your computer. 
 
 ### Download UCVM Appliance
-Download two UCVM File
-*  UCVMC_17_1.ova (50GB!) - Warning 50Gb. Could be hours to download
+Download two UCVM File, the UCVMC_17_1.ova ( Warning 52Gb!), and an md5 sum file (small text file).
 *  [UCVM Virtual Box Appliance - *.ova file (Large File - 53Gb)](http://hypocenter.usc.edu/research/ucvmc/UCVMC_17_1.ova)
 *  [UCVMC Virtual Box Appliance MD5Sum File](http://hypocenter.usc.edu/research/ucvmc/UCVMC_17_1.ova.md5)
 
