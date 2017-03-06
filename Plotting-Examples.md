@@ -286,9 +286,9 @@ the make_plots scripts produces a plot for each cvm:
 
 *  cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvmsi produces [CVM-S4_26_M01](http://hypocenter.usc.edu/research/ucvmc/cross_sections/cvms4_26_M01_figure_1.png)
 
-*  cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c 1d produces [1D_Model](http://hypocenter.usc.edu/research/ucvmc/cross_sections/1d_figure_1.png 1D_Model)
+*  cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c 1d produces [1D_Model](http://hypocenter.usc.edu/research/ucvmc/cross_sections/1d_figure_1.png)
 
-*  cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c bbp1d produces [BBP_1d](http://hypocenter.usc.edu/research/ucvmc/cross_sections/bbp1d_figure_1.png BBP_1D)
+*  cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c bbp1d produces [BBP_1d](http://hypocenter.usc.edu/research/ucvmc/cross_sections/bbp1d_figure_1.png)
 
 *  cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cencal produces [Cencal] (http://hypocenter.usc.edu/research/ucvmc/cross_sections/cencal_figure_1.png)
 
