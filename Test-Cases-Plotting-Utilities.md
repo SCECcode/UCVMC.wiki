@@ -1,3 +1,7 @@
+The ucvm_bin/utilities directory contains two test scripts
+* ./make_plots.py
+*  ./make_mesh.py
+
 To use the UCVM plotting utilities:
 
 ### UCVM Installation Diretory
@@ -88,7 +92,7 @@ The grd.out file is used as input to the make_mesh.py script. That script inputs
 ### make_mesh.py
 This utility will input the out.grd file, and query each velocity model and time the results.
 
-### Running make_mes.py to Test Speed to populate grid from different CVM
+### Running make_mesh.py to Test Speed to populate grid from different CVM
 * First, run the ./make_grid.sh script. This is a time consuming script that makes a mesh for a large region of western US. This will create an grd.out file that can be used in the next step.
 * Seconds, run the ./make_mesh.py script, using the grd.out as input file like this:
 *  ./make_mesh.py
