@@ -2,7 +2,7 @@
 
 1. [Introduction](https://github.com/SCECcode/UCVMC/wiki)
 2. Installation
- 1. [Linux Source Installation](https://github.com/SCECcode/UCVMC/wiki/Installation_from_Source_Code)
+ 1. [Linux Source Installation](https://github.com/SCECcode/UCVMC/wiki/Installation from Source Code)
  2. [Virtual Box Installation](https://github.com/SCECcode/UCVMC/wiki/Installation)
  3. [Advanced Installation](https://github.com/SCECcode/UCVMC/wiki/Advanced-Installation)
 4. [Tutorial](https://github.com/SCECcode/UCVMC/wiki/Basic-Commands)
