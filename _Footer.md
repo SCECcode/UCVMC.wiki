@@ -1,0 +1,1 @@
+This wiki is licensed to the public under a Creative Commons Attribution 4.0 license.
