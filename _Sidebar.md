@@ -8,5 +8,5 @@
 4. [Tutorial](https://github.com/SCECcode/UCVMC/wiki/Basic-Commands)
 2. [Features](https://github.com/SCECcode/UCVMC/wiki/Command-Reference)
 5. [Available CVMS](https://github.com/SCECcode/UCVMC/wiki/Registered-CVMs)
-6. [Command Reference](https://github.com/SCECcode/UCVMC/wiki/Command-Reference)
+6. [Manual Pages](https://github.com/SCECcode/UCVMC/wiki/Manual-Pages)
 9. [Tests](https://github.com/SCECcode/UCVMC/wiki/Automated-Tests)
