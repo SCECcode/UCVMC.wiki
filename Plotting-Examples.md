@@ -45,6 +45,8 @@ Then, ssh into the UCVM server, with this command:
 
 %ssh -X username@hpc.usc.edu
 
+%ssh -Y username@hpc-login2.usc.edu
+
 Then, once logged into the remote server, you can test your xwindows connection, by exporting a simple Xwindow application. On most linux systems, you can type:
 
 % xclock
