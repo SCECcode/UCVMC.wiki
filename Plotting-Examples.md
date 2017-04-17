@@ -300,3 +300,32 @@ the make_plots scripts produces a plot for each cvm:
 *  cmd=./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c 1d
 *  cmd=./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c bbp1d
 *  cmd=./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cencal
+### Plot commands from the SRL paper
+<pre>
+Paper Maps Commands:
+-bash-4.2$ ./plot_z10_map.py -b 33.65,-118.6 -u 34.125,-118.0 -s 0.01 -c cvms
+Using parameters:
+
+lat1 = 33.65
+lat2 = 34.125
+cvm_selected = cvms
+spacing = 0.01
+lon1 = -118.6
+lon2 = -118.0
+
+
+-bash-4.2$ ./plot_cross_section.py -b 33.8875,-118.6 -u 33.8875,-118.0 -s 0 -e 2000 -h 50 -v 10 -d vs -a d -c cvmh
+Using parameters:
+
+starting_depth = 0
+data_type = vs
+ending_depth = 2000
+vertical_spacing = 10
+lat2 = 33.8875
+horizontal_spacing = 500
+color = d
+lon1 = -118.6
+lat1 = 33.8875
+cvm_selected = cvmh
+lon2 = -118.0
+</pre>
