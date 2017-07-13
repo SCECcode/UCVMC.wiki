@@ -1,1 +1,1 @@
-This wiki is licensed to the public under a Creative Commons Attribution 4.0 license.
+This wiki is licensed by University of Southern California (USC) to the public under a Creative Commons Attribution 4.0 license.
