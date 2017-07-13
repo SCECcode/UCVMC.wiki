@@ -71,6 +71,7 @@ The script will display the message below. If the script reports and errors, ple
 ...
 Checked 10 UCVM large files with: 10 OK, and: 0 errors
 </pre>
+The required md5sum utility does not work on Mac. If you are installing on a Mac, skip this check_largefiles_md5.py step, and proceed, assuming that the downloaded largefiles are intact.
 
 4. Still in the UCVMC/largefiles subdirectory, to move the largefiles to the required directories for installation, the user will run:
 
