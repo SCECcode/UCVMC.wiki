@@ -1,21 +1,18 @@
-In this entry, we describe steps needed to install UCVM on Titan
+In this entry, we describe steps needed to install UCVM on Titan. UCVMC standard installation is on an current Linux system. On this page, we describe details involved in installing UCVM on alternative systems, including supercomputers.
 
-== Storage areas ==
+## Titan Storage areas
 The source files will exceed 25GB so we will install on the project storage directories, not home directories
 
-== titan Storage map ==
+## titan Storage map ==
 * Project Home	/ccs/proj/[projid]	NFS	770	50 GB	Yes	No	90 days
 * Member Work	$MEMBERWORK/[projid]	Lustre®	700 [1]	10 TB	No	14 days	14 days
 * Project Work	$PROJWORK/[projid]	Lustre®	770	100 TB	No	90 days	90 days
 * World Work	$WORLDWORK/[projid]	Lustre®	775	10 TB	No	90 days	90 days
 * Project Archive	/proj/[projid]	HPSS	770	100 TB [2]	No	No	90 days
 
-== Install target will be project work ==
+## Install target will be project work ==
 */lustre/atlas/proj-shared/ge0112/pmaech
 * git clone https://github.com/SCECcode/ucvmc
-
-
-UCVMC standard installation is on an current Linux system. On this page, we describe details involved in installing UCVM on alternative systems, including supercomputers.
 
 ## OLCF Titan
 General guidance is to avoid use of IOBUF modules on Titan due to naming conflicts with some of the UCVM packages. We document our installation process for Titan below.
