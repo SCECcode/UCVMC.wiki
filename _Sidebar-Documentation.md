@@ -2,7 +2,7 @@
 
 1. [Introduction](https://github.com/SCECcode/UCVMC/wiki)
 2. Installation
-    1. [Anaconda (Linux &amp; Mac) RECOMMENDED](https://github.com/SCECcode/UCVMC/wiki/Anaconda-Installation)
+    1. [Anaconda (Linux)](https://github.com/SCECcode/UCVMC/wiki/Anaconda-Installation)
     2. [Linux](https://github.com/SCECcode/UCVMC/wiki/Linux-Installation)
 3. [Tutorial](https://github.com/SCECcode/UCVM/wiki/Tutorial)
 4. [Available Models](https://github.com/SCECcode/UCVM/wiki/Available-Models)
