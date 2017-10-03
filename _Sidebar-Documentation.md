@@ -2,7 +2,7 @@
 
 1. [Introduction](https://github.com/SCECcode/UCVMC/wiki)
 2. Installation
-    1. [Linux - Virtual Box](https://github.com/SCECcode/UCVMC/wiki/Installation_from_Virtual_Box_Image)
+    1. [Linux - Virtual Box](https://github.com/SCECcode/UCVMC/wiki/Installation from Virtual Box Image)
     2. [Linux - Source Code](https://github.com/SCECcode/UCVMC/wiki/Installation_From_Source_Code)
 3. [Tutorial](https://github.com/SCECcode/UCVMC/wiki/Tutorial)
 4. [Available Models](https://github.com/SCECcode/UCVMC/wiki/Available-Models)
