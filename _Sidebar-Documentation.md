@@ -1,6 +1,6 @@
 **Documentation**
 1. [Introduction](https://github.com/SCECcode/UCVMC/wiki)
-2. [System Requirements](https://github.com/SCECcode/UCVMC/wiki)
+2. [System Requirements](https://github.com/SCECcode/UCVMC/wiki/System-Requirements)
 3. [Installation on Linux](https://github.com/SCECcode/UCVMC/wiki)
 4. [Registered CVMs](https://github.com/SCECcode/UCVMC/wiki)
 5. [Basic UCVM Commands](https://github.com/SCECcode/UCVMC/wiki)
