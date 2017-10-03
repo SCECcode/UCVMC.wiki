@@ -7,4 +7,5 @@
 5. [Basic Commands](https://github.com/SCECcode/UCVMC/wiki/Command-Reference)
 6. [Command Reference](https://github.com/SCECcode/UCVMC/wiki/Command-Reference)
 7. [Manual Pages](https://github.com/SCECcode/UCVMC/wiki/Manual-Pages)
+8. [Plotting Examples](https://github.com/SCECcode/UCVMC/wiki/Plotting-Examples)
 8. [Tests](https://github.com/SCECcode/UCVMC/wiki/Automated-Tests)
