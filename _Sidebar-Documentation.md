@@ -8,3 +8,4 @@
 7. [Manual Pages](https://github.com/SCECcode/UCVMC/wiki/Manual-Pages)
 8. [Plotting Examples](https://github.com/SCECcode/UCVMC/wiki/Plotting-Examples)
 9. [Tests](https://github.com/SCECcode/UCVMC/wiki/Automated-Tests)
+10. [Troubleshooting](https://github.com/SCECcode/UCVMC/wiki/Troubleshooting)
