@@ -6,5 +6,5 @@
 5. [Basic UCVM Commands](https://github.com/SCECcode/UCVMC/wiki/Command-Reference)
 6. [List of Commands](https://github.com/SCECcode/UCVMC/wiki/List-of-Commands)
 7. [Manual Pages](https://github.com/SCECcode/UCVMC/wiki/Manual-Pages)
-8. [Plotting Examples](https://github.com/SCECcode/UCVMC/wiki)
+8. [Plotting Examples](https://github.com/SCECcode/UCVMC/wiki/Plotting-Examples)
 9. [Tests](https://github.com/SCECcode/UCVMC/wiki)
