@@ -1,4 +1,4 @@
-###Required Software Stack
+### Required Software Stack
 
 UCVMC is developed for computers that use recent Linux distributions. It uses GNU automake, C and Fortran compilers, and Python 2.7. It is possible that UCVM will build and run on other computers, but we currently support only Linux distributions with specific compiler and software versions. The target computing environment is the USC HPC system.
 
@@ -35,7 +35,7 @@ Two 1D models are defined in the ucvm codebase:
 * Southern California 1D Velocity Model
 * Northridge Region 1D Velocity Model
 
-###Standard UCVMC installation requires the following considerations:
+### Standard UCVMC installation requires the following considerations:
 
 Installation will require two directories (1) the source directory, and (2) the installation directory. The source directory requires at least 25Gb of storage. The installation directory requires at least 20Gb of storage. While preparing to install UCVMS, users should identify filesystems on their computer that have these amounts of free disk space.
 
