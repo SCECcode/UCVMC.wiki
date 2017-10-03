@@ -2,7 +2,7 @@
 
 1. [Introduction](https://github.com/SCECcode/UCVMC/wiki)
 2. [Installation on Linux](https://github.com/SCECcode/UCVMC/wiki/Installation-From-Source-Code)
-3. [Available Models](https://github.com/SCECcode/UCVMC/wiki/Available-Models)
+3. [Registered CVMs](https://github.com/SCECcode/UCVMC/wiki/Registered-CVMs)
 5. [Command Reference](https://github.com/SCECcode/UCVMC/wiki/Command-Reference)
 6. [Full Capability List](https://github.com/SCECcode/UCVMC/wiki/Capabilities)
 7. [Configuration Files](https://github.com/SCECcode/UCVMC/wiki/Configuration-Files)
