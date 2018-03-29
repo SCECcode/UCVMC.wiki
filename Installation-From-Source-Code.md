@@ -359,4 +359,4 @@ UCVMC contains MPI codes for building large meshes using parallel codes. You can
 When the ucvmc "make check" test pass, you are ready to use the UCVMC installation. Typically, users run the UCVMC from the installation directory. As described above, assuming you do not want to register your own model, or modify the source code, you can remove the UCVMC source directory, since it is no longer needed to run ucvmc programs.
 
 Basic UCVMC commands can be found in the UCVMC wiki:
-*[
+*[https://github.com/SCECcode/UCVMC/wiki/Command-Reference]
