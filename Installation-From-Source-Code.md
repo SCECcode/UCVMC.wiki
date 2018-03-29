@@ -163,24 +163,7 @@ yes
 
 ./ucvm_setup.py < install_inputs.txt &> install_results.log &
 
-9. The automake, configure, install process takes about 10 minutes on a recent laptop level system.
-
-### Setting Required Environment Variables
-Default environment uses a bash shell. Edit the .bash_profile, adding these entries:
-<pre>
-# UCVM Install Cmds
-LD_LIBRARY_PATH=/home/scec-00/username/t1/lib/euclid3/lib:$LD_LIBRARY_PATH
-LD_LIBRARY_PATH=/home/scec-00/username/t1/lib/proj-4/lib:$LD_LIBRARY_PATH
-LD_LIBRARY_PATH=/home/scec-00/username/t1/model/cvms426/lib:$LD_LIBRARY_PATH
-LD_LIBRARY_PATH=/home/scec-00/username/t1/model/cencal/lib:$LD_LIBRARY_PATH
-export LD_LIBRARY_PATH
-#
-PYTHONPATH=${PYTHONPATH}:/home/scec-00/username/t3/utilities:/home/scec-00/username/t1/utilities/pycvm
-export PYTHONPATH
-</pre>
-
-Then make the setting take effect by typing:
-%source .bashrc
+9. The automake, configure, install process takes about 30 minutes on a recent laptop level system.
 
 ### ucvm_setup.py messages
 As the ucvm_setup.py script, it prints user instructions to the screen. These can be hard to read or capture while the script is running. These two messages are information messages. If the user follows the installation process as described, these messages can be ignored and UCVM will still be usable. These messages are potentially relevant for user advanced users that want to make use of libraries used by UCVM that installed during UCVM process. These message are shown below:
@@ -229,7 +212,27 @@ more information, such as the ld(1) and ld.so(8) manual pages.
 ----------------------------------------------------------------------
 </pre>
 
+### Setting Required Environment Variables
+Default environment uses a bash shell. Edit the .bash_profile, adding these entries:
+<pre>
+# UCVM Install Cmds
+LD_LIBRARY_PATH=/home/scec-00/username/t1/lib/euclid3/lib:$LD_LIBRARY_PATH
+LD_LIBRARY_PATH=/home/scec-00/username/t1/lib/proj-4/lib:$LD_LIBRARY_PATH
+LD_LIBRARY_PATH=/home/scec-00/username/t1/model/cvms426/lib:$LD_LIBRARY_PATH
+LD_LIBRARY_PATH=/home/scec-00/username/t1/model/cencal/lib:$LD_LIBRARY_PATH
+export LD_LIBRARY_PATH
+#
+PYTHONPATH=${PYTHONPATH}:/home/scec-00/username/t3/utilities:/home/scec-00/username/t1/utilities/pycvm
+export PYTHONPATH
+</pre>
+
+Then make the setting take effect by typing:
+%source .bashrc
+
 ### Successful Installation Log File
+Once the ucvmc build process has completed, and you have updated your environment with the paths above, you can test your installation using a ucvmc test script. The UCVM test script is run from the ucvmc source directory.
+
+First, return to the UCVMC source directory and run the "make check" command, which will invoke a series of UCVMC unit tests.
 <pre>
 -bash-4.2$ pwd
 /home/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC
