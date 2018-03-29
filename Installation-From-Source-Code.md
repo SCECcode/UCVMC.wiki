@@ -89,7 +89,7 @@ All required library and model files staged in ucvmc work directories.
 
 7. The automake tools will run, configure, make, install, which will build the system, and install it in the installation directory. The config, make, install process takes about 10 minutes.
 
-The script completes successfully, it will display the following instructions:
+When the script completes successfully, it will display the following instructions:
 <pre>
 Installing UCVM software...
 
