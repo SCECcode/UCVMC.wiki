@@ -358,5 +358,19 @@ UCVMC contains MPI codes for building large meshes using parallel codes. You can
 ### Using UCVMC
 When the ucvmc "make check" test pass, you are ready to use the UCVMC installation. Typically, users run the UCVMC from the installation directory. As described above, assuming you do not want to register your own model, or modify the source code, you can remove the UCVMC source directory, since it is no longer needed to run ucvmc programs.
 
-Basic UCVMC commands can be found in the UCVMC wiki:
-*[https://github.com/SCECcode/UCVMC/wiki/Command-Reference]
+Assuming the make check tests work, an example of ucvm_query can be run, as shown at the end of the installation process. The user moves to the ucvmc installation directory, and runs a ucvm_query command, like this:
+<pre>
+cd /home/scec-00/maechlin/ucvmc
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/test_latlons.txt
+You will then see the following output:
+Using Geo Depth coordinates as default mode.
+ -118.0000    34.0000      0.000    280.896    390.000       cvms    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
+ -118.0000    34.0000     50.000    280.896    390.000       cvms   1669.540    548.000   2128.620       none      0.000      0.000      0.000      crust   1669.540    548.000   2128.620
+ -118.0000    34.0000    100.000    280.896    390.000       cvms   1683.174    603.470   2130.773       none      0.000      0.000      0.000      crust   1683.174    603.470   2130.773
+-118.0000    34.0000    500.000    280.896    390.000       cvms   3097.562   1656.495   2354.105       none      0.000      0.000      0.000      crust   3097.562   1656.495   2354.105
+ -118.0000    34.0000   1000.000    280.896    390.000       cvms   3660.809   2056.628   2443.042       none      0.000      0.000      0.000      crust   3660.809   2056.628   2443.042
+</pre>
+
+Assuming these tests work properly, UCVMC is ready for use. A description of the basic UCVMC commands can be found in the UCVMC wiki:
+UCVM Commands Reference
+*[UCVM Command Reference](https://github.com/SCECcode/UCVMC/wiki/Command-Reference)
