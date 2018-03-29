@@ -371,6 +371,4 @@ Using Geo Depth coordinates as default mode.
  -118.0000    34.0000   1000.000    280.896    390.000       cvms   3660.809   2056.628   2443.042       none      0.000      0.000      0.000      crust   3660.809   2056.628   2443.042
 </pre>
 
-Assuming these tests work properly, UCVMC is ready for use. A description of the basic UCVMC commands can be found in the UCVMC wiki:
-UCVM Commands Reference
-*[UCVM Command Reference](https://github.com/SCECcode/UCVMC/wiki/Command-Reference)
+Assuming these tests work properly, UCVMC is ready for use. A description of the basic UCVMC commands can be found in the UCVMC wiki: [UCVM Command Reference](https://github.com/SCECcode/UCVMC/wiki/Command-Reference)
