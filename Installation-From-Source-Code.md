@@ -232,7 +232,7 @@ Then make the setting take effect by typing:
 ### Successful Installation Log File
 Once the ucvmc build process has completed, and you have updated your environment with the paths above, you can test your installation using a ucvmc test script. The UCVM test script is run from the ucvmc source directory.
 
-First, return to the UCVMC source directory and run the "make check" command, which will invoke a series of UCVMC unit tests.
+Return to the UCVMC source directory and run the "make check" command, which will invoke a series of UCVMC unit tests.
 <pre>
 -bash-4.2$ pwd
 /home/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC
@@ -352,3 +352,11 @@ make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC'
 make[1]: Nothing to be done for `check-am'.
 make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC'
 </pre>
+### Confirm UCVMC MPI utilities (optional)
+UCVMC contains MPI codes for building large meshes using parallel codes. You can confirm the MPI utilities were correctly built and installed using the following approach.
+
+### Using UCVMC
+When the ucvmc "make check" test pass, you are ready to use the UCVMC installation. Typically, users run the UCVMC from the installation directory. As described above, assuming you do not want to register your own model, or modify the source code, you can remove the UCVMC source directory, since it is no longer needed to run ucvmc programs.
+
+Basic UCVMC commands can be found in the UCVMC wiki:
+*[
