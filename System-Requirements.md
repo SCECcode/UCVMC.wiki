@@ -8,3 +8,6 @@ The reference installation for UCVM is a Linux Ubuntu 14.16 LTS Desktop.
 *  automake tools
 *  python basemap
 *  python matplotlib
+
+The MPI utilities are tested using OpenMPI
+*  OpenMPI
