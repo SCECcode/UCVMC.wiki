@@ -18,8 +18,6 @@ External Libraries Installed by UCVMC:
 * Proj.4 projection library: http://trac.osgeo.org/proj/ (provided during installation)
 
 Optional Software for building MPI binaries:
-
-* mpich 1.2.6
 * openmpi 1.8.8
 
 The following California velocity models packages are included as part of a standard UCVMC installation. Each of these models is downloaded during the installation process:
