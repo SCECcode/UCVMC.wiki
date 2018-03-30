@@ -14,7 +14,7 @@
     4. [Test Cases External CVMs](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-External-CVM-Interfaces)
     5. [Test Cases GTL](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-GTL)
     6. [Test Cases Invalid Points](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Invalid-Points)
-    7. [Test Cases Mesh Generation](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-ucvm2mesh-mpi)
+    7. [Test Cases ucvm2mesh mpi](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-ucvm2mesh-mpi)
     8. [Test Cases Plotting](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Plotting)
     9. [Test Cases Plotting Utilities](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Plotting-Utilities)
     10. [Test Cases Tiling](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Tiling)
