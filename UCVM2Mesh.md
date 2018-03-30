@@ -1,9 +1,9 @@
 <pre>
 1.	Building and running UCVMC v171:
-We were able to build and run UCVMC v17.1 on USC hpc. I needed to re-build it using openmpi libraries and to use updated job submit scripts for slurm. 
--	Examples of how to run ucvm2mesh-mpi are in my directory at 
--	/home/scec-00/maechlin/ucvmc_mpi_testing/testcase6/
--	There is a ucvm2mesh.conf and a makemesh.slurm which 
+We built and ran UCVMC v17.1 on USC hpc. We re-built it using openmpi libraries and used updated job submit scripts for slurm. 
+- Examples of how to run ucvm2mesh-mpi are in my directory at 
+- /home/scec-00/maechlin/ucvmc_mpi_testing/testcase6/
+- There is a ucvm2mesh.conf and a makemesh.slurm which run successful for small meshes.
 
 We tested ucvm2mesh and ucvm2mesh-mpi on small meshes and confirmed they produce the identical grid and media file results. So the rest of our testing was with ucvm2mesh-mpi.
 
@@ -88,10 +88,6 @@ postive 90 rotation end points:
 39, 19 : -118.216216, 34.354259
 
 This is one result that I have concerns about. As expected, the three end points form right angles, but they do not look east/west or north/south as expected. Possibly the projection is making these look like they are not east/west, but this is what we got.
-
-
-
-
 
 5.	Additional Notes:
 
