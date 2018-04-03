@@ -12,7 +12,7 @@ ucvmlist=cvmsi
 # UCVM conf file
 ucvmconf=/auto/scec-00/maechlin/ucvmc/conf/ucvm.conf
 
-# Gridding cell centered or vertex
+# Gridding cell centered or vertex (CENTER, VERTEX)
 gridtype=CENTER
 
 # Spacing of cells
@@ -39,7 +39,7 @@ pz=5
 vp_min=200
 vs_min=200
 
-# Mesh and grid files, format
+# Mesh and grid files. Meshtype must be one of valid formats (IJK-12, IJK-20, IJK-32, SORD)
 meshfile=/auto/scec-00/maechlin/ucvmc_mpi_testing/mesh_cvms5_sord_2000m_mpi.media
 gridfile=/auto/scec-00/maechlin/ucvmc_mpi_testing/mesh_cvms5_sord_2000m_mpi.grid
 meshtype=SORD
