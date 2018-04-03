@@ -1,3 +1,76 @@
+### ucvm2mesh-mpi configuration files
+There are two inter-related configuration files used in the ucvm2mesh-mpi software. One file is the ucvm2mesh.conf, the other is the job submission script, that runs ucvm2mesh on a cluster. Examples of these two script are below:
+
+A key constraint: the ucvm2mesh configuration file specifies the number of processors assigned to the extraction on the x,y, and z direction. The number of processes that are requested in the mpi job submission needs to be the product of these three values. If not, the system exits with a configuration error.
+
+#### example ucvm2mesh.conf
+<pre>
+-bash-4.2$ more ucvm2mesh.conf
+# List of CVMs to query
+ucvmlist=cvmsi
+
+# UCVM conf file
+ucvmconf=/auto/scec-00/maechlin/ucvmc/conf/ucvm.conf
+
+# Gridding cell centered or vertex
+gridtype=CENTER
+
+# Spacing of cells
+spacing=2000.0
+
+# Projection
+proj=+proj=utm +datum=WGS84 +zone=11
+rot=-40.0
+x0=-122.3
+y0=34.7835
+z0=0.0
+
+# Number of cells along each dim
+nx=384
+ny=248
+nz=25
+
+# Partitioning of grid among processors (request px*py*pz processes in mpi submit)
+px=2
+py=2
+pz=5
+
+# Vs/Vp minimum
+vp_min=200
+vs_min=200
+
+# Mesh and grid files, format
+meshfile=/auto/scec-00/maechlin/ucvmc_mpi_testing/mesh_cvms5_sord_2000m_mpi.media
+gridfile=/auto/scec-00/maechlin/ucvmc_mpi_testing/mesh_cvms5_sord_2000m_mpi.grid
+meshtype=SORD
+
+# Location of scratch dir
+scratch=/staging/scratch
+</pre>
+
+Then, the associate mpi job submission script must request the same number of processes. USC HPC, where we test ucvmc uses the slurm job manager. The following job manager script:
+
+ucvm2mesh.slurm
+
+<pre>
+-bash-4.2$ more *.slurm
+#!/bin/bash
+##SBATCH -p scec
+#SBATCH --ntasks=20 #number of tasks with one per processor
+#SBATCH -N 10
+#SBATCH --mem 0 # Set to unlimited memory
+#SBATCH --time=02:30:00
+#SBATCH -o ucvm2mesh_mpi_large_%A.out
+#SBATCH -e ucvm2mesh_mpi_large_%A.err
+#SBATCH --export=NONE
+#SBATCH --mail-user=maechlin@usc.edu
+#SBATCH --mail-type=END
+
+cd /auto/scec-00/maechlin/ucvmc_mpi_testing
+srun -v --mpi=pmi2 /auto/scec-00/maechlin/ucvmc/bin/ucvm2mesh-mpi -f /auto/scec-00/maechlin/ucvmc_mpi_testing/ucvm2mesh.con
+</pre>
+
+### Installing and Running UCVM2mesh-mpi
 <pre>
 1.	Building and running UCVMC v171:
 We built and ran UCVMC v17.1 on USC hpc. We re-built it using openmpi libraries and used updated job submit scripts for slurm. 
