@@ -34,12 +34,6 @@ Config: small region, no rotation, x=40,y=20,z=10 ,vertex center, 8000 pts, 1km 
 The dumpgrid.py files are compared and there are no differences.
 The *.media files are compared and there are no differences.
 
-Possible Further Tests:
-- Repeat the tests with each output format
-- Repeat the test with rotation
-- Repeat the test with large region
-
-
 ### Test Case 2:
 Determine impact of center, and vertex settings in. Show that the query point changes slightly depending in this setting
 Config A: Case A: small region, no rotation, x=40,y=20,z=10 ,vertex center, 1km spacing
@@ -56,7 +50,6 @@ Vertex  result:
 0, 0 : -118.000000, 34.000000
 1, 0 : -117.989173, 34.000088
 2, 0 : -117.978346, 34.000174
-
 
 ### Test case 3:
 Establish the the x, y directions, with and without rotation. Run two small meshes, one rotation negative 90, and another
@@ -151,8 +144,6 @@ if (vs < vs_min)
 	vp = vp_min;
 }
 
-
-
 ### Test Case 8:
 Describe the differences between the data formats IJK12, IJK20, IJK32, and SORD
 <pre>
@@ -169,7 +160,7 @@ typedef enum mesh_format_t { MESH_FORMAT_UNKNOWN = 0,
 extern const int MESH_FORMAT_LENS[MAX_MESH_FORMATS];
 extern const char* MESH_FORMAT_NAMES[MAX_MESH_FORMATS];
 
-
+<pre>
 typedef struct mesh_ijk32_t {
   int i;
   int j;
@@ -257,6 +248,7 @@ Then the write statements are:
       ptr2_sord[i].val = nodes[i].vs;
       ptr3_sord[i].val = nodes[i].rho;
     }
+</pre>
 
 ### Test Case 9:
 Test mesh-check. It checks to make sure that each record in the file is of the correct size.
@@ -267,15 +259,14 @@ Furthermore, it checks to make sure that each value is not NaN, infinity, or neg
   printf("format: format of file, IJK-12, IJK-20, IJK-32\n\n");
 
 We generated a mesh and ran mesh-check and it returned:
+<pre>
 -bash-4.2$ ../ucvmc/bin/mesh-check mesh_cvmsi_ijk32_2000m_mpi.media IJK-32
 Record size is 32 bytes
 Opening input file mesh_cvmsi_ijk32_2000m_mpi.media
 Checked 2380800 vals total
 
 This correctly matches the number of nodes product (384 * 248 * 25) = 2380800
-
-### Other tests?
-- set min vs = 0 and min vp = 500, does it do anything?
+</pre>
 
 ### mesh utilities
 Meshing utilities in UCVM include
