@@ -5,6 +5,8 @@ ucvm2mesh and ucvm2mesh-mpi utilities are advanced features of ucvm and the docu
 
 ### General Information
 - there a manual pages for many of the codes
+[[https://github.com/SCECcode/UCVMC/wiki/Manual-Pages]]
+
 - there is a compiled in 10000 node limit
 - mesh format ijk32 includes qp, and qs values based on this formula /* Qp/Qs via Kim Olsen */
   qs = 50.0 * (vs / 1000.0);
