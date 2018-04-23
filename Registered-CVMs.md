@@ -10,6 +10,8 @@ CVM-S4     | Southern California Velocity Model developed by SCEC, Caltech, USGS
 CVM-S4.26  | Tomography improved version of CVM-S4 with no geotechnical layer | cvms5
 CVM-S4.26.M01 | CVM-S4.26 with added geotechnical layer | cvmsi
 USGS Bay Area | USGS developed San Francisco and Central California velocity model | cencal
+CCA06 | Central California Area Velocity Model at iteration 6 with optional GTL | cca
+CS17.3 | Cypershake 17.3 volocity model | cs173
 Modified Hadley Kanamori 1D  | Southern California regional 1D model based on Hadley-Kanamori model | 1d
 Northridge Region 1D | Los Angeles Region 1D model used in SCEC Broadband Platform | bbp1d
 
