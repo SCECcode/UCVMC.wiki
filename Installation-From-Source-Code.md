@@ -27,6 +27,8 @@ The following California velocity models packages are included as part of a stan
 * SCEC CVM-S4.26
 * SCEC CVM-S4.26.M01
 * USGS BayArea Velocity Model 0.8.3
+* SCEC CCA06
+* SCEC CS17.3
 
 Two 1D models are defined in the ucvm codebase:
 
