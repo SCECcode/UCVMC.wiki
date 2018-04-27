@@ -280,6 +280,8 @@ seek_direction = bottom-up
 
 ### CS 17.3
 
+CyperShake 17.3 Central California Velocity Model.
+
 <pre>
 # UTM Zone
 utm_zone = 11
