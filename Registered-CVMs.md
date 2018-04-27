@@ -231,6 +231,85 @@ Azimuths of sides: 53.638, 323.638
 * Model External Website
 https://earthquake.usgs.gov/data/3dgeologic/
 
+### CCA 06
+This is a trilinearly interpolated version of the 6th iteration of Po Chen and En-Jui Lee's full 3D tomographic inversions of the central California region. The inversions were done on a 500m coarse mesh, however the trilinearly interpolation allows this model to be queried at arbitrary precision. xx
+The GTL flag is default to off. When the flag is set gtl = on, UCVM will add the Ely-Jordan Vs30-based GTL into the top 350 meters.
+
+<pre>
+# UTM Zone
+utm_zone = 10
+
+# Model directory
+model_dir = i06
+
+# GTL on or off?
+gtl = off
+
+# Number of cells in x, y, and z.
+nx = 1024
+ny = 896
+nz = 100
+
+# Depth, in meters
+depth = 50000
+depth_interval = 500
+
+# Density scaling parameters
+p5 = -0.0024189659303912917
+p4 = 0.015600987888334450
+p3 = 0.051962399479341816
+p2 = -0.51231936640441489
+p1 = 1.2550758337054457
+p0 = 1.2948318548300342
+
+
+# Corners, in UTM projection.
+top_left_corner_e       = 503240.523120
+top_left_corner_n       = 4051863.829470
+bottom_left_corner_e    = 779032.901477
+bottom_left_corner_n    = 3699450.983449
+top_right_corner_e      = 906054.312483
+top_right_corner_n      = 4367099.140150
+bottom_right_corner_e   = 1181846.690839
+bottom_right_corner_n   = 4014686.294129
+
+# Data Layout Parameters 
+seek_axis = fast-X
+seek_direction = bottom-up
+</pre>
+
+### CS 17.3
+
+<pre>
+# UTM Zone
+utm_zone = 11
+
+# Model directory
+model_dir = cs173
+
+# Number of cells in x, y, and z.
+nx = 3200 
+ny = 6960 
+nz = 288 
+
+# Depth, in meters
+depth = 50400
+depth_interval = 175
+
+bottom_left_corner_e = 548969.079292
+bottom_left_corner_n = 3459243.769232
+top_left_corner_e    = -448610.671359
+top_left_corner_n    = 4157755.975881
+bottom_right_corner_e = 870071.761707
+bottom_right_corner_n = 3917825.705794
+top_right_corner_e   = -127508.133290
+top_right_corner_n   = 4616338.305196
+
+# Seek method, fast-X or fast-Y
+seek_axis = fast-Y
+seek_direction = top-down
+</pre>
+
 ### State-wide Topography and Vs30 Model
 To provide query by depth and query by elevation and Vs30 values for all models, UCVMC provides a statewide topography and Vs30 model. This is constructed as an etree data structure that stores the topography and vs30 values. The topography data is provided by USGS DEM. The Vs30 data is provide by converting Wills-Wald california site classifications to Vs30 values where ever the Wills-Wald map is defined. For regions outside of California, the Vs30 values were derived from the Wald vs30 topography relationship. The regional specification for the UCVMC topography and Vs30 etree are:
 <pre>
