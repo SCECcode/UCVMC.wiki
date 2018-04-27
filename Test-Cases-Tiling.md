@@ -113,7 +113,7 @@ Query for a point (-120 35.0 100) with models in cca,cvms5 order, then query the
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cca,cvms5
 </pre>
-
+Result,
 <pre>
  -120.0000    35.0000    100.000   1368.254    515.000        cca   2499.033   1078.751   2135.382       none      0.000      0.000      0.000      crust   2499.033   1078.751   2135.382
 </pre>
@@ -121,7 +121,7 @@ Query for a point (-120 35.0 100) with models in cca,cvms5 order, then query the
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5,cca
 </pre>
-
+Result,
 <pre>
  -120.0000    35.0000    100.000   1368.254    515.000      cvms5   2470.229   1040.747   2120.054       none      0.000      0.000      0.000      crust   2470.229   1040.747   2120.054
 </pre>
