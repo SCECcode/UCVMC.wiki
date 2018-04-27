@@ -107,13 +107,13 @@ Results
 ### Add a 1D background model to CVM-S4.26 using tiling
 1D model tests for CVM-S4.26 show it has no background model. It is undefined outside a specific region. Configure a ucvm_query command, tiling this model with a 1D model and show that material properties are returned for points where they are not defined for just CVM-S4.26.
 
-Using data points:
+Using data points
 <pre>
 -120.0 37 0 
 -120.0 37.5 0 
 -120.0 38 0 
 </pre>
-No Tiling:
+No Tiling
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5
 </pre>
@@ -123,7 +123,7 @@ Result,
  -120.0000    37.5000      0.000    816.159    660.136       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
  -120.0000    38.0000      0.000   1662.498    515.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
 </pre>
-Tiling CVM-S4.26 with 1d:
+Tiling CVM-S4.26 with 1d
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5,1d
 </pre>
@@ -138,11 +138,16 @@ Result,
 ### Show model order impacts tiled query results
 Query for a point (-120 35.0 100) with models in cca,cvms5 order, then query the same point with models in cvms5,cca order. The properties returned changed depending on the models tile order
 
+Data points
+<pre>
+-120.0 35.0 100
+</pre>
+
 Tiling order: cca,cvms5
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cca,cvms5
 </pre>
-Result,
+Result
 <pre>
  -120.0000    35.0000    100.000   1368.254    515.000        cca   2499.033   1078.751   2135.382       none      0.000      0.000      0.000      crust   2499.033   1078.751   2135.382
 </pre>
@@ -151,7 +156,7 @@ Tiling order: cvms5,cca
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5,cca
 </pre>
-Result,
+Result
 <pre>
  -120.0000    35.0000    100.000   1368.254    515.000      cvms5   2470.229   1040.747   2120.054       none      0.000      0.000      0.000      crust   2470.229   1040.747   2120.054
 </pre>
