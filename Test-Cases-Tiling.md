@@ -110,13 +110,17 @@ Results
 ### Show model order impacts tiled query results
 Query for a point (-120 35.0 100) with models in cca,cvms5 order, then query the same point with models in a cvms5,cca, and the properties returned changed depending on the models tile order
 
-./ucvm_query -f ucvm.conf -m cca,cvms5
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cca,cvms5
+</pre>
 
 <pre>
  -120.0000    35.0000    100.000   1368.254    515.000        cca   2499.033   1078.751   2135.382       none      0.000      0.000      0.000      crust   2499.033   1078.751   2135.382
 </pre>
 
-./ucvm_query -f ucvm.conf -m cvms5,cca
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5,cca
+</pre>
 
 <pre>
  -120.0000    35.0000    100.000   1368.254    515.000      cvms5   2470.229   1040.747   2120.054       none      0.000      0.000      0.000      crust   2470.229   1040.747   2120.054
