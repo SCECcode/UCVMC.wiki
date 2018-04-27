@@ -7,7 +7,7 @@ Model Name | Description | UCVM Abbreviation
 -----------|-------------|------------------
 CVM-H      | Southern California Velocity Model developed by Harvard Structural Geology Group with optional geotechnical layer | cvmh
 CVM-S4     | Southern California Velocity Model developed by SCEC, Caltech, USGS Group with geotechnical layer | cvms
-CVM-S4.26  | Tomography improved version of CVM-S4 with no geotechnical layer | cvms5
+CVM-S4.26  | Tomography improved version of CVM-S4 with no geotechnical layer but has an optional Ely-Jordan GTL | cvms5
 CVM-S4.26.M01 | CVM-S4.26 with added geotechnical layer | cvmsi
 USGS Bay Area | USGS developed San Francisco and Central California velocity model | cencal
 CCA06 | Central California Area Velocity Model at iteration 6 with optional Ely-Jordan GTL | cca
