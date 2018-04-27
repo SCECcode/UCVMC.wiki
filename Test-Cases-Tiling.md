@@ -108,7 +108,7 @@ Results
 1D model tests for CVM-S4.26 show it has no background model. It is undefined outside a specific region. Configure a ucvm_query command, tiling this model with a 1D model and show that material properties are returned for points where they are not defined for just CVM-S4.26.
 
 ### Show model order impacts tiled query results
-Query for a point (-120 35.0 100) with models in cca,cvms5 order, then query the same point with models in a cvms5,cca, and the properties returned changed depending on the models tile order
+Query for a point (-120 35.0 100) with models in cca,cvms5 order, then query the same point with models in cvms5,cca order. The properties returned changed depending on the models tile order
 
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cca,cvms5
