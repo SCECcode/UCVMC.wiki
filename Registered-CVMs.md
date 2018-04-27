@@ -11,7 +11,7 @@ CVM-S4.26  | Tomography improved version of CVM-S4 with no geotechnical layer | 
 CVM-S4.26.M01 | CVM-S4.26 with added geotechnical layer | cvmsi
 USGS Bay Area | USGS developed San Francisco and Central California velocity model | cencal
 CCA06 | Central California Area Velocity Model at iteration 6 with optional Ely-Jordan GTL | cca
-CS17.3 | CyberShake 17.3 Central California Velocity Model  | cs173
+CS17.3 | CyberShake Study 17.3 Central California Velocity Model  | cs173
 Modified Hadley Kanamori 1D  | Southern California regional 1D model based on Hadley-Kanamori model | 1d
 Northridge Region 1D | Los Angeles Region 1D model used in SCEC Broadband Platform | bbp1d
 
@@ -280,7 +280,7 @@ seek_direction = bottom-up
 
 ### CS 17.3
 
-CyperShake 17.3 Central California Velocity Model.
+CyperShake Study 17.3 Central California Velocity Model.
 
 <pre>
 # UTM Zone
