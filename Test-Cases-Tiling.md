@@ -113,7 +113,7 @@ Using data points:
 -120.0 37.5 0 
 -120.0 38 0 
 </pre>
-
+No Tiling:
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5
 </pre>
@@ -123,6 +123,7 @@ Result,
  -120.0000    37.5000      0.000    816.159    660.136       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
  -120.0000    38.0000      0.000   1662.498    515.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
 </pre>
+Tiling CVM-S4.26 with 1d:
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5,1d
 </pre>
@@ -137,7 +138,7 @@ Result,
 ### Show model order impacts tiled query results
 Query for a point (-120 35.0 100) with models in cca,cvms5 order, then query the same point with models in cvms5,cca order. The properties returned changed depending on the models tile order
 
-cca,cvms5
+Tiling order: cca,cvms5
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cca,cvms5
 </pre>
@@ -146,7 +147,7 @@ Result,
  -120.0000    35.0000    100.000   1368.254    515.000        cca   2499.033   1078.751   2135.382       none      0.000      0.000      0.000      crust   2499.033   1078.751   2135.382
 </pre>
 
-cvms5,cca
+Tiling order: cvms5,cca
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5,cca
 </pre>
