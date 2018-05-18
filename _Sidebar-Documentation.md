@@ -21,5 +21,5 @@
     10. [Test Cases Tiling](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Tiling)
     11. [Test Cases ucvm.conf](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-ucvm.conf-Flags)
     12. [Test Cases ucvm_query](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-ucvm_query)
-    13. [Test Cases Plot Vs30 Map](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-plot_vs30_map)
+    13. [Test Cases Vs30 Map](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-vs30_map)
 11. [Troubleshooting](https://github.com/SCECcode/UCVMC/wiki/Troubleshooting)
