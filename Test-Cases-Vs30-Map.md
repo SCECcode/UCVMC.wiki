@@ -21,3 +21,10 @@ datafile: None
 not using datafile
 Found # of textpoints: 5070
 </pre>
+
+### Run using Input File
+Run plot_vs30_map.py with input data set, and re-create map. first run the command above, which will produce metadata file and a binary data file.
+
+-bash-4.2$ ./plot_vs30_map.py -b 30.5,-126.0 -u 42.5,-112.5 -s 1.00 -a s -c cs173 -o vs30_cs173_map.png -f vs30_cs173_data.bin
+
+Should produce map like the one above.
