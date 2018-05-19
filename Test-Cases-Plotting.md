@@ -1,3 +1,24 @@
+### Example of plot_horizontal_slice.py
+<pre>
+-bash-4.2$ ./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 0.05 -e 100.0 -d vs -a s -c cs173 -o cs173_vs_100m_map.png
+Using parameters:
+
+datafile  =  None
+lat1  =  30.5
+data_type  =  vs
+lat2  =  42.5
+color  =  s
+outfile  =  cs173_vs_100m_map.png
+spacing  =  0.05
+cvm_selected  =  cs173
+depth  =  100.0
+lon1  =  -126.0
+lon2  =  -112.5
+
+Retrieving data. Please wait..
+</pre>
+
+
 ### Show effect of smooth versus discrete color scale in plot_cross_section.py
 Call plot_cross_section with color parameter set to smooth and discrete:
 
