@@ -1,5 +1,31 @@
 ### Example of plot_horizontal_slice.py
+The following are a low resolution, and a higher resolution version of the same plot. Vs for most of California based on the cs173 cvm.
 <pre>
+-bash-4.2$ ./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 1.0 -e 0 -d vs -a s -c cs173 -o cs173_map.png
+Using parameters:
+
+datafile  =  None
+lat1  =  30.5
+data_type  =  vs
+lat2  =  42.5
+color  =  s
+outfile  =  cs173_map.png
+spacing  =  1.0
+cvm_selected  =  cs173
+depth  =  0
+lon1  =  -126.0
+lon2  =  -112.5
+
+Retrieving data. Please wait...
+/home/scec-00/maechlin/anaconda2/lib/python2.7/site-packages/mpl_toolkits/basemap/__init__.py:3296: MatplotlibDeprecationWarning: The ishold function was deprecated in version 2.0.
+  b = ax.ishold()
+/home/scec-00/maechlin/anaconda2/lib/python2.7/site-packages/mpl_toolkits/basemap/__init__.py:3305: MatplotlibDeprecationWarning: axes.hold is deprecated.
+    See the API Changes document (http://matplotlib.org/api/api_changes.html)
+    for more details.
+  ax.hold(b)
+
+
+
 -bash-4.2$ ./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 0.05 -e 100.0 -d vs -a s -c cs173 -o cs173_vs_100m_map.png
 Using parameters:
 
