@@ -4,6 +4,7 @@ A key to using this command are the valid types of "data" -d  put on the command
 vs,vp,rho,poisson (vp/vs)
 
 ### Example of poisson ratio calculation
+<pre>
 -bash-4.2$ ./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 0.05 -e 0.0 -d poisson -a s -c cs173 -o cs173_poisson_0m_map.png
 Using parameters:
 
@@ -20,11 +21,9 @@ lon1  =  -126.0
 lon2  =  -112.5
 
 Retrieving data. Please wait...
-
-
+</pre>
 ### Example of plot_horizontal_slice.py
 The following are a low resolution, and a higher resolution version of the same plot. Vs for most of California based on the cs173 cvm.
-
 
 <pre>
 -bash-4.2$ ./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 1.0 -e 0 -d vs -a s -c cs173 -o cs173_map.png
