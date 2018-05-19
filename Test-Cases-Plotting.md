@@ -1,5 +1,31 @@
+### horizontal_slice.py
+This command discretizes a region, given a cvm, depth, and datatype, plots a map of the results.
+A key to using this command are the valid types of "data" -d  put on the command line without quotes:
+vs,vp,rho,poisson (vp/vs)
+
+### Example of poisson ratio calculation
+-bash-4.2$ ./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 0.05 -e 0.0 -d poisson -a s -c cs173 -o cs173_poisson_0m_map.png
+Using parameters:
+
+datafile  =  None
+lat1  =  30.5
+data_type  =  poisson
+lat2  =  42.5
+color  =  s
+outfile  =  cs173_poisson_0m_map.png
+spacing  =  0.05
+cvm_selected  =  cs173
+depth  =  0.0
+lon1  =  -126.0
+lon2  =  -112.5
+
+Retrieving data. Please wait...
+
+
 ### Example of plot_horizontal_slice.py
 The following are a low resolution, and a higher resolution version of the same plot. Vs for most of California based on the cs173 cvm.
+
+
 <pre>
 -bash-4.2$ ./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 1.0 -e 0 -d vs -a s -c cs173 -o cs173_map.png
 Using parameters:
