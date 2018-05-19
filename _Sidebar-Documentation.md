@@ -17,7 +17,7 @@
     6. [Test Cases Invalid Points](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Invalid-Points)
     7. [Test Cases ucvm2mesh mpi](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-ucvm2mesh-mpi)
     8. [Test Cases Plotting](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Plotting)
-    9. [Test Cases Plotting Utilities](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Plotting-Utilities)
+    9. [Test Cases Mesh and Grid](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Mesh-and-Grid)
     10. [Test Cases Tiling](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Tiling)
     11. [Test Cases ucvm.conf](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-ucvm.conf-Flags)
     12. [Test Cases ucvm_query](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-ucvm_query)
