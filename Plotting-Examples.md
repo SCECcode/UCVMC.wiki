@@ -1,6 +1,26 @@
 UCVMC distribution contains a number of plotting utilities. These can be run using user input prompts, or they can use command line parameter to specify the CVM information to be plotted. In most cases, these routines write to an XWindow. The following examples may help use these routines.
 
-### Plotting Example
+### Plotting Cross Section Example
+<pre>
+-bash-4.2$ ./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 1.0 -e 0.0 -d poisson -a s -c cca -o cca_vs30_etree_map.png
+Using parameters:
+
+datafile  =  None
+lat1  =  30.5
+data_type  =  poisson
+lat2  =  42.5
+color  =  s
+outfile  =  cca_vs30_etree_map.png
+spacing  =  1.0
+cvm_selected  =  cca
+depth  =  0.0
+lon1  =  -126.0
+lon2  =  -112.5
+
+Retrieving data. Please wait...
+</pre>
+
+### Cross Section Plotting Example
 An example of a UCVM cross_section plot. In a properly configured UCVM computer, the user can run the following command:
 <pre>
 
