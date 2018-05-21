@@ -14,11 +14,9 @@ UCVM was developed with support from National Science Foundation (NSF), US Geolo
 
 ### Preferred Reference
 If you use the UCVM software in your research, please include a reference our UCVM publication in your research papers. References help us obtain continued financial support for the development of this software. The preferred reference for the UCVM software is:
-
-  Small, P., Gill, D., Maechling, P. J., Taborda, R., Callaghan, S., Jordan, T. H., Ely, G. P., Olsen, K. B., & 
-  Goulet, C. A. (2017). The SCEC Unified Community Velocity Model Software Framework. Seismological Research 
-  Letters, 88(5). doi:10.1785/0220170082.
-
+<pre>
+Small, P., Gill, D., Maechling, P. J., Taborda, R., Callaghan, S., Jordan, T. H., Ely, G. P., Olsen, K. B., and Goulet, C. A. (2017). The SCEC Unified Community Velocity Model Software Framework. Seismological Research Letters, 88(5). doi:10.1785/0220170082.
+</pre>
 ### Additional Information on Previous Versions
 Additional documentation on previous versions of the UCVMC software is posted on a SCEC website at [SCEC UCVM Documentation](http://scec.usc.edu/scecpedia/UCVMC)
 
