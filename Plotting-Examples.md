@@ -1,4 +1,9 @@
 UCVMC distribution contains a number of plotting utilities. These can be run using user input prompts, or they can use command line parameter to specify the CVM information to be plotted. In most cases, these routines write to an XWindow. The following examples may help use these routines.
+### Plotting Horizontal slice to file
+First, we show the horizontal slice method works. Then we show the same inputs to the plot_map_grid.py which also takes pts, and a depth and cvms and writes to a text file. It should only write to a text file if the user provides a -o filename. This changes the 
+
+-bash-4.2$ ./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 1.0 -e 0.0 -d poisson -a s -c cs173 -o cs173_poisson_map.png
+Using parameters:
 
 ### Plotting Cross Section Example
 <pre>
