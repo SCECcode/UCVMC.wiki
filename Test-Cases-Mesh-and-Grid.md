@@ -1,3 +1,20 @@
+### Create a text file with ucvm_query return values for a map-based horizontal slice
+<pre>
+./plot_map_grid.py -b 30.5,-126.0 -u 42.5,-112.5 -s 1.00 -c cencal,cca,cvmsi -e 100.0 -a s -o norcal_z10_map.txt
+Using parameters:
+
+lat1  =  30.5
+lat2  =  42.5
+cvm_selected  =  cencal,cca,cvmsi
+outfile  =  norcal_z10_map.txt
+spacing  =  1.00
+color  =  s
+depth  =  100.0
+lon1  =  -126.0
+lon2  =  -112.5
+
+</pre>
+
 The ucvm_bin/utilities directory contains two test scripts
 *  ./make_plots.py
 *  ./make_mesh.py
