@@ -232,7 +232,7 @@ Azimuths of sides: 53.638, 323.638
 * Model External Website
 https://earthquake.usgs.gov/data/3dgeologic/
 
-### CCA 06
+### CCA06
 This is a trilinearly interpolated version of the 6th iteration of Po Chen and En-Jui Lee's full 3D tomographic inversions of the central California region. The inversions were done on a 500m coarse mesh, however the trilinearly interpolation allows this model to be queried at arbitrary precision. xx
 The GTL flag is default to off. When the flag is set gtl = on, UCVM will add the Ely-Jordan Vs30-based GTL into the top 350 meters.
 
