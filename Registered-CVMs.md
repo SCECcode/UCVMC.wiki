@@ -232,7 +232,7 @@ Azimuths of sides: 53.638, 323.638
 * Model External Website
 https://earthquake.usgs.gov/data/3dgeologic/
 
-### CCA 06
+### CCA06
 This is a trilinearly interpolated version of the 6th iteration of Po Chen and En-Jui Lee's full 3D tomographic inversions of the central California region. The inversions were done on a 500m coarse mesh, however the trilinearly interpolation allows this model to be queried at arbitrary precision. xx
 The GTL flag is default to off. When the flag is set gtl = on, UCVM will add the Ely-Jordan Vs30-based GTL into the top 350 meters.
 
@@ -279,7 +279,7 @@ seek_axis = fast-X
 seek_direction = bottom-up
 </pre>
 
-### CS 17.3
+### CS17.3
 
 CyperShake Study 17.3 Central California Velocity Model.
 
@@ -289,6 +289,46 @@ utm_zone = 11
 
 # Model directory
 model_dir = cs173
+
+# GTL on or off?
+gtl = off
+
+# Number of cells in x, y, and z.
+nx = 3200 
+ny = 6960 
+nz = 288 
+
+# Depth, in meters
+depth = 50400
+depth_interval = 175
+
+bottom_left_corner_e = 548969.079292
+bottom_left_corner_n = 3459243.769232
+top_left_corner_e    = -448610.671359
+top_left_corner_n    = 4157755.975881
+bottom_right_corner_e = 870071.761707
+bottom_right_corner_n = 3917825.705794
+top_right_corner_e   = -127508.133290
+top_right_corner_n   = 4616338.305196
+
+# Seek method, fast-X or fast-Y
+seek_axis = fast-Y
+seek_direction = top-down
+</pre>
+
+### CS17.3-H
+
+CyperShake Study 17.3 Central California Velocity Model integrated with Harvard group's Santa Maria and San Joaquin Basin Models.
+
+<pre>
+# UTM Zone
+utm_zone = 11
+
+# Model directory
+model_dir = cs173h
+
+# GTL on or off?
+gtl = off
 
 # Number of cells in x, y, and z.
 nx = 3200 
