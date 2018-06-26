@@ -12,7 +12,7 @@ CVM-S4.26.M01 | CVM-S4.26 with added geotechnical layer | cvmsi
 USGS Bay Area | USGS developed San Francisco and Central California velocity model | cencal
 CCA06 | Central California Area Velocity Model at iteration 6 with added optional Ely-Jordan GTL (UCVMC18.5)| cca
 CS17.3 | CyberShake Study 17.3 Central California Velocity Model with added optional Ely-Jordan GTL (UCVMC18.5) | cs173
-CS17.3H | CyberShake Study 17.3 Central California Velocity Model integrated with Harvard group's Santa Maria and San Joaquin Basin Models with added optional Ely-Jordan GTL (UCVMC18.5) | cs173h
+CS17.3-H | CyberShake Study 17.3 Central California Velocity Model integrated with Harvard group's Santa Maria and San Joaquin Basin Models with added optional Ely-Jordan GTL (UCVMC18.5) | cs173h
 Modified Hadley Kanamori 1D  | Southern California regional 1D model based on Hadley-Kanamori model | 1d
 Northridge Region 1D | Los Angeles Region 1D model used in SCEC Broadband Platform | bbp1d
 
@@ -232,7 +232,7 @@ Azimuths of sides: 53.638, 323.638
 * Model External Website
 https://earthquake.usgs.gov/data/3dgeologic/
 
-### CCA06
+### CCA 06
 This is a trilinearly interpolated version of the 6th iteration of Po Chen and En-Jui Lee's full 3D tomographic inversions of the central California region. The inversions were done on a 500m coarse mesh, however the trilinearly interpolation allows this model to be queried at arbitrary precision. xx
 The GTL flag is default to off. When the flag is set gtl = on, UCVM will add the Ely-Jordan Vs30-based GTL into the top 350 meters.
 
