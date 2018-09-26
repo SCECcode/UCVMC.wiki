@@ -8,7 +8,7 @@ These queries differ slightly:
 
 Query by depth, the user specifies a numeric value (in meters) at or below the surface. A depth of 0 is at the surface, a depth of 100 is interpreted at 100m below the surface. So depths are nearly always positive numbers.
 
-![Query By Depth.](https://scec.usc.edu/scecwiki/images/0/0e/Depth.pdf)
+![Query By Depth.](http://scec.usc.edu/scecwiki/images/0/0e/Depth.pdf)
 
 ## Query by Elevation:
 
