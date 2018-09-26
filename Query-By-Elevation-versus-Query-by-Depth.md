@@ -16,7 +16,7 @@ Query by elevation, the user specifies a numerical value (in meters) of elevatio
 
 Please note that the user can query for elevations above the surface of the earth, which is "in the air".
 
-![Query by Elevation (example above sea level)](http://scec.usc.edu/scecwiki/images/c/ca/UCVM_Models_paper.png)
+![Query by Elevation (example above sea level)](http://scec.usc.edu/scecwiki/images/3/36/Elevation_plus.png)
 
 ![Query By Elevation (example below sea level)](http://scec.usc.edu/scecwiki/images/0/05/Elevation_below_sealevel.png)
 
