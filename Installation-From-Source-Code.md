@@ -55,7 +55,7 @@ git clone https://github.com/SCECCode/UCVMC.git
 
 For version 18.5 which is currently at the dev branch, one extra step is needed
 
-cd UCVMC; git checkout dev
+    cd UCVMC; git checkout dev
 
 3. Move to the UCVMC/largefiles subdirectory, the user will run:
 
