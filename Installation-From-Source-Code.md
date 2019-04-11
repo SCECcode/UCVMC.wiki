@@ -141,15 +141,23 @@ We recommend adding the above lines to the end of your ~/.bashrc file so that
 they are preserved for the next time you login.
 
 Once you have set these environment variables, return to the UCVMC source directory and type
+
+<pre>
 make check
+</pre>
+
 This will run the UCVMC unite and acceptance tests. If all tests pass. UCVMC is correctly installed
 and ready to use on your computer.
 
 To try out ucvm, once the tests pass, move to the UCVMC installation directory, and run an example query.
 
 As an example:
+
+</pre>
 cd /home/scec-00/maechlin/t1
 ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/inputs/test_latlons.txt
+</pre>
+
 You will then see the following output:
 Using Geo Depth coordinates as default mode.
 
