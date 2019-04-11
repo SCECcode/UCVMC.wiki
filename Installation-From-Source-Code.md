@@ -102,13 +102,16 @@ All required library and model files staged in ucvmc work directories.
 
 5. Move back to the UCVMC src home directory and run:
 
+<pre>
 ./ucvm_setup.py
+</pre>
 
 6. It will ask you questions about the installation directory, and which models you wish to install. The default installation is to install all the models. The installation script will try to create the specified installation directory. The specified directory does not need to exist.
 
 7. The automake tools will run, configure, make, install, which will build the system, and install it in the installation directory. The config, make, install process takes about 10 minutes.
 
 When the script completes successfully, it will display the following instructions:
+
 <pre>
 Installing UCVM software...
 
