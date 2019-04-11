@@ -33,6 +33,7 @@ The following California velocity models packages are included as part of a stan
 * USGS BayArea Velocity Model 0.8.3
 * SCEC CCA06
 * SCEC CS17.3
+* SCEC CS17.3H
 
 Two 1D models are defined in the ucvm codebase:
 
@@ -41,9 +42,9 @@ Two 1D models are defined in the ucvm codebase:
 
 ### Standard UCVMC installation requires the following considerations:
 
-Installation will require two directories (1) the source directory, and (2) the installation directory. The source directory requires at least 25Gb of storage. The installation directory requires at least 20Gb of storage. While preparing to install UCVMS, users should identify filesystems on their computer that have these amounts of free disk space.
+Installation will require two directories (1) the source directory, and (2) the installation directory. The source directory requires at least 23Gb of storage (231Gb with both CS17.3 and CS17.3H). The installation directory requires at least 21Gb of storage (165G with both CS17.3 and CS17.3H). While preparing to install UCVMS, users should identify filesystems on their computer that have these amounts of free disk space.
 
-As part of the installation process, users download the UCVMC code from the git repository into the source directory. Once the git distribution has been downloaded, the user will need to retrieve "largefiles" into a largefiles subdirectory in the source directory tree. Once the largefiles have been retrieved, and the user has run the stage_ucvm_files.py script that moves the files into the proper subdirectories for installation, the source directory tree will require at least 25GB of storage, assuming all standard CVM models are installed.
+As part of the installation process, users download the UCVMC code from the git repository into the source directory. Once the git distribution has been downloaded, the user will need to retrieve "largefiles" into a largefiles subdirectory in the source directory tree. Once the largefiles have been retrieved, and the user has run the stage_ucvm_files.py script that moves the files into the proper subdirectories for installation, the source directory tree will require at least 231Gb of storage, assuming all standard CVM models are installed.
 
 In general use, once the UCVMC software has been installed, all required files are copied into the installation directory tree and the source directory tree can be deleted. Advanced users that want to modify the UCVMC codebase, or that are building their own customized etrees, will need the source directory tree, in which case, it should not be removed.
 
@@ -53,11 +54,9 @@ The basic steps to building the application are:
 
 1. Identify the directories on the installation computer that have sufficient storage for the source directory, the installation directory, and the largefiles collection. Users should also confirm that the installation system has the required compilers (GNU C and Fortran) and Python 2.7 (we recommend the Anaconda distribution, a free commercial python distribution that includes many optional python packages) installed.
 
-2. Move to the UCVM source directory. This should be on a filesystem with at least 25GB of free disk space. Check the UCVMC distribution out from github with:
+2. Move to the UCVM source directory. Check the UCVMC distribution out from github with:
 
-git clone https://github.com/SCECCode/UCVMC.git
-
-For version 18.5 which is currently at the dev branch, one extra step is needed to install (cd UCVMC; git checkout dev)
+git clone https://github.com/SCECCode/UCVMC.git -b dev
 
 3. Move to the UCVMC/largefiles subdirectory, the user will run:
 
