@@ -101,7 +101,7 @@ All required library and model files staged in ucvmc work directories.
 </pre>
 
 
-6. Move back to the UCVMC src home directory and run:
+6. Move back to the UCVMC source directory and run:
 
 <pre>
 ./ucvm_setup.py
@@ -191,7 +191,7 @@ yes
 yes
 </pre>
 
-10. In ucvm src home directory
+10. In UCVMC source directory
 
 <pre>
 ./ucvm_setup.py < install_inputs.txt &> install_results.log &
@@ -200,9 +200,9 @@ yes
 11. The automake, configure, install process takes about 30 minutes on a recent laptop level system.
 
 ### ucvm_setup.py messages
-As the ucvm_setup.py script, it prints user instructions to the screen. These can be hard to read or capture while the script is running. These two messages are information messages. If the user follows the installation process as described, these messages can be ignored and UCVM will still be usable. These messages are potentially relevant for user advanced users that want to make use of libraries used by UCVM that installed during UCVM process. These message are shown below:
+As the ucvm_setup.py script, it prints user instructions to the screen. These can be hard to read or capture while the script is running. These two messages are information messages. If the user follows the installation process as described, these messages can be ignored and UCVM will still be usable. These messages are potentially relevant for  advanced users that want to make use of libraries used by UCVM that installed during UCVM process. These message are shown below:
 
-The following message in associated with the fast-forieer transfer libbrary the UCVM installs and uses:
+The following message in associated with the fast-courier transfer library the UCVM installs and uses:
 <pre>
 ----------------------------------------------------------------------
 Libraries have been installed in:
@@ -255,6 +255,8 @@ LD_LIBRARY_PATH=/home/scec-00/username/t1/lib/proj-5/lib:$LD_LIBRARY_PATH
 LD_LIBRARY_PATH=/home/scec-00/username/t1/model/cvms426/lib:$LD_LIBRARY_PATH
 LD_LIBRARY_PATH=/home/scec-00/username/t1/model/cencal/lib:$LD_LIBRARY_PATH
 export LD_LIBRARY_PATH
+UCVM_INSTALL_PATH=/home/scec-00/maechlin/t1
+export UCVM_INSTALL_PATH
 #
 PYTHONPATH=${PYTHONPATH}:/home/scec-00/username/t3/utilities:/home/scec-00/username/t1/utilities/pycvm
 export PYTHONPATH
@@ -268,68 +270,7 @@ Once the ucvmc build process has completed, and you have updated your environmen
 
 Return to the UCVMC source directory and run the "make check" command, which will invoke a series of UCVMC unit tests.
 <pre>
--bash-4.2$ pwd
-/home/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC
--bash-4.2$ make check
-Making check in aux-config
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/aux-config'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/aux-config'
-Making check in conf
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/conf'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/conf'
-Making check in conf/example
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/conf/example'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/conf/example'
-Making check in model/ucvm
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/model/ucvm'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/model/ucvm'
-Making check in model/1d
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/model/1d'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/model/1d'
-Making check in src/ucvm
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/ucvm'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/ucvm'
-Making check in src/ucvm2etree
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/ucvm2etree'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/ucvm2etree'
-Making check in src/ucvm2mesh
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/ucvm2mesh'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/ucvm2mesh'
-Making check in src/grd
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/grd'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/grd'
-Making check in src/grd2etree
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/grd2etree'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/grd2etree'
-Making check in src/patch
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/patch'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/patch'
-Making check in src/ecoalesce
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/ecoalesce'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/ecoalesce'
-Making check in src/ecompact
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/ecompact'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/ecompact'
-Making check in src/basin
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/basin'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/basin'
-Making check in test
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/test'
-cd /home/scec-00/maechlin/t1/tests
+...
 ./unittest
 Test: UCVM lib initialization
 PASS
@@ -361,31 +302,11 @@ Runnning test test_ssh_generate
 [SUCCESS]
 Runnning test test_vs30_query
 [SUCCESS]
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/test'
-Making check in examples
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/examples'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/examples'
-Making check in man
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/man'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/man'
-Making check in src/ssh
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/ssh'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/ssh'
-Making check in src/vs30
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/vs30'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/src/vs30'
-Making check in utilities
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/utilities'
-make[1]: Nothing to be done for `check'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC/utilities'
-make[1]: Entering directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC'
-make[1]: Nothing to be done for `check-am'.
-make[1]: Leaving directory `/auto/scec-00/maechlin/icvm/UCVMC_17_1/UCVMC'
+
+...
 </pre>
+
+
 ### Confirm UCVMC MPI utilities (optional)
 UCVMC contains MPI codes for building large meshes using parallel codes. You can confirm the MPI utilities were correctly built and installed using the following approach.
 
@@ -395,7 +316,7 @@ When the ucvmc "make check" test pass, you are ready to use the UCVMC installati
 Assuming the make check tests work, an example of ucvm_query can be run, as shown at the end of the installation process. The user moves to the ucvmc installation directory, and runs a ucvm_query command, like this:
 <pre>
 cd /home/scec-00/maechlin/ucvmc
-./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/test_latlons.txt
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/inputs/test_latlons.txt
 You will then see the following output:
 Using Geo Depth coordinates as default mode.
  -118.0000    34.0000      0.000    280.896    390.000       cvms    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
