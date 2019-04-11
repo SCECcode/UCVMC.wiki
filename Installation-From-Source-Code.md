@@ -152,6 +152,46 @@ make check
 
 This will run the UCVMC unit and acceptance tests. If all tests pass. UCVMC is correctly installed and ready to use on your computer.
 
+A successful make check includes following messages.  The model unittest tests only the
+models you have installed.
+
+<pre>
+...
+./unittest
+Test: UCVM lib initialization
+PASS
+Test: UCVM lib add model 1D
+PASS
+Test: UCVM lib query 1D
+PASS
+Test: UCVM lib get model label 1D
+PASS
+Test: UCVM lib setparam querymode geo-depth 1D
+PASS
+Test: UCVM lib setparam querymode geo-elev 1D
+PASS
+Test: UCVM lib model version 1D
+PASS
+Test: UCVM lib add model USGS CenCal
+PASS
+Test: UCVM lib add model SCEC CVM-H
+PASS
+Test: UCVM lib add model SCEC CVM-S
+PASS
+Test: UCVM lib add model SCEC CVM-SI
+PASS
+./accepttest
+Test: ucvm library 1d model w/ large grid
+PASS
+./accept_test.py /home/scec-00/maechlin/t1/tests
+Runnning test test_ssh_generate
+[SUCCESS]
+Runnning test test_vs30_query
+[SUCCESS]
+
+...
+</pre>
+
 To try out ucvm, once the tests pass, move to the UCVMC installation directory, and run an example query.
 
 As an example:
@@ -265,49 +305,6 @@ export PYTHONPATH
 Then make the setting take effect by typing:
 %source .bashrc
 
-### Successful make check log
-
-Return to the UCVMC source directory and run the "make check" command, which will invoke a series of UCVMC unit tests.
-
-A successful check includes following messages.  The model unittest tests only the
-models you have installed.
-
-<pre>
-...
-./unittest
-Test: UCVM lib initialization
-PASS
-Test: UCVM lib add model 1D
-PASS
-Test: UCVM lib query 1D
-PASS
-Test: UCVM lib get model label 1D
-PASS
-Test: UCVM lib setparam querymode geo-depth 1D
-PASS
-Test: UCVM lib setparam querymode geo-elev 1D
-PASS
-Test: UCVM lib model version 1D
-PASS
-Test: UCVM lib add model USGS CenCal
-PASS
-Test: UCVM lib add model SCEC CVM-H
-PASS
-Test: UCVM lib add model SCEC CVM-S
-PASS
-Test: UCVM lib add model SCEC CVM-SI
-PASS
-./accepttest
-Test: ucvm library 1d model w/ large grid
-PASS
-./accept_test.py /home/scec-00/maechlin/t1/tests
-Runnning test test_ssh_generate
-[SUCCESS]
-Runnning test test_vs30_query
-[SUCCESS]
-
-...
-</pre>
 
 ### Confirm UCVMC MPI utilities (optional)
 UCVMC contains MPI codes for building large meshes and for retrieving basin depths
