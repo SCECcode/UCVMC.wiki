@@ -10,7 +10,11 @@ We define a reference target computing environment. We use the reference environ
 * Git client
 * GNU gcc/gfortran compilers version 4.8.5
 * Python 2.7.11 (Anaconda 4.0.0 (64-bit)
+* Python basemap
+* Python basemap-data-hires
+* Python matplotlib
 * Autotools build software for Linux
+
 
 External Libraries Installed by UCVMC:
 
