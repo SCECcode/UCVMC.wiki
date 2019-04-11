@@ -153,7 +153,7 @@ To try out ucvm, once the tests pass, move to the UCVMC installation directory, 
 
 As an example:
 
-</pre>
+<pre>
 cd /home/scec-00/maechlin/t1
 ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/inputs/test_latlons.txt
 </pre>
