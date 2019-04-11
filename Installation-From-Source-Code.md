@@ -175,15 +175,6 @@ Using Geo Depth coordinates as default mode.
 Installation complete. Installation log file saved at ./setup_log.sh
 </pre>
 
-8. Edit your .bash_profile and add LD_library_path information to it. Edit your python path to include the python utility directory. The environment variable paths that must be set are shown below.
-
-9. Move back to the UCVMC source home directory and type:
-
-<pre>
-make check
-</pre>
-
-This will run the unit_tests, acceptance_tests, and additional acceptance test scripts. If all the tests pass, UCVMC is ready to be used on your system.
 
 Example of output from check shown below:
 
