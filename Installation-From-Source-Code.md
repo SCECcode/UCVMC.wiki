@@ -150,7 +150,7 @@ Once you have set these environment variables, return to the UCVMC source direct
 make check
 </pre>
 
-This will run the UCVMC unite and acceptance tests. If all tests pass. UCVMC is correctly installed
+This will run the UCVMC unit and acceptance tests. If all tests pass. UCVMC is correctly installed
 and ready to use on your computer.
 
 To try out ucvm, once the tests pass, move to the UCVMC installation directory, and run an example query.
