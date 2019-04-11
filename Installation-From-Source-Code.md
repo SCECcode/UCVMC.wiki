@@ -80,17 +80,22 @@ Completed all required downloads. This computer is now ready to build and instal
 </pre>
 
 The script will display a message similar to below. If the script reports and errors, please re-download that file, and try again. If you get repeated errors, please contact us for help.
+
 <pre>
 ...
 Checked 10 UCVM large files with: 10 OK, and: 0 errors
 </pre>
-The required md5sum utility does not work on Mac. If you are installing on a Mac, skip this check_largefiles_md5.py step, and proceed, assuming that the downloaded largefiles are intact.
+
+The required md5sum utility does not exist on Mac. If you are installing on a Mac, skip this check_largefiles_md5.py step, and proceed, assuming that the downloaded largefiles are intact.
 
 4. Still in the UCVMC/largefiles subdirectory, to move the largefiles to the required directories for installation, the user will run:
 
+<pre>
 ./stage_large_files.py
+</pre>
 
 The script will display the message below:
+
 <pre>
 All required library and model files staged in ucvmc work directories.
 </pre>
@@ -123,10 +128,13 @@ Done installing UCVM!
 
 Thank you for installing UCVM. Please export the following library paths (note this is in Bash format):
 	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/lib/euclid3/lib:$LD_LIBRARY_PATH
-	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/lib/proj-4/lib:$LD_LIBRARY_PATH
+	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/lib/proj-5/lib:$LD_LIBRARY_PATH
 	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/model/cvms426/lib:$LD_LIBRARY_PATH
 	LD_LIBRARY_PATH=/home/scec-00/maechlin/t1/model/cencal/lib:$LD_LIBRARY_PATH
-	export LD_LIBRARY_PATH
+	export LD_LIBRARY_PATH        
+        UCVM_INSTALL_PATH=/home/scec-00/maechlin/t1
+        export UCVM_INSTALL_PATH
+
 
 We recommend adding the above lines to the end of your ~/.bashrc file so that
 they are preserved for the next time you login.
@@ -140,20 +148,9 @@ To try out ucvm, once the tests pass, move to the UCVMC installation directory, 
 
 As an example:
 cd /home/scec-00/maechlin/t1
-./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/test_latlons.txt
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/inputs/test_latlons.txt
 You will then see the following output:
 Using Geo Depth coordinates as default mode.
-
- -118.0000    34.0000      0.000    280.896    390.000       cvms    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
- -118.0000    34.0000     50.000    280.896    390.000       cvms   1669.540    548.000   2128.620       none      0.000      0.000      0.000      crust   1669.540    548.000   2128.620
- -118.0000    34.0000    100.000    280.896    390.000       cvms   1683.174    603.470   2130.773       none      0.000      0.000      0.000      crust   1683.174    603.470   2130.773
- -118.0000    34.0000    500.000    280.896    390.000       cvms   3097.562   1656.495   2354.105       none      0.000      0.000      0.000      crust   3097.562   1656.495   2354.105
- -118.0000    34.0000   1000.000    280.896    390.000       cvms   3660.809   2056.628   2443.042       none      0.000      0.000      0.000      crust   3660.809   2056.628   2443.042
-
-Installation complete. Installation log file saved at ./setup_log.sh
-</pre>
-
-For version 18.5 and after,
 
 <pre>
  -118.0000    34.0000      0.000    280.896    468.400       cvms    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
@@ -161,13 +158,17 @@ For version 18.5 and after,
  -118.0000    34.0000    100.000    280.896    468.400       cvms   1683.174    603.470   2130.773       none      0.000      0.000      0.000      crust   1683.174    603.470   2130.773
  -118.0000    34.0000    500.000    280.896    468.400       cvms   3097.562   1656.495   2354.105       none      0.000      0.000      0.000      crust   3097.562   1656.495   2354.105
  -118.0000    34.0000   1000.000    280.896    468.400       cvms   3660.809   2056.628   2443.042       none      0.000      0.000      0.000      crust   3660.809   2056.628   2443.042
+
+Installation complete. Installation log file saved at ./setup_log.sh
 </pre>
 
 8. Edit your .bash_profile and add LD_library_path information to it. Edit your python path to include the python utility directory. The environment variable paths that must be set are shown below.
 
 9. Move back to the UCVMC source home directory and type:
 
+<pre>
 make check
+</pre>
 
 This will run the unit_tests, acceptance_tests, and additional acceptance test scripts. If all the tests pass, UCVMC is ready to be used on your system.
 
@@ -177,7 +178,9 @@ Example of output from check shown below:
 If you are performing repeated installations, you may want to put the required inputs into a file and run the installation as a script, something like the following:
  
 7. Create install_inputs.txt containing these lines:
-/home/scec-00/username/ucvm17
+/home/scec-00/username/ucvm194
+yes
+yes
 yes
 yes
 yes
@@ -242,7 +245,7 @@ Default environment uses a bash shell. Edit the .bash_profile, adding these entr
 <pre>
 # UCVM Install Cmds
 LD_LIBRARY_PATH=/home/scec-00/username/t1/lib/euclid3/lib:$LD_LIBRARY_PATH
-LD_LIBRARY_PATH=/home/scec-00/username/t1/lib/proj-4/lib:$LD_LIBRARY_PATH
+LD_LIBRARY_PATH=/home/scec-00/username/t1/lib/proj-5/lib:$LD_LIBRARY_PATH
 LD_LIBRARY_PATH=/home/scec-00/username/t1/model/cvms426/lib:$LD_LIBRARY_PATH
 LD_LIBRARY_PATH=/home/scec-00/username/t1/model/cencal/lib:$LD_LIBRARY_PATH
 export LD_LIBRARY_PATH
