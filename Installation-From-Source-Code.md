@@ -150,8 +150,7 @@ Once you have set these environment variables, return to the UCVMC source direct
 make check
 </pre>
 
-This will run the UCVMC unit and acceptance tests. If all tests pass. UCVMC is correctly installed
-and ready to use on your computer.
+This will run the UCVMC unit and acceptance tests. If all tests pass. UCVMC is correctly installed and ready to use on your computer.
 
 To try out ucvm, once the tests pass, move to the UCVMC installation directory, and run an example query.
 
@@ -176,12 +175,12 @@ Installation complete. Installation log file saved at ./setup_log.sh
 </pre>
 
 
-Example of output from check shown below:
-
 ### Using a User Response File
 If you are performing repeated installations, you may want to put the required inputs into a file and run the installation as a script, something like the following:
  
-7. Create install_inputs.txt containing these lines:
+9. Create install_inputs.txt containing these lines:
+
+<pre>
 /home/scec-00/username/ucvm194
 yes
 yes
@@ -190,12 +189,15 @@ yes
 yes
 yes
 yes
+</pre>
 
-8. In ucvm src home directory
+10. In ucvm src home directory
 
+<pre>
 ./ucvm_setup.py < install_inputs.txt &> install_results.log &
+</pre>
 
-9. The automake, configure, install process takes about 30 minutes on a recent laptop level system.
+11. The automake, configure, install process takes about 30 minutes on a recent laptop level system.
 
 ### ucvm_setup.py messages
 As the ucvm_setup.py script, it prints user instructions to the screen. These can be hard to read or capture while the script is running. These two messages are information messages. If the user follows the installation process as described, these messages can be ignored and UCVM will still be usable. These messages are potentially relevant for user advanced users that want to make use of libraries used by UCVM that installed during UCVM process. These message are shown below:
