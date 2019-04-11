@@ -9,7 +9,7 @@ We define a reference target computing environment. We use the reference environ
 * Automake, Autoconf build tools for Linux
 * Git client
 * GNU gcc/gfortran compilers version 4.8.5
-* Python 2.7.11 (Anaconda 4.0.0 (64-bit)
+* Python 2.7.14 (Anaconda 4.0.0 (64-bit))
 * Python basemap
 * Python basemap-data-hires
 * Python matplotlib
