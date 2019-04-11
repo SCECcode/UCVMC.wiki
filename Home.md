@@ -12,7 +12,7 @@ Coverage region for UCVM 2D maps (yellow) overlayed upon regions of various Cali
 
 UCVM v17.1.0 builds on Linux systems with GNU software stack including automake tools, C and Fortran compilers, and Python 2.7 distribution.
 
-UCVM was developed with support from National Science Foundation (NSF), US Geological Survey (USGS), and other sources. UCVM software and documentation are available on the SCEC github wiki at [UCVM Github Wiki](https://github.com/SCECcode/UCVMC/wiki). 
+UCVM was developed with support from National Science Foundation (NSF), US Geological Survey (USGS), and other sources. 
 
 ### Preferred Reference
 If you use the UCVM software in your research, please include a reference our UCVM publication in your research papers. References help us obtain continued financial support for the development of this software. The preferred reference for the UCVM software is:
