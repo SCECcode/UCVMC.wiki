@@ -135,6 +135,7 @@ Thank you for installing UCVM. Please export the following library paths (note t
         UCVM_INSTALL_PATH=/home/scec-00/maechlin/t1
         export UCVM_INSTALL_PATH
 
+</pre>
 
 We recommend adding the above lines to the end of your ~/.bashrc file so that
 they are preserved for the next time you login.
