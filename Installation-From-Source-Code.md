@@ -56,13 +56,18 @@ The basic steps to building the application are:
 
 2. Move to the UCVM source directory. Check the UCVMC distribution out from github with:
 
+<pre>
 git clone https://github.com/SCECCode/UCVMC.git -b dev
+</pre>
 
 3. Move to the UCVMC/largefiles subdirectory, the user will run:
 
+<pre>
 ./get_large_files.py
+</pre>
 
-The script will display the message below when all required large files are downloaded:
+The script will display the message below when all requested large files are downloaded:
+
 <pre>
 ...
 Completed all required downloads. This computer is now ready to build and install the UCVMC programs and scripts.
@@ -70,9 +75,11 @@ Completed all required downloads. This computer is now ready to build and instal
 
 4. To check that the downloaded files are intact, the user will run:
 
+<pre>
 ./check_largefiles_md5.py
+</pre>
 
-The script will display the message below. If the script reports and errors, please re-download that file, and try again. If you get repeated errors, please contact us for help.
+The script will display a message similar to below. If the script reports and errors, please re-download that file, and try again. If you get repeated errors, please contact us for help.
 <pre>
 ...
 Checked 10 UCVM large files with: 10 OK, and: 0 errors
