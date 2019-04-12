@@ -6,7 +6,6 @@ UCVM provides seismic velocity information for several California regions. Seism
 The map below shows the coverage regions for currently supported California velocity models that are accessible through UCVMC. Each of the models shown is considered a regional velocity model. Typically the models return values down to about 50km or 100km, but most models are undefined below 100km. For earth material properties below 100km, global seismic velocity models, such as the Preliminary Earth Reference Model (PREM), are possible alternative models.
 
 
-![Coverage Regions for registered CVMs.]
 [[https://github.com/SCECcode/UCVMC/blob/dev/documentation/coverage.png|alt=octocat]]
 
 Map shows coverage region for California CVMs registered into UCVMC.
