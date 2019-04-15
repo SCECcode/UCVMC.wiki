@@ -12,7 +12,7 @@ The contents of the testlatlosonly.txt input filename with four test points:
 On command line, the user specifies the ucvm.conf file (-f ./conf/ucvm.conf), the model name (-m cvmsi), the Vs value they use to define basin surface (-v 2500), and the file containing the lon,lat of the points of interest (./tests/test_latlonsonly.txt).
 
 <pre>
--bash-4.2$ ./bin/basin_query -f ./conf/ucvm.conf -m cvmsi -v 2500 < ./tests/test_latlonsonly.txt > ./basin_query_results.txt
+-bash-4.2$ ./bin/basin_query -f ./conf/ucvm.conf -m cvmsi -v 2500 < ./tests/inputs/test_latlonsonly.txt > ./basin_query_results.txt
 
 This query returns
  -118.0000    34.0000   1940.000   4660.000
@@ -33,6 +33,23 @@ The basin query method input a long, lat, and a Vs value, and the method returns
 
 ### basin_query with lon, lat and show two returned columns
 
-### query at location showing returned a velocity inversion in the model
+### query at locations showing returned a velocity inversion in the model
 
-### show that tiling of methods
+<pre>
+-bash-4.2$ ./bin/basin_query -f ./conf/ucvm.conf -m cca -v 2500 
+</pre>
+
+<pre>
+-118.645 34.5
+-118.650 34.5
+-118.655 34.5
+</pre>
+
+A cross section plot of the region shows indeed an inversion
+
+
+### basin_query with model tiling
+
+<pre>
+-bash-4.2$ ./bin/basin_query -f ./conf/ucvm.conf -m cencal,cvms -v 2500 < ./tests/inputs/test_latlonsonly_cencal_cvms_or_cvms5.txt > ./basin_query_tiling_results.txt
+</pre>
