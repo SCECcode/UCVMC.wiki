@@ -3,6 +3,7 @@
 * vs30_query
 * ssh_merge
 * ssh_generate
+* basin_query_mpi_complete
 * basin_query_mpi
 * basin_query
 * ecompact
@@ -11,11 +12,12 @@
 * grd2etree
 * run_grd.sh
 * grd_query
+* ucvm2mesh-mpi-layer
 * ucvm2mesh-mpi
+* ucvm2mesh
 * mesh-check
 * mesh-op
 * mesh-strip-ijk
-* ucvm2mesh
 * ucvm2etree-merge-MPI
 * ucvm2etree-sort-MPI
 * ucvm2etree-extract-MPI
@@ -53,11 +55,22 @@
 * ucvm2etree_sort_MPI
 * ucvm2etree_merge_MPI
 * ucvm2etree_extract_MPI
-* ucvm2mesh_mpi_dg
+* ucvm2mesh_mpi
+* ucvm2mesh_mpi_layer
+* basin_query_mpi
+* basin_query_mpi_complete
 
 ## Utility Scripts
+* plot_compare_plot.py
 * plot_cross_section.py
+* plot_density_plot.py
+* plot_depth_profile.py
+* plot_elevation_cross_section.py
+* plot_elevation_map.py
+* plot_elevation_profile.py
 * plot_horizontal_slice.py
+* plot_scatter_plot.py
+* plot_vs30_etree_map.py
 * plot_vs30_map.py
 * plot_z10_map.py
 * plot_z25_map.py
