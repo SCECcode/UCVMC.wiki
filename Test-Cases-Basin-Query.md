@@ -22,7 +22,9 @@ This query returns
 </pre>
 
 ### Return parameters
-The basin_query method returns two depths in meters. The first is depth to the first occurence of the given Vs value. The second depth is the last occurence of the Vs value. The second value may be different than the first in cases where the velocity model contains velocity inversions (i.e. locations where lower velocity materials are found beneath higher velocity values).
+The basin_query method returns three depths in meters. The first is depth to the first occurence of the given Vs value. The second depth is the second occurrence of the Vs
+value. The third depth is the last occurence of the Vs value. The second and third
+values may be different than the first in cases where the velocity model contains velocity inversions (i.e. locations where lower velocity materials are found beneath higher velocity values).
 
 The test query above shows that for two of the query points, depth returned is 0, indicating that the Vs value from the model at the surface at least as high as the specified basin Vs value. This might occur in regions with hard rock at the surface.
 
