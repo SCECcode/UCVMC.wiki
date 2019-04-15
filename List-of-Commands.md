@@ -12,7 +12,7 @@
 * grd2etree
 * run_grd.sh
 * grd_query
-* ucvm2mesh-mpi-layer
+* ucvm2mesh_mpi_layer
 * ucvm2mesh-mpi
 * ucvm2mesh
 * mesh-check
@@ -55,7 +55,7 @@
 * ucvm2etree_sort_MPI
 * ucvm2etree_merge_MPI
 * ucvm2etree_extract_MPI
-* ucvm2mesh_mpi
+* ucvm2mesh-mpi
 * ucvm2mesh_mpi_layer
 * basin_query_mpi
 * basin_query_mpi_complete
