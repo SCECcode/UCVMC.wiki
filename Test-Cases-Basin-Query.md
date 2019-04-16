@@ -28,11 +28,11 @@ values may be different than the first in cases where the velocity model contain
 
 The test query above shows that for two of the query points, depth returned is 0, indicating that the Vs value from the model at the surface at least as high as the specified basin Vs value. This might occur in regions with hard rock at the surface.
 
-### Command Format
-The basin query method input a long, lat, and a Vs value, and the method returns the first occurance of the velocity and the last occurence between 0 and 
 
-### query at locations showing returned a velocity inversion in the model where the
-4th column differ from 3rd column
+### Query at locations showing velocity inversion in the model 
+
+Inversion is where returning 4th or 5th columns differ from the 3rd column which is
+the first crossing encountered
 
 <pre>
 -bash-4.2$ ./bin/basin_query -f ./conf/ucvm.conf -m cca -v 2500 
