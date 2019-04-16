@@ -15,10 +15,10 @@ On command line, the user specifies the ucvm.conf file (-f ./conf/ucvm.conf), th
 -bash-4.2$ ./bin/basin_query -f ./conf/ucvm.conf -m cvmsi -v 2500 < ./tests/inputs/test_latlonsonly.txt > ./basin_query_results.txt
 
 This query returns
- -118.0000    34.0000   1940.000   4660.000
- -118.5000    34.5000    320.000    320.000
- -119.0000    33.0000      0.000      0.000
- -120.0000    33.0000      0.000      0.000
+ -118.0000    34.0000   1940.000   4660.000   4660.000
+ -118.5000    34.5000    320.000    320.000    320.000
+ -119.0000    33.0000      0.000      0.000      0.000
+ -120.0000    33.0000      0.000      0.000      0.000
 </pre>
 
 ### Return parameters
@@ -30,8 +30,6 @@ The test query above shows that for two of the query points, depth returned is 0
 
 ### Command Format
 The basin query method input a long, lat, and a Vs value, and the method returns the first occurance of the velocity and the last occurence between 0 and 
-
-### basin_query with lon, lat and show two returned columns
 
 ### query at locations showing returned a velocity inversion in the model where the
 4th column differ from 3rd column
@@ -54,6 +52,7 @@ output:
 
 A cross section plot of the region shows indeed an inversion
 
+[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cca_inversion_19.4.png]]
 
 ### basin_query with model tiling
 
