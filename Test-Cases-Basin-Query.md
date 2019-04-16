@@ -33,16 +33,23 @@ The basin query method input a long, lat, and a Vs value, and the method returns
 
 ### basin_query with lon, lat and show two returned columns
 
-### query at locations showing returned a velocity inversion in the model
+### query at locations showing returned a velocity inversion in the model where the
+4th column differ from 3rd column
 
 <pre>
 -bash-4.2$ ./bin/basin_query -f ./conf/ucvm.conf -m cca -v 2500 
 </pre>
 
 <pre>
+input:
 -118.645 34.5
 -118.650 34.5
 -118.655 34.5
+
+output:
+ -118.6450    34.5000    440.000    440.000    440.000
+ -118.6500    34.5000    460.000   1620.000   1620.000
+ -118.6550    34.5000    480.000   1780.000   1780.000
 </pre>
 
 A cross section plot of the region shows indeed an inversion
