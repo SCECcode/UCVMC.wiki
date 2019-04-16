@@ -54,8 +54,50 @@ A cross section plot of the region shows indeed an inversion
 
 [[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cca_inversion_19.4.png]]
 
-### basin_query with model tiling
+### Query with model tiling in basin_query
+
+When query returns no data, the returning value would be negative.
+
+<pre>  
+  input: 
+ -122.5000    35.1000
+ -122.3000    35.1000
+ -122.1000    35.1000
+ -121.9000    35.1000    
+ -121.7000    35.1000 
+</pre>
 
 <pre>
--bash-4.2$ ./bin/basin_query -f ./conf/ucvm.conf -m cencal,cvms -v 2500 < ./tests/inputs/test_latlonsonly_cencal_cvms_or_cvms5.txt > ./basin_query_tiling_results.txt
+-bash-4.2$ ./bin/basin_query -f ./conf/ucvm.conf -m cencal,cvms -v 2500 
+
+ output: 
+ -122.5000    35.1000      0.000      0.000      0.000
+ -122.3000    35.1000      0.000      0.000      0.000
+ -122.1000    35.1000      0.000      0.000      0.000
+ -121.9000    35.1000    900.000    900.000    900.000
+ -121.7000    35.1000      0.000      0.000      0.000
 </pre>
+
+<pre>
+-bash-4.2$ ./bin/basin_query -f ./conf/ucvm.conf -m cencal -v 2500 
+
+  output:
+ -122.5000    35.1000     -1.000     -1.000     -1.000
+ -122.3000    35.1000     -1.000     -1.000     -1.000
+ -122.1000    35.1000     -1.000     -1.000     -1.000
+ -121.9000    35.1000    900.000    900.000    900.000
+ -121.7000    35.1000     -1.000     -1.000     -1.000
+</pre>
+
+<pre>
+-bash-4.2$ ./bin/basin_query -f ./conf/ucvm.conf -m cvms -v 2500 
+
+  output: 
+ -122.5000    35.1000      0.000      0.000      0.000
+ -122.3000    35.1000      0.000      0.000      0.000
+ -122.1000    35.1000      0.000      0.000      0.000
+ -121.9000    35.1000      0.000      0.000      0.000
+ -121.7000    35.1000      0.000      0.000      0.000
+
+</pre>
+
