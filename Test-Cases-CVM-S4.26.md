@@ -17,6 +17,7 @@ Late 2016, a modification was made to the CVM-S4.26 projection algorithm. The cu
 -118.5000  33.8750 50000.000 
 -118.5000  33.8750 60000.000
 </pre>
+
 <pre>
 scecadms-MacBook-Pro-2:t1 maechlin$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5 < invalid_pts.txt
 Using Geo Depth coordinates as default mode.
