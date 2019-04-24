@@ -73,7 +73,7 @@ Plot a horizontal slice to show the Min Vs in Los Angeles region.
 
 Plot a cross section without GTL
 
-[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/x/cvms5_noGTL_cross.png|alt=octocat]]
+[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvms5_noGTL_cross.png|alt=octocat]]
 
 Plot a cross section with GTL
 
