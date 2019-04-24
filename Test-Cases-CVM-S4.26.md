@@ -66,13 +66,15 @@ Plot a horizontal slice to show the Min Vs in Los Angeles region.
 [[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvm5_900m_horizontal.png|alt=octocat]]
 
 ### Show the effect of enabling the GTL
-Plot a cross section without GTL
 
 <pre>
-[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/x/cvm5_noGTL_cross.png|alt=octocat]]</pre>
+./plot_cross_section.py -b 34,-117.7 -u 34,-117.5 -h 100 -v 20 -d vs -c cvms5 -a d -s 0 -e 2000 -o cvm5
+</pre>
 
+Plot a cross section without GTL
+
+[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/x/cvm5_noGTL_cross.png|alt=octocat]]
 
 Plot a cross section with GTL
 
-<pre>
-[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvm5_GTL_cross.png|alt=octocat]]</pre>
+[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvm5_GTL_cross.png|alt=octocat]]
