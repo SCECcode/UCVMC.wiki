@@ -31,7 +31,7 @@ Using Geo Depth coordinates as default mode.
  -118.5000    33.8750  60000.000    -59.946    180.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
 </pre>
 
-### test no background model for cvm-s4.26
+### Test no background model for cvm-s4.26
 Pick a point outside the cvm-s4.26 area and show it return no data.
 
 <pre>
@@ -43,7 +43,7 @@ Using Geo Depth coordinates as default mode.
  -121.0000    36.0000      0.000    366.540    385.100      cvms5   5240.055   2908.186   2502.674       none      0.000      0.000      0.000      crust   5240.055   2908.186   2502.674
 </pre>
 
-### test cvms-4.26 model ends at specific depth
+### Test cvms-4.26 model ends at specific depth
 pick a point inside the model, plot a depth profile to show how deep it goes.
 
 <pre>
