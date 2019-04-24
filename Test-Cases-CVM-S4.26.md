@@ -56,3 +56,15 @@ Plot a horizontal slice to show the Min Vs in Los Angeles region.
 <pre>
 ./plot_horizontal_slice.py -b 33,-118.5 -u 34.2,-117.5 -e 900 -d vs -c cvms5 -a s -s 0.001
 </pre>
+
+### Show the effect of enabling the GTL
+Plot a cross section without GTL
+
+<pre>
+</pre>
+
+
+Plot a cross section with GTL
+
+<pre>
+</pre>
