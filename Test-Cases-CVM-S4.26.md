@@ -35,8 +35,8 @@ Using Geo Depth coordinates as default mode.
 Pick a point outside the cvm-s4.26 area and show it return no data.
 
 <pre>
-  -121 37 is outside point
-  -121 36 is inside point
+-121 37 is outside point
+-121 36 is inside point
 
 Using Geo Depth coordinates as default mode.
  -121.0000    37.0000      0.000    175.470    373.072       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
@@ -44,7 +44,15 @@ Using Geo Depth coordinates as default mode.
 </pre>
 
 ### test cvms-4.26 model ends at specific depth
-pick a point indies model, but below depth to show no data below max
+pick a point inside the model, plot a depth profile to show how deep it goes.
+
+<pre>
+./plot_depth_profile.py -d vp -b 0 -e 60000 -v 100 -c cvms5 -s 33.5,-118.05
+</pre>
 
 ### Plot a surface image to see min Vs is near 900m/s
-Use a plotting program, show the Min Vs in Los Angeles region.
+Plot a horizontal slice to show the Min Vs in Los Angeles region.
+
+<pre>
+./plot_horizontal_slice.py -b 33,-118.5 -u 34.2,-117.5 -e 900 -d vs -c cvms5 -a s -s 0.001
+</pre>
