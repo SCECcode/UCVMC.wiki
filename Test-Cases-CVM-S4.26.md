@@ -57,6 +57,9 @@ For a point outside of the model
 </pre>
 [[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvms5_outside_depth_profile.png|alt=octocat]]
 
+<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvms5_outside_depth_profile.png" width="20" height="20" />
+
+
 ### Plot a surface image to see min Vs is near 900m/s
 Plot a horizontal slice to show the Min Vs in Los Angeles region.
 <pre>
