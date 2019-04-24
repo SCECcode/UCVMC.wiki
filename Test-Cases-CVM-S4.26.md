@@ -34,6 +34,15 @@ Using Geo Depth coordinates as default mode.
 ### test no background model for cvm-s4.26
 Pick a point outside the cvm-s4.26 area and show it return no data.
 
+-121 37 is outside point
+-121 36 is inside point
+
+<pre>
+Using Geo Depth coordinates as default mode.
+ -121.0000    37.0000      0.000    175.470    373.072       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
+ -121.0000    36.0000      0.000    366.540    385.100      cvms5   5240.055   2908.186   2502.674       none      0.000      0.000      0.000      crust   5240.055   2908.186   2502.674
+</pre>
+
 ### test cvms-4.26 model ends at specific depth
 pick a point indies model, but below depth to show no data below max
 
