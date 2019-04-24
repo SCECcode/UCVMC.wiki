@@ -63,7 +63,7 @@ For a point outside of the model
 Plot a horizontal slice to show the Min Vs in Los Angeles region.
 <pre>
 ./plot_horizontal_slice.py -b 33.5,-118.5 -u 34.5,-117.5 -e 900 -d vs -c cvms5 -a s -s 0.001
-</pre><img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvms5_900m_horizontal.png" width="300" height="300" />
+</pre><img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvms5_900m_horizontal.png" width="400" height="400" />
 
 ### Show the effect of enabling the GTL
 <pre>
