@@ -59,22 +59,18 @@ For a point outside of the model
 
 ### Plot a surface image to see min Vs is near 900m/s
 Plot a horizontal slice to show the Min Vs in Los Angeles region.
-
 <pre>
 ./plot_horizontal_slice.py -b 33.5,-118.5 -u 34.5,-117.5 -e 900 -d vs -c cvms5 -a s -s 0.001
 </pre>
 [[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvms5_900m_horizontal.png|alt=octocat]]
 
 ### Show the effect of enabling the GTL
-
 <pre>
 ./plot_cross_section.py -b 34,-117.7 -u 34,-117.5 -h 100 -v 20 -d vs -c cvms5 -a d -s 0 -e 2000 -o cvm5
 </pre>
 
 Plot a cross section without GTL
-
 [[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvms5_noGTL_cross.png|alt=octocat]]
 
 Plot a cross section with GTL
-
 [[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvms5_GTL_cross.png|alt=octocat]]
