@@ -49,13 +49,13 @@ pick a point inside the model, plot a depth profile to show how deep it goes.
 <pre>
 ./plot_depth_profile.py -d vp -b 0 -e 60000 -v 100 -c cvms5 -s 33.5,-118.05
 </pre>
-[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvm5_inside_depth_profile.png]]
+[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvms5_inside_depth_profile.png|alt=octocat]
 
 For a point outside of the model
 <pre>
 ./plot_depth_profile.py -d vp -b 0 -e 60000 -v 100 -c cvms5 -s 37,-121
 </pre>
-[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvm5_outside_depth_profile.png|alt=octocat]]
+[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvms5_outside_depth_profile.png|alt=octocat]]
 
 ### Plot a surface image to see min Vs is near 900m/s
 Plot a horizontal slice to show the Min Vs in Los Angeles region.
@@ -63,7 +63,7 @@ Plot a horizontal slice to show the Min Vs in Los Angeles region.
 <pre>
 ./plot_horizontal_slice.py -b 33.5,-118.5 -u 34.5,-117.5 -e 900 -d vs -c cvms5 -a s -s 0.001
 </pre>
-[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvm5_900m_horizontal.png|alt=octocat]]
+[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvms5_900m_horizontal.png|alt=octocat]]
 
 ### Show the effect of enabling the GTL
 
@@ -73,8 +73,8 @@ Plot a horizontal slice to show the Min Vs in Los Angeles region.
 
 Plot a cross section without GTL
 
-[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/x/cvm5_noGTL_cross.png|alt=octocat]]
+[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/x/cvms5_noGTL_cross.png|alt=octocat]]
 
 Plot a cross section with GTL
 
-[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvm5_GTL_cross.png|alt=octocat]]
+[[https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvms5_GTL_cross.png|alt=octocat]]
