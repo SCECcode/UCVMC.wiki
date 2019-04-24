@@ -34,8 +34,8 @@ Using Geo Depth coordinates as default mode.
 ### test no background model for cvm-s4.26
 Pick a point outside the cvm-s4.26 area and show it return no data.
 
--121 37 is outside point
--121 36 is inside point
+  -121 37 is outside point
+  -121 36 is inside point
 
 <pre>
 Using Geo Depth coordinates as default mode.
