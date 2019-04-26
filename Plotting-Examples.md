@@ -1,6 +1,6 @@
 
 ### Plotting Tools Overview
-Current UCVMC plotting scripts combine several function into specialized plotting scripts. The user defines a region of interest, usually by defining the bottom point (southern and eastern most) lat,lon and then an upper point (the northern, and most eastern point), and resolution information. Then the plotting scripts discritized the region, determined a collection of lat,lons, depths to query the model. Then for each geographical point, it queries the selected model or models through UCVM, and collects the returned values. It then calls a matplotlib script to display the plots. The colors in the plots show how some velocity model parameter such as Vp, Vs, or rho varies throughout the region.
+Current UCVMC plotting scripts combine several function into specialized plotting scripts. The user defines a region of interest, usually by defining the bottom point (southern and western most) lat,lon and then an upper point (the northern, and most eastern point), and resolution information. Then the plotting scripts discritized the region, determined a collection of lat,lons, depths to query the model. Then for each geographical point, it queries the selected model or models through UCVM, and collects the returned values. It then calls a matplotlib script to display the plots or save it into a file. The colors in the plots show how some velocity model parameter such as Vp, Vs, or rho varies throughout the region.
 
 Since the plotting scripts call the velocity models for each point, the script can take time to run. If you specify a highly detailed plot, the script can take several minutes before it produces an image. It is often worthwhile to plot a lower resolution version of the desired image, confirm that the plot looks right, then specify a high resolution version, because high resolution version can take a long time to run.
 
@@ -8,7 +8,7 @@ Examples of how the scripts can be called to produce plots are shown below. In e
 supplied on command line.
 
 ### Exporting X-windows to client computer
-If you are running UCVM on a remote system, the plotting scripts will try to return the image to your computer using Xwindows. For you to see the resulting plots, you need to enable your computer to accept incoming Xwindows displays. The following steps may help you run the plotting scripts on remote computers.
+If you are running UCVM on a remote system, the plotting scripts will try to return the image to your computer using Xwindows unless an output filename is supplied. For you to see the resulting plots remotely, you need to enable your computer to accept incoming Xwindows displays. The following steps may help you run the plotting scripts on remote computers and display the images remotely.
 
 First, ssh into the remote UCVM system using xwindows
 
