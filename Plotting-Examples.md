@@ -1,61 +1,11 @@
-UCVMC distribution contains a number of plotting utilities. These can be run using user input prompts, or they can use command line parameter to specify the CVM information to be plotted. In most cases, these routines write to an XWindow. The following examples may help use these routines.
-### Plotting Horizontal slice to file
-First, we show the horizontal slice method works. Then we show the same inputs to the plot_map_grid.py which also takes pts, and a depth and cvms and writes to a text file. It should only write to a text file if the user provides a -o filename. This changes the 
-
--bash-4.2$ ./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 1.0 -e 0.0 -d poisson -a s -c cs173 -o cs173_poisson_map.png
-Using parameters:
-
-### Plotting Cross Section Example
-<pre>
--bash-4.2$ ./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 1.0 -e 0.0 -d poisson -a s -c cca -o cca_vs30_etree_map.png
-Using parameters:
-
-datafile  =  None
-lat1  =  30.5
-data_type  =  poisson
-lat2  =  42.5
-color  =  s
-outfile  =  cca_vs30_etree_map.png
-spacing  =  1.0
-cvm_selected  =  cca
-depth  =  0.0
-lon1  =  -126.0
-lon2  =  -112.5
-
-Retrieving data. Please wait...
-</pre>
-
-### Cross Section Plotting Example
-An example of a UCVM cross_section plot. In a properly configured UCVM computer, the user can run the following command:
-<pre>
-
--bash-4.2$ ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.75 -h 100 -v 10 -d vs -c cvms -a s -s 0 -e 4000
-Using parameters:
-
-lat1 = 34.0
-data_type = vs
-lat2 = 34.0
-cvm_selected = cvms
-ending_depth = 4000
-horizontal_spacing = 100
-color = s
-lon1 = -118.75
-vertical_spacing = 10
-lon2 = -117.75
-starting_depth = 0
-
-Retrieving data. Please wait...
-</pre>
-
-The resulting plot, showing Vs variations from the CVM-S4 velocity model is shown here:
-[Cross Section Plot CVM-S4 of Vs values (0-4000km)](http://hypocenter.usc.edu/research/ucvmc/plots/CVMS4_Vs_0_4000.png)
 
 ### Plotting Tools Overview
-Current UCVMC plotting scripts combine several function into specialized plotting scripts. The user defines a region of interest, usually by defining the bottom point (southern and eastern most) lat,lon and then an upper point (the northern, and most eastern point), and resolution information. Then the plotting scripts discritized the region, determined a collectionon of lat,lons, depths to query the model. Then for each geographical point, it queries the selected model through UCVM, and collects the returned values. It then calls a matplotlib script to display the plots. The colors in the plots show how some velocity model parameter such as Vp, Vs, or rho varies throughout the region.
+Current UCVMC plotting scripts combine several function into specialized plotting scripts. The user defines a region of interest, usually by defining the bottom point (southern and eastern most) lat,lon and then an upper point (the northern, and most eastern point), and resolution information. Then the plotting scripts discritized the region, determined a collection of lat,lons, depths to query the model. Then for each geographical point, it queries the selected model or models through UCVM, and collects the returned values. It then calls a matplotlib script to display the plots. The colors in the plots show how some velocity model parameter such as Vp, Vs, or rho varies throughout the region.
 
 Since the plotting scripts call the velocity models for each point, the script can take time to run. If you specify a highly detailed plot, the script can take several minutes before it produces an image. It is often worthwhile to plot a lower resolution version of the desired image, confirm that the plot looks right, then specify a high resolution version, because high resolution version can take a long time to run.
 
-Examples of how the scripts can be called to produce plots are shown below. In each case, the scripts were after UCVMC was installed, and all the tests invoked by the "make check" passed. In each case, the scripts were called from the installation_dir/utilities directory.
+Examples of how the scripts can be called to produce plots are shown below. In each case, the scripts were after UCVMC was installed, and all the tests invoked by the "make check" passed. In each case, the scripts were called from the installation_dir/utilities directory but maybe called otherwise if installation_dir is
+supplied on command line.
 
 ### Exporting X-windows to client computer
 If you are running UCVM on a remote system, the plotting scripts will try to return the image to your computer using Xwindows. For you to see the resulting plots, you need to enable your computer to accept incoming Xwindows displays. The following steps may help you run the plotting scripts on remote computers.
@@ -101,9 +51,9 @@ Usage:
     print "UCVM %s\n" % VERSION
 </pre>
 The following command will produce a horizontal plot that will appear on your local screen.
-
+./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a s -c cvmh -o abc.png
 <pre>
--bash-4.2$ ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a s -c cvmh
+-
 Using parameters:
 
 lat1 = 33.5
