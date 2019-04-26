@@ -49,8 +49,7 @@ pick a point inside the model, plot a depth profile to show how deep it goes.
 <pre>
 ./plot_depth_profile.py -d vp -b 0 -e 60000 -v 100 -c cvms5 -s 33.5,-118.05
 </pre>
-<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvms5_inside_depth_profile.png" width="300" height="300" />
-
+<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/cvms5_inside_depth_profile.png" width="300" height="300" />(http://github.com/SCECcode/UCVMC/blob/dev/documentation/cvms5_inside_depth_profile.png)
 For a point outside of the model
 <pre>
 ./plot_depth_profile.py -d vp -b 0 -e 60000 -v 100 -c cvms5 -s 37,-121
