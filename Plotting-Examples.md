@@ -255,25 +255,32 @@ The resulting plot is posted on a SCEC website at:
 ### make_plots.py Results
 the make_plots scripts produces a plot for each cvm:
 
-*  cmd="./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 0.05 -e 0.0 -d poisson -a s -c cs173 -o cs173_poisson_map.png"
-[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cs173_poisson_map.png.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cs173_poisson_map.png.png)
+*  cmd="./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 0.05 -e 0.0 -d poisson -a s -c cs173h -o cs173h_poisson_map.png"
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cs173h_poisson_map.png.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cs173h_poisson_map.png.png)
 
 *  cmd="./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvms -o cross-cvms.png"
+
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvms.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvms.png)
 
 *  cmd="./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvmsi -o cross-cvmsi.png"
+
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvmsi.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvmsi.png)
 
 *  cmd="./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvms5 -o cross-cvms5.png"
+
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvms5.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvms5.png)
 
 *  cmd="./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c 1d -o cross-1d.png"
+
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-1d.png)
 
 *  cmd="./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c bbp1d -o cross-bbp1d.png"
+
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-bbp1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-bbp1d.png)
 
 *  cmd="./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cencal -o cross-cencal.png"
+
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cencal.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cencal.png)
 
 *  cmd="./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cca -o cross-cca.png"
