@@ -99,7 +99,7 @@ The resulting plot is posted on a SCEC website at:
 The following command will produce a plot showing Vs30 values across the region, based on vs30 calculation using the underlying model, rather than the topography and Vs30map provided by UCVM for calculating the GTL values.
 
 <pre>
-./plot_vs30_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -a s -c cvmh -o vs30_map.png
+./plot_vs30_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.01 -a s -c cvmh -o vs30_map.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/vs30_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/vs30_map.png)
 
@@ -110,7 +110,7 @@ The resulting plot is posted on a SCEC website at:
 The following command will produce a z10 map, that shows depth to Vs1000m/s.
 
 <pre>
-./plot_z10_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -a s -c cvms -o z10_map.png
+./plot_z10_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.01 -a s -c cvms -o z10_map.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/z10_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/z10_map.png)
 
@@ -121,7 +121,7 @@ The resulting plot is posted on a SCEC website at:
 The following command will produce a z25 map, that shows depth to Vs2500m/s.
 
 <pre>
-./plot_z25_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -a s -c cvms -o z25_map.png
+./plot_z25_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.01 -a sd -c cvms -o z25_map.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/z25_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/z25_map.png)
 
