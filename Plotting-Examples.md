@@ -373,7 +373,7 @@ Paper Maps Commands:
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/srl/z10.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/srl/z10.png)
 
 <pre>
-./plot_cross_section.py -b 33.8875,-118.6 -u 33.8875,-118.0 -s 0 -e 2000 -h 50 -v 10 -d vs -a d -c cvmh -o z20.png
+./plot_cross_section.py -b 33.8875,-118.6 -u 33.8875,-118.0 -s 0 -e 2000 -h 50 -v 10 -d vs -a d -c cvmh -o cross.png
 </pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/srl/cross.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/srl/cross.png)
