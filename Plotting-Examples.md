@@ -39,7 +39,7 @@ In the second way of running the scripts, the user invokes the script and define
 
 The following command will produce a horizontal plot that will appear on your local screen.
 <pre>
-./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a s -c cvmh -o horizontal_slice_1.png
+./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.01 -e 500 -d vs -a s -c cvmh -o horizontal_slice_1.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_1.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_1.png)
 
@@ -59,7 +59,7 @@ The following command will produce a horizontal slice from cvms-4
 <pre>
 ./plot_horizontal_slice.py -b 34,-118 -u 35,-117 -s 0.01 -e 1000 -d vs -c cvms -a d -o horizontal_slice_3.png
 </pre>
-<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_3.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_3.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_3.png" width="300" height="300"/>](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_3.png)
 
 plot is posted on a SCEC website at:
 [plot_horizontal_slice.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms4_slice_1000m.png)
