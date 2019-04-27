@@ -225,7 +225,7 @@ The following command will produce a z10 map, that shows depth to Vs1000m/s.
 ./plot_z10_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -a s -c cvms -o z10_map.png
 </pre>
 
-[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/z10_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/z10_map.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/z10_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/z10_map.png)
 
 <pre>
 -bash-4.2$ ./plot_z10_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -c cvms
@@ -249,7 +249,7 @@ The following command will produce a z25 map, that shows depth to Vs2500m/s.
 ./plot_z25_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -a s -c cvms -o z25_map.png
 </pre>
 
-[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/z25_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/z25_map.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/z25_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/z25_map.png)
 
 -bash-4.2$ ./plot_z25_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -c cvms
 Using parameters:
