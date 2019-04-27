@@ -218,9 +218,15 @@ lon2 = -117.5
 The resulting plot is posted on a SCEC website at:
 [plot_vs30_map.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_vs30_map.png)
 
-###plot_z10_map.py
-
+### plot_z10_map.py
 The following command will produce a z10 map, that shows depth to Vs1000m/s.
+
+<pre>
+./plot_z10_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -a s -c cvms -o z10_map.png
+</pre>
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/z10_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/z10_map.png)
+
 <pre>
 -bash-4.2$ ./plot_z10_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -c cvms
 Using parameters:
@@ -236,9 +242,15 @@ lon2 = -117.5
 The resulting plot is posted on a SCEC website at:
 [plot_z10_map.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms_z10_map.png)
 
-###plot_z25_map.py
+### plot_z25_map.py
 The following command will produce a z25 map, that shows depth to Vs2500m/s.
+
 <pre>
+./plot_z25_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -a s -c cvms -o z25_map.png
+</pre>
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/z25_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/z25_map.png)
+
 -bash-4.2$ ./plot_z25_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -c cvms
 Using parameters:
 
@@ -255,79 +267,113 @@ The resulting plot is posted on a SCEC website at:
 ### make_plots.py Results
 the make_plots scripts produces a plot for each cvm:
 
-* ./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 0.05 -e 0.0 -d poisson -a s -c cs173h -o cs173h_poisson_map.png
+<pre>
+./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 0.05 -e 0.0 -d poisson -a s -c cs173h -o cs173h_poisson_map.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cs173h_poisson_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cs173h_poisson_map.png)
 
-* ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvms -o cross-cvms.png
+<pre>
+./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvms -o cross-cvms.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvms.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvms.png)
 
-* ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvmsi -o cross-cvmsi.png
+<pre>
+./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvmsi -o cross-cvmsi.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvmsi.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvmsi.png)
 
-* ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvms5 -o cross-cvms5.png
+<pre>
+./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvms5 -o cross-cvms5.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvms5.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvms5.png)
 
-* ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c 1d -o cross-1d.png
+<pre>
+./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c 1d -o cross-1d.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-1d.png)
 
-* ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c bbp1d -o cross-bbp1d.png
+<pre>
+./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c bbp1d -o cross-bbp1d.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-bbp1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-bbp1d.png)
 
-* ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cencal -o cross-cencal.png
+<pre>
+./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cencal -o cross-cencal.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cencal.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cencal.png)
 
-* ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cca -o cross-cca.png
+<pre>
+./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cca -o cross-cca.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cca.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cca.png)
 
-* ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cvmh -o horizontal-cvmh.png
+<pre>
+./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cvmh -o horizontal-cvmh.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/horizontal-cvmh.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/horizontal-cvmh.png)
 
-* ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cvms -o horizontal-cvms.png
+<pre>
+./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cvms -o horizontal-cvms.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/horizontal-cvms.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/horizontal-cvms.png)
 
-* ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cvmsi -o horizontal-cvmsi.png
+<pre>
+./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cvmsi -o horizontal-cvmsi.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/horizontal-cvmsi.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/horizontal-cvmsi.png)
 
 
-* ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cvms5 -o horizontal-cvms5.png
+<pre>
+./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cvms5 -o horizontal-cvms5.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/horizontal-cvms5.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/horizontal-cvms5.png)
 
-* ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c 1d -o horizontal-1d.png
+<pre>
+./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c 1d -o horizontal-1d.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/horizontal-1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/horizontal-1d.png)
 
-* ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c bbp1d -o horizontal-bbp1d.png
+<pre>
+./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c bbp1d -o horizontal-bbp1d.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/horizontal-bbp1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/horizontal-bbp1d.png)
 
-* ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cencal -o horizontal-cencal.png
+<pre>
+./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cencal -o horizontal-cencal.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/horizontal-cencal.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/horizontal-cencal.png)
 
-
-* ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cca -o horizontal-cca.png
+<pre>
+./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cca -o horizontal-cca.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/horizontal-cca.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/horizontal-cca.png)
 
 ### Plot commands from the SRL paper
 Paper Maps Commands:
 
-* ./plot_z10_map.py -b 33.65,-118.6 -u 34.125,-118.0 -s 0.01 -c cvms -o z10.png
-
+<pre>
+./plot_z10_map.py -b 33.65,-118.6 -u 34.125,-118.0 -s 0.01 -c cvms -o z10.png
+</pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/srl/z10.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/srl/z10.png)
 
-* ./plot_cross_section.py -b 33.8875,-118.6 -u 33.8875,-118.0 -s 0 -e 2000 -h 50 -v 10 -d vs -a d -c cvmh
+<pre>
+./plot_cross_section.py -b 33.8875,-118.6 -u 33.8875,-118.0 -s 0 -e 2000 -h 50 -v 10 -d vs -a d -c cvmh -o z20.png
+</pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/srl/cross.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/srl/cross.png)
