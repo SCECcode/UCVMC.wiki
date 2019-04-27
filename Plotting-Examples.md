@@ -48,7 +48,7 @@ The resulting plot is posted on a SCEC website at:
 
 The following command will produce a horizontal slice of Vp from cvmh
 <pre>
--bash-4.2$ ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vp -a dd -c cvmh -o horizontal_slice_2.png
+-bash-4.2$ ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.01 -e 500 -d vp -a dd -c cvmh -o horizontal_slice_2.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_2.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_2.png)
 
