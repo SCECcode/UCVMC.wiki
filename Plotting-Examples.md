@@ -57,6 +57,13 @@ The resulting plot is posted on a SCEC website at:
 
 The following command will produce a horizontal slice from cvms-4
 <pre>
+./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.01 -e 500 -d vs -c cvms -a d -o horizontal_slice_4.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_4.png" width="300" height="300"/>](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_4.png)
+
+and
+
+<pre>
 ./plot_horizontal_slice.py -b 34,-118 -u 35,-117 -s 0.01 -e 1000 -d vs -c cvms -a d -o horizontal_slice_3.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_3.png" width="300" height="300"/>](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_3.png)
