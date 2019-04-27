@@ -113,41 +113,14 @@ Retrieving data. Please wait...
 The resulting plot is posted on a SCEC website at:
 [plot_horizontal_slice.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms4_slice_1000m.png)
 
-###plot_cross_section.py
-Usage:
-<pre>
-    print "Plots a cross-section given two latitude, longitude points, a depth,"
-    print "the CVM to plot, and a couple of other settings."
-    print "\nValid arguments:"
-    print "\t-s, --starting: starting depth for cross-section (meters)"
-    print "\t-e, --ending: ending depth for cross-section (meters)"
-    print "\t-h, --horizontal: horizontal spacing for cross-section (meters)"
-    print "\t-v, --vertical: vertical spacing for cross-section (meters)"
-    print "\t-d, --datatype: either 'vs', 'vp', 'rho', or 'poisson', without quotation marks"
-    print "\t-c, --cvm: one of the installed CVMs"
-    print "\t-a, --scale: color scale, either 's' for smooth or 'd' for discretized, without quotes"
-    print "\t-o, --origin: origin latitude, longitude from which to start plot (e.g. 34,-118)"
-    print "\t-f, --final: destination latitude, longitude to end plot (e.g. 35,-117)"
-    print "UCVM %s\n" % VERSION
-
-</pre>
+### plot_cross_section.py
 The following command will produce a cross section plot.
-<pre>
--bash-4.2$ ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 5000 -h 500 -v 50 -d vs -a s -c cvmh
-Using parameters:
 
-starting_depth = 0
-data_type = vs
-ending_depth = 5000
-vertical_spacing = 50
-lat2 = 34.0
-horizontal_spacing = 500
-color = s
-lon1 = -118.75
-lat1 = 34.0
-cvm_selected = cvmh
-lon2 = -117.5
+<pre>
+./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 5000 -h 500 -v 50 -d vs -a s -c cvmh -o cross_section_1.png
 </pre>
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/cross_section_1.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/cross_section_1.png)
 
 The resulting plot is posted on a SCEC website at:
 [plot_cross_section.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_cross_section.png)
@@ -155,55 +128,36 @@ The resulting plot is posted on a SCEC website at:
 and
 
 <pre>
--bash-4.2$ ./plot_cross_section.py -b 34.0,-118.0 -u 35.0,-117.0 -h 100 -v 10 -d vs -c cvms -a d -s 0 -e 5000
-Using parameters:
-
-lat1 = 34.0
-data_type = vs
-lat2 = 35.0
-cvm_selected = cvms
-ending_depth = 5000
-horizontal_spacing = 100
-color = d
-lon1 = -118.0
-vertical_spacing = 10
-lon2 = -117.0
-starting_depth = 0
+./plot_cross_section.py -b 34.0,-118.0 -u 35.0,-117.0 -h 100 -v 10 -d vs -c cvms -a d -s 0 -e 5000 -o cross_section_2.png
 </pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/cross_section_2.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/cross_section_2.png)
+
+
 
 The resulting plot is posted on a SCEC website at:
 [plot_cross_section.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms_cross_section.png)
 
 A cross section of the CVM-S4.26 model is produced with this command:
 <pre>
--bash-4.2$ ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvms5
-Using parameters:
-
-starting_depth = 0
-data_type = vs
-ending_depth = 500
-vertical_spacing = 5
-lat2 = 34.0
-horizontal_spacing = 500
-color = d
-lon1 = -118.75
-lat1 = 34.0
-cvm_selected = cvms5
-lon2 = -117.5
-
-Retrieving data. Please wait...
+./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvms5 -o cross_section_3.png
 </pre>
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/cross_section_3.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/cross_section_3.png)
 
 The resulting plot is posted on a SCEC website at:
 [plot_cross_section.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cross_section_cvms4_26.png)
 
 
-###plot_vs30_map.py
+### plot_vs30_map.py
 The following command will produce a plot showing Vs30 values across the region, based on vs30 calculation using the underlying model, rather than the topography and Vs30map provided by UCVM for calculating the GTL values.
 
 <pre>
-./plot_vs30_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -a s -c cvmh
+./plot_vs30_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -a s -c cvmh -o vs30_map.png
+</pre>
 
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/vs30_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/vs30_map.png)
+
+<pre>
 Using parameters:
 
 lat1 = 33.5
