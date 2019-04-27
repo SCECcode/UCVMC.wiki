@@ -35,82 +35,33 @@ There are two ways to run the plotting scripts. In the first, the user invokes t
 
 In the second way of running the scripts, the user invokes the script and defines the required parameters on the command line. This is more effiecent and makes it possible to script multiple plots, and repeat plots, without requiring the user to type information into a terminal window. The command line tends to reduce entry errors when creating multiple plots. The examples below use the command line parameter approach.
 
-###plot_horizontal.py
-Usage:
-<pre>
-    print "Plots a horizontal slice given two bounding latitude and longitude co-ordinates,"
-    print "the CVM to plot, and a couple of other settings."
-    print "\nValid arguments:"
-    print "\t-b, --bottomleft: bottom-left latitude, longitude (e.g. 34,-118)"
-    print "\t-u, --upperright: upper-right latitude, longitude (e.g. 35,-117)"
-    print "\t-s, --spacing: grid spacing in degrees (typically 0.01)"
-    print "\t-e, --depth: depth for horizontal slice in meters (e.g. 1000)"
-    print "\t-d, --datatype: either 'vs', 'vp', 'rho', or 'poisson', without quotation marks"
-    print "\t-c, --cvm: one of the installed velocity models"
-    print "\t-a, --scale: color scale, either 's' for smooth or 'd' for discretized, without quotes"
-    print "UCVM %s\n" % VERSION
-</pre>
+### plot_horizontal.py
+
 The following command will produce a horizontal plot that will appear on your local screen.
-./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a s -c cvmh -o abc.png
 <pre>
--
-Using parameters:
-
-lat1 = 33.5
-data_type = vs
-lat2 = 34.5
-color = s
-spacing = 0.1
-cvm_selected = cvmh
-depth = 500
-lon1 = -118.75
-lon2 = -117.5
-
-Retrieving data. Please wait...
+./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a s -c cvmh -o horizontal_slice_1.png
 </pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_1.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_1.png)
+
 The resulting plot is posted on a SCEC website at:
 [plot_horizontal.py](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_vs_500m.png)
 
 The following command will produce a horizontal slice of Vp from cvmh
 <pre>
--bash-4.2$ ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vp -a d -c cvmh
-Using parameters:
-
-lat1 = 33.5
-data_type = vp
-lat2 = 34.5
-color = d
-spacing = 0.1
-cvm_selected = cvmh
-depth = 500
-lon1 = -118.75
-lon2 = -117.5
-
-Retrieving data. Please wait...
-
+-bash-4.2$ ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vp -a dd -c cvmh -o horizontal_slice_2.png
 </pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_2.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_2.png)
+
 The resulting plot is posted on a SCEC website at:
 [plot_horizontal.py](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_vp_500m.png)
 
-
 The following command will produce a horizontal slice from cvms-4
 <pre>
--bash-4.2$ ./plot_horizontal_slice.py -b 34,-118 -u 35,-117 -s 0.01 -e 1000 -d vs -c cvms -a d
-Using parameters:
-
-lat1 = 34
-data_type = vs
-lat2 = 35
-cvm_selected = cvms
-spacing = 0.01
-color = d
-depth = 1000
-lon1 = -118
-lon2 = -117
-
-Retrieving data. Please wait...
+./plot_horizontal_slice.py -b 34,-118 -u 35,-117 -s 0.01 -e 1000 -d vs -c cvms -a d -o horizontal_slice_3.png
 </pre>
-The resulting plot is posted on a SCEC website at:
+<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_3.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_3.png)
+
+plot is posted on a SCEC website at:
 [plot_horizontal_slice.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms4_slice_1000m.png)
 
 ### plot_cross_section.py
