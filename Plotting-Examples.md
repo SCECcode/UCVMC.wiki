@@ -147,6 +147,14 @@ The following command will produce a plot showing Vs30 values across the region,
 The resulting plot is posted on a SCEC website at:
 [plot_vs30_map.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_vs30_map.png)
 
+### plot_vs30_etree_map.py
+The following command will produce a plot showing Vs30 etree values across the region, based on the topography and Vs30 map provided by UCVM for calculating the GTL values.
+
+<pre>
+./plot_vs30_etree_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.01 -a s -c cvmh -o vs30_etree_map.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/vs30_etree_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/vs30_etree_map.png)
+
 ### plot_z10_map.py
 The following command will produce a z10 map, that shows depth to Vs1000m/s.
 
