@@ -186,6 +186,11 @@ the make_plots scripts produces a plot for each cvm:
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cs173h_poisson_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cs173h_poisson_map.png)
 
 <pre>
+./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvmh -o cross-cvmh.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvmh.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvmh.png)
+
+<pre>
 ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvms -o cross-cvms.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvms.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvms.png)
