@@ -190,6 +190,8 @@ the make_plots scripts produces a plot for each cvm:
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvms.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvms.png)
 
+produces [CVM-S4](http://hypocenter.usc.edu/research/ucvmc/cross_sections/cvms4_figure_1.png)
+
 <pre>
 ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvmsi -o cross-cvmsi.png
 </pre>
