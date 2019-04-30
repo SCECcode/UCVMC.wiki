@@ -321,14 +321,12 @@ The following commands will produce plots in bi-color colormap with user selecte
 <pre>
 ./plot_cross_section.py -b 35.21,-121 -u 35.21,-118 -c cca -s 0 -e 5000 -v 100 -h 1000 -g 2.5 -a b -d vs -o cross_section_cca_bi.png
 </pre>
-[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_bicolor/cross_section_cca_bi.png" width="300" height="300" />]
-(http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_bicolor/cross_section_cca_bi.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_bicolor/cross_section_cca_bi.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_bicolor/cross_section_cca_bi.png)
 
 <pre>
 ./plot_elevation_cross_section.py -b 35.21,-121 -u 35.21,-118 -h 1000 -v -100 -d vs -c cca -a b -s 1000 -e -4000 -g 2.5 -o cross_section_elevation_cca_b.png
 </pre>
-[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_bicolor/cross_section_elevation_cca_b.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_bcolor/cross_section_elevation_cca_bi
-.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_bicolor/cross_section_elevation_cca_b.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_bcolor/cross_section_elevation_cca_bi.png)
 
 <pre>
 ./plot_cross_section.py -c cvmh -s 0 -e 5000 -v 100 -h 1000 -g 2.5 -a b -d vs -b 35.21,-121 -u 35.21,-118 -o cross_section_cvmh_bi.png
