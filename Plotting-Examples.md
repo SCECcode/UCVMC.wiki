@@ -313,3 +313,8 @@ to make_map_grid.py.
 ./plot_scatter_plot.py -i map_grid.txt  -e 0 -o sctter_plot.png -n "CVMH Vp Density Scatter Plot 0k"
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/scatter_plot.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/scatter_plot.png)
+
+
+## make_bicolor_plot.py
+The following commands will produce plots in bi-color colormap with user selected gating point (default is 2500m)
+
