@@ -318,3 +318,35 @@ to make_map_grid.py.
 ## make_bicolor_plot.py
 The following commands will produce plots in bi-color colormap with user selected gating point (default is 2500m)
 
+<pre>
+./plot_cross_section.py -b 35.21,-121 -u 35.21,-118 -c cca -s 0 -e 5000 -v 100 -h 100
+0 -g 2.5 -a b -d vs -o cross_section_cca_bi.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_bicolo
+r/cross_section_cca_bi.png" width="300" height="300" />](http://github.com/SCECcode/U
+CVMC/blob/dev/documentation/plots/make_bicolor/cross_section_cca_bi.png)
+
+<pre>
+./plot_elevation_cross_section.py -b 35.21,-121 -u 35.21,-118 -h 1000 -v -100 -d vs -
+c cca -a b -s 1000 -e -4000 -g 2.5 -o cross_section_elevation_cca_b.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_bicolo
+r/cross_section_elevation_cca_b.png" width="300" height="300" />](http://github.com/S
+CECcode/UCVMC/blob/dev/documentation/plots/make_bcolor/cross_section_elevation_cca_bi
+.png)
+
+<pre>
+./plot_cross_section.py -c cvmh -s 0 -e 5000 -v 100 -h 1000 -g 2.5 -a b -d vs -b 35.2
+1,-121 -u 35.21,-118 -o cross_section_cvmh_bi.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_bicolo
+r/cross_section_cvmh_bi.png" width="300" height="300" />](http://github.com/SCECcode/
+UCVMC/blob/dev/documentation/plots/make_bcolor/cross_section_cvmh_bi.png)
+
+<pre>
+./plot_horizontal_slice.py -b 34.21,-121.0 -u 36.21,-118 -s 0.05 -e 200 -d vs -a b -c
+ cca -o horizontal_cca_vs_bi.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_bicolo
+r/horizontal_cca_vs_bi.png" width="300" height="300" />](http://github.com/SCECcode/U
+CVMC/blob/dev/documentation/plots/make_bcolor/horizontal_cca_vs_bi.png)
