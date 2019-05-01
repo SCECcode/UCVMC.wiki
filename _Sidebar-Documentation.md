@@ -7,7 +7,7 @@
 6. [Basic UCVM Commands](https://github.com/SCECcode/UCVMC/wiki/Command-Reference)
 7. [List of Commands](https://github.com/SCECcode/UCVMC/wiki/List-of-Commands)
 8. [Manual Pages](https://github.com/SCECcode/UCVMC/wiki/Manual-Pages)
-9. [GTL] (https://github.com/SCECcode/wiki/GTL)
+9. [GTL](https://github.com/SCECcode/wiki/GTL)
 10. [Plotting Examples](https://github.com/SCECcode/UCVMC/wiki/Plotting-Examples)
 11. [UCVM2Mesh](https://github.com/SCECcode/UCVMC/wiki/UCVM2Mesh)
 12. [Tests](https://github.com/SCECcode/UCVMC/wiki/Automated-Tests)
