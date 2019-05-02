@@ -9,6 +9,7 @@
 8. [Manual Pages](https://github.com/SCECcode/UCVMC/wiki/Manual-Pages)
 9. [GTL](https://github.com/SCECcode/UCVMC/wiki/GTL)
 10. [Plotting Examples](https://github.com/SCECcode/UCVMC/wiki/Plotting-Examples)
+    1. [colorscale](https://github.com/SCECcode/UCVMC/wiki/Plotting-Colorscale)
 11. [UCVM2Mesh](https://github.com/SCECcode/UCVMC/wiki/UCVM2Mesh)
 12. [Tests](https://github.com/SCECcode/UCVMC/wiki/Automated-Tests)
     1. [Test Cases 1D Models](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-1D-Models)
