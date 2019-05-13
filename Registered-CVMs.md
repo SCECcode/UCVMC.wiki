@@ -3,18 +3,18 @@ CVM names and naming conventions within UCVM can be confusing, largely because t
 
 UCVM users need to know the velocity model of interest, and then the abbreviation that UCVM uses to refer to the CVM of interest. The following tables briefly describes the standard CVM models available through UCVM, and the abbreviation used by the UCVM software to refer to each model.
 
-Model Name | Description | UCVM Abbreviation
------------|-------------|------------------
-CVM-H      | Southern California Velocity Model developed by Harvard Structural Geology Group with optional geotechnical layer | cvmh
-CVM-S4     | Southern California Velocity Model developed by SCEC, Caltech, USGS Group with geotechnical layer | cvms
-CVM-S4.26  | Tomography improved version of CVM-S4 with no geotechnical layer but has an optional Ely-Jordan GTL | cvms5
-CVM-S4.26.M01 | CVM-S4.26 with added geotechnical layer | cvmsi
-USGS Bay Area | USGS developed San Francisco and Central California velocity model | cencal
-CCA06 | Central California Area Velocity Model at iteration 6 with added optional Ely-Jordan GTL (UCVMC18.5)| cca
-CS17.3 | CyberShake Study 17.3 Central California Velocity Model with added optional Ely-Jordan GTL (UCVMC18.5) | cs173
-CS17.3-H | CyberShake Study 17.3 Central California Velocity Model integrated with Harvard group's Santa Maria and San Joaquin Basin Models with added optional Ely-Jordan GTL (UCVMC18.5) | cs173h
-Modified Hadley Kanamori 1D  | Southern California regional 1D model based on Hadley-Kanamori model | 1d
-Northridge Region 1D | Los Angeles Region 1D model used in SCEC Broadband Platform | bbp1d
+Model Name | Description | UCVM Abbreviation |Size
+-----------|-------------|-------------------|-----
+CVM-H      | Southern California Velocity Model developed by Harvard Structural Geology Group with optional geotechnical layer | cvmh | 1.6G
+CVM-S4     | Southern California Velocity Model developed by SCEC, Caltech, USGS Group with geotechnical layer | cvms | 326M
+CVM-S4.26  | Tomography improved version of CVM-S4 with no geotechnical layer but has an optional Ely-Jordan GTL | cvms5 | 1.2G
+CVM-S4.26.M01 | CVM-S4.26 with added geotechnical layer | cvmsi | 1.6G
+USGS Bay Area | USGS developed San Francisco and Central California velocity model | cencal | 17M
+CCA06 | Central California Area Velocity Model at iteration 6 with added optional Ely-Jordan GTL (UCVMC18.5)| cca | 9.2G
+CS17.3 | CyberShake Study 17.3 Central California Velocity Model with added optional Ely-Jordan GTL (UCVMC18.5) | cs173 | 72G
+CS17.3-H | CyberShake Study 17.3 Central California Velocity Model integrated with Harvard group's Santa Maria and San Joaquin Basin Models with added optional Ely-Jordan GTL (UCVMC18.5) | cs173h | 72G
+Modified Hadley Kanamori 1D  | Southern California regional 1D model based on Hadley-Kanamori model | 1d | 8K
+Northridge Region 1D | Los Angeles Region 1D model used in SCEC Broadband Platform | bbp1d | -
 
 This table shows the standard scientific name for each model (on the left), and the model abbreviations used by UCVM in column 2. It is the abbreviation listed in column 2 that is used to specify the model of interest when calling UCVM. The sections below describe each of these registered models.
 
