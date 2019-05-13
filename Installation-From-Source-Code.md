@@ -24,7 +24,7 @@ External Libraries Installed by UCVMC:
 Optional Software for building MPI binaries:
 * openmpi 1.8.8
 
-The following California velocity models packages are included as part of a standard UCVMC installation. Each of these models is downloaded during the installation process:
+The following California velocity models packages are included as part of a standard UCVMC installation. Each of these models can be downloaded during the installation process:
 
 * SCEC CVM-H v15.1
 * SCEC CVM-S4
@@ -66,7 +66,7 @@ git clone https://github.com/SCECCode/UCVMC.git -b dev
 ./get_large_files.py
 </pre>
 
-The script will display the message below when all requested large files are downloaded:
+This script runs in a terminal window and asks user which large file is to be retrieved and will display the message below when all requested large files are downloaded:
 
 <pre>
 ...
@@ -107,7 +107,7 @@ All required library and model files staged in ucvmc work directories.
 ./ucvm_setup.py
 </pre>
 
-7. It will ask you questions about the installation directory, and which models you wish to install. The default installation is to install all the models. The installation script will try to create the specified installation directory. The specified directory does not need to exist.
+7. It will ask you questions about the installation directory, and which retrieved models you wish to install. The default installation is to install all the models. The installation script will try to create the specified installation directory. The specified directory does not need to exist.
 
 8. The automake tools will run, configure, make, install, which will build the system, and install it in the installation directory. The config, make, install process takes about 10 minutes.
 
