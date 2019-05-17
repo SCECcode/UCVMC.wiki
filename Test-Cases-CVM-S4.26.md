@@ -49,13 +49,13 @@ pick a point inside the model, plot a depth profile to show how deep it goes.
 <pre>
 ./plot_depth_profile.py -d vp -b 0 -e 60000 -v 100 -c cvms5 -s 33.5,-118.05
 </pre>
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/cvms5_inside_depth_profile.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/cvms5_inside_depth_profile.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_inside_depth_profile.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_inside_depth_profile.png)
 
 For a point outside of the model
 <pre>
 ./plot_depth_profile.py -d vp -b 0 -e 60000 -v 100 -c cvms5 -s 37,-121
 </pre>
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/cvms5_outside_depth_profile.png" width="300" height="300" />](https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/cvms5_outside_depth_profile.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_outside_depth_profile.png" width="300" height="300" />](https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_outside_depth_profile.png)
 
 
 ### Plot a surface image to see min Vs is near 900m/s
@@ -63,8 +63,8 @@ Plot a horizontal slice to show the Min Vs in Los Angeles region.
 <pre>
 ./plot_horizontal_slice.py -b 33.5,-118.5 -u 34.5,-117.5 -e 900 -d vs -c cvms5 -a s -s 0.001
 </pre>
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/cvms5_900m_horizontal.png" width="400" height="400"/>](
-https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/cvms5_900m_horizontal.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_900m_horizontal.png" width="400" height="400"/>](
+https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_900m_horizontal.png)
 
 ### Show the effect of enabling the GTL
 <pre>
@@ -72,7 +72,7 @@ https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/cvms5_900m_hor
 </pre>
 
 Plot a cross section without GTL
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/cvms5_noGTL_cross.png" width="300" height="300"/>](https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/cvms5_noGTL_cross.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_noGTL_cross.png" width="300" height="300"/>](https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_noGTL_cross.png)
 
 Plot a cross section with GTL
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/cvms5_GTL_cross.png" width="300" height="300" />](https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/cvms5_GTL_cross.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_GTL_cross.png" width="300" height="300" />](https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_GTL_cross.png)
