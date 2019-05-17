@@ -58,7 +58,7 @@ The following command will produce a horizontal slice of Vp from cvmh at depth o
 <pre>
 -bash-4.2$ ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.01 -e 500 -d vp -a dd -c cvmh -o horizontal_slice_2.png
 </pre>
-[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/horizontal_slice_2.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/horizontal_slice_2.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/horizontal_slice_2.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/horizontal_slice_2.png)
 
 The resulting plot is posted on a SCEC website at:
 [plot_horizontal.py](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_vp_500m.png)
@@ -187,7 +187,7 @@ the make_plots scripts produces a plot for each cvm:
 <pre>
 ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvmh -o cross-cvmh.png
 </pre>
-[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/plots/make_plots/cross-cvmh.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cross-cvmh.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cross-cvmh.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cross-cvmh.png)
 
 <pre>
 ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvms -o cross-cvms.png
