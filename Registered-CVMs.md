@@ -20,7 +20,7 @@ This table shows the standard scientific name for each model (on the left), and 
 
 ### Map Regions
 
-[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/coverage.png"  width="500" height="500" />](https://github.com/SCECcode/UCVMC/blob/dev/documentation/coverage.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/coverage.png"  width="500" height="500" />](https://github.com/SCECcode/UCVMC/blob/master/documentation/coverage.png)
 
 Map shows coverage region for California CVMs registered into UCVMC.
 Coverage region for UCVM 2D maps (yellow) overlayed upon regions of various California 3D velocity models (CVM-S4: red, CVM-S4 geotechnical regions: red polygons, CVM-H high resolution: small light blue square, CVM-H low resolution: larger light blue square, USGS High Resolution Bay Area: small white rectangle, USGS Low Resolution Bay Area: large white rectangle, CVM-S4.26, CVM-S4.26M01: green, CCA 06: small yellow, CS17.3, CS17.3-H: large orange rectangle, Havard San Joaquin Basin Model: small orange rectangle, Havard Santa Maria Basin Model: orange square, CS18.5 Cypershake Study's Tiled Velocity Model: blue) 
