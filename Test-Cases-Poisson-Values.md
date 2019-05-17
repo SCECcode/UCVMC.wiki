@@ -9,8 +9,7 @@ Following is a series of plots of same parameters with different data-type,
 ./plot_horizontal_slice.py -b 33.35,-118 -u 34.35,-117 -e 1000 -d vs -c cvmh -a s -s 0.
 01 -o testPoissonValues_vs.png
 </pre>
-
-(http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/testPoissonValues_vs.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/testPoissonValues_vs.png" width="300" height="300" />]
 
 <pre>
 ./plot_horizontal_slice.py -b 33.35,-118 -u 34.35,-117 -e 1000 -d vp -c cvmh -a s -s 0.
