@@ -21,10 +21,18 @@ default bound is between 0 to 5000 except for Vp where the bound is set between
 #### bi-color scale
 * b, for bi-color scale (grey/red)
 
-   The threshold or gating factor (default is 2500) is controlled by the gating option (-g)
+   The threshold or gating factor (default is 2.5) is controlled by the gating option (-g)
 
 
+<pre>
+./plot_elevation_cross_section.py -b 35.21,-121 -u 35.21,-118 -h 1000 -v -100 -d vs -c cca -a b -s 1000 -e -4000 -g 2.5 -o cross_section_elevation_cca_b.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_bicolor/cross_section_elevation_cca_b.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_bcolor/cross_section_elevation_cca_bi.png)
 
+<pre>
+./plot_elevation_cross_section.py -b 35.21,-121 -u 35.21,-118 -h 1000 -v -100 -d vs -c cca -a b -s 1000 -e -4000 -g 3.0 -o cross_section_elevation_cca_b_2.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_bicolor/cross_section_elevation_cca_b_2.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_bcolor/cross_section_elevation_cca_bi_2.png)
 
 
 
