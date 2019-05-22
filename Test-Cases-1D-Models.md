@@ -81,10 +81,8 @@ values are the interpolated 1D values.
 ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/inputs/test_latlons_cvms_bkg_pts.txt > cvms_bkg_res.txt
 </pre>
 
-* [Input Points Outside of CVM-S4 defined Region]
-(http://github.com/SCECcode/UCVMC/blob/master/documentation/test/inputs/test_latlons_cvms_bkg_pts.txt)
-* [Results from CVM-S4 for Points outside of defined Region](
-(http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/cvms_bkg_res.txt)
+* [Input Points Outside of CVM-S4 defined Region](http://github.com/SCECcode/UCVMC/blob/master/documentation/test/inputs/test_latlons_cvms_bkg_pts.txt)
+* [Results from CVM-S4 for Points outside of defined Region](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/cvms_bkg_res.txt)
 
 Plotting the cross section across the region shows a distinct change in material properties,
 <pre>
