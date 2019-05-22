@@ -36,7 +36,7 @@ Query for material properties using BBP 1d model,
 ./bin/ucvm_query -f ./conf/ucvm.conf -m bbp1d < ./tests/inputs/test_latlons_1d_pts.txt > bbp1d_res.txt
 </pre>
 
-* [Test results for SCEC 1D default](rhttp://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/bbp1d_res.txt)
+* [Test results for BBP 1D default](rhttp://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/bbp1d_res.txt)
 
 Layers with smoothly varying material properties values,
 <pre>
