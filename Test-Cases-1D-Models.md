@@ -11,7 +11,7 @@ Using Geo Depth coordinates as default mode.
 
 * [Test results for SCEC 1D default](rhttp://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/1d_res.txt)
 
-We expect to see the layers of the 1D model, with smoothly varying material properties values between layers. The depth plot shows smooth values between each defined layer.
+The layers of the 1D model have smoothly varying material properties values. The depth plot shows smoothed values between each defined layer.
 
 <pre>
 ./plot_depth_profile.py -s 34,-118 -b 0  -e 20000 -d vs,vp,density -v 100 -c 1d -o 1d.png
