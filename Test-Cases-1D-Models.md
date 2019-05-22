@@ -11,7 +11,7 @@ Using Geo Depth coordinates as default mode.
 
 * [Test results for SCEC 1D default](rhttp://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/1d_res.txt)
 
-The layers of the 1D model have smoothly varying material properties values. The depth plot shows smoothed values between each defined layer.
+The depth plot of 1D model shows smoothly varying material properties between each defined layer.
 
 <pre>
 ./plot_depth_profile.py -s 34,-118 -b 0  -e 20000 -d vs,vp,density -v 100 -c 1d -o 1d.png
@@ -38,7 +38,7 @@ Query for material properties using BBP 1d model,
 
 * [Test results for BBP 1D default](rhttp://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/bbp1d_res.txt)
 
-Layers with smoothly varying material properties values,
+The depth plot of BBP 1D model also has Layers with smoothly varying material properties values,
 <pre>
 ./plot_depth_profile.py -s 34,-118 -b 0  -e 20000 -d vs,vp,density -v 100 -c bbp1d -o bbp1d.png
 </pre>
@@ -48,7 +48,7 @@ Layers with smoothly varying material properties values,
 
 ### BBP 1D model with non-interpolated values 
 When the bb1d.conf interpolation flag is changed to none, The material properties will
-show discrete steps in returned material properties in between layers.
+show discrete steps in returning material properties in between layers.
 
 <pre>
 # Interpolation method. 
@@ -66,7 +66,7 @@ Running query with BBP 1d model,
 * [Test results for BBP 1D interpolation=none]
 (http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/bbp1d_interpolation_none_res.txt)
 
-Plotting the depth profile,
+Plotting the depth profile shows a distinct step between two layers,
 <pre>
 ./plot_depth_profile.py -s 34,-118 -b 0  -e 20000 -d vs,vp,density -v 100 -c bbp1d -o bbp1d_none.png
 </pre>
