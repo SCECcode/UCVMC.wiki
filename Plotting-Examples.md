@@ -51,17 +51,11 @@ The following command will produce a horizontal plot that will appear on your lo
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/horizontal_slice_1.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/horizontal_slice_1.png)
 
-The resulting plot is posted on a SCEC website at:
-[plot_horizontal.py](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_vs_500m.png)
-
 The following command will produce a horizontal slice of Vp from cvmh at depth of 500m
 <pre>
 -bash-4.2$ ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.01 -e 500 -d vp -a dd -c cvmh -o horizontal_slice_2.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/horizontal_slice_2.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/horizontal_slice_2.png)
-
-The resulting plot is posted on a SCEC website at:
-[plot_horizontal.py](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_vp_500m.png)
 
 The following command will produce a horizontal slice from cvms-4
 <pre>
@@ -76,9 +70,6 @@ and
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/horizontal_slice_3.png" width="300" height="300"/>](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/horizontal_slice_3.png)
 
-plot is posted on a SCEC website at:
-[plot_horizontal_slice.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms4_slice_1000m.png)
-
 ### plot_cross_section.py
 The following command will produce a cross section plot.
 
@@ -87,9 +78,6 @@ The following command will produce a cross section plot.
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/cross_section_1.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/cross_section_1.png)
 
-The resulting plot is posted on a SCEC website at:
-[plot_cross_section.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_cross_section.png)
-
 and
 
 <pre>
@@ -97,17 +85,11 @@ and
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/cross_section_2.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/cross_section_2.png)
 
-The resulting plot is posted on a SCEC website at:
-[plot_cross_section.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms_cross_section.png)
-
 A cross section of the CVM-S4.26 model is produced with this command:
 <pre>
 ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.5 -s 0 -e 500 -h 500 -v 5 -d vs -a d -c cvms5 -o cross_section_3.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/cross_section_3.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/cross_section_3.png)
-
-The resulting plot is posted on a SCEC website at:
-[plot_cross_section.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cross_section_cvms4_26.png)
 
 ### plot_elevation_cross_section.py
 The following command will produce a cross section plot by elevation. Note the sign
@@ -143,9 +125,6 @@ The following command will produce a plot showing Vs30 values across the region,
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/vs30_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/vs30_map.png)
 
-The resulting plot is posted on a SCEC website at:
-[plot_vs30_map.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvmh_vs30_map.png)
-
 ### plot_vs30_etree_map.py
 The following command will produce a plot showing Vs30 etree values across the region, based on the topography and Vs30 map provided by UCVM for calculating the GTL values.
 
@@ -162,9 +141,6 @@ The following command will produce a z10 map, that shows depth to Vs1000m/s.
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/z10_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/z10_map.png)
 
-The resulting plot is posted on a SCEC website at:
-[plot_z10_map.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms_z10_map.png)
-
 ### plot_z25_map.py
 The following command will produce a z25 map, that shows depth to Vs2500m/s.
 
@@ -172,9 +148,6 @@ The following command will produce a z25 map, that shows depth to Vs2500m/s.
 ./plot_z25_map.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.01 -a sd -c cvms -o z25_map.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/z25_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/z25_map.png)
-
-The resulting plot is posted on a SCEC website at:
-[plot_z25_map.py example result](http://hypocenter.usc.edu/research/ucvmc/plots/cvms_z25_map.png)
 
 ### make_plots.py Results
 the make_plots scripts produces a plot for each cvm:
@@ -194,42 +167,30 @@ the make_plots scripts produces a plot for each cvm:
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cross-cvms.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cross-cvms.png)
 
-produces [CVM-S4](http://hypocenter.usc.edu/research/ucvmc/cross_sections/cvms4_figure_1.png)
-
 <pre>
 ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvmsi -o cross-cvmsi.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cross-cvmsi.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cross-cvmsi.png)
-
-produces [CVM-S4_26_M01](http://hypocenter.usc.edu/research/ucvmc/cross_sections/cvms4_26_M01_figure_1.png)
 
 <pre>
 ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvms5 -o cross-cvms5.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cross-cvms5.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cross-cvms5.png)
 
-produces [CVM_S4_26](http://hypocenter.usc.edu/research/ucvmc/cross_sections/cvms4_26_figure_1.png)
-
 <pre>
 ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c 1d -o cross-1d.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cross-1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cross-1d.png)
-
-produces [1D_Model](http://hypocenter.usc.edu/research/ucvmc/cross_sections/1d_figure_1.png)
 
 <pre>
 ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c bbp1d -o cross-bbp1d.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cross-bbp1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cross-bbp1d.png)
 
-produces [BBP_1d](http://hypocenter.usc.edu/research/ucvmc/cross_sections/bbp1d_figure_1.png)
-
 <pre>
 ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cencal -o cross-cencal.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cross-cencal.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/cross-cencal.png)
-
-produces [Cencal] (http://hypocenter.usc.edu/research/ucvmc/cross_sections/cencal_figure_1.png)
 
 <pre>
 ./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cca -o cross-cca.png
