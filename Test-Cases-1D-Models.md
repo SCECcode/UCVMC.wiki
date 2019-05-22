@@ -20,7 +20,7 @@ We expect to see the layers of the 1D model, with smoothly varying material prop
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/1d.png)
 
 ### BBP 1D model returns interpolated values by default
-The bbp1d model uses the defaults in model/1d/bbp1d.conf model file.
+The bbp1d model uses the defaults in model/1d/bbp1d.conf model configuration file.
 
 The default interpolation in bbp1d.conf is set to linear,
 
