@@ -8,6 +8,7 @@ The input file, test_latlons_1d_pts.txt is a list of lat/lon with depths from 0 
 Using Geo Depth coordinates as default mode.
 </pre>
 
+
 * [Test results for SCEC 1D default](rhttp://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/1d_res.txt)
 
 We expect to see the layers of the 1D model, with smoothly varying material properties values between layers. The depth plot shows smooth values between each defined layer.
@@ -16,7 +17,7 @@ We expect to see the layers of the 1D model, with smoothly varying material prop
 ./plot_depth_profile.py -s 34,-118 -b 0  -e 20000 -d vs,vp,density -v 100 -c 1d -o 1d.png
 </pre>
 
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1Dmodels/1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/1d.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/1d.png)
 
 ### BBP 1D model returns interpolated values by default
 The bbp1d model uses the defaults in model/1d/bbp1d.conf model file.
@@ -42,7 +43,7 @@ Layers with smoothly varying material properties values,
 ./plot_depth_profile.py -s 34,-118 -b 0  -e 20000 -d vs,vp,density -v 100 -c bbp1d -o bbp1d.png
 </pre>
 
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1Dmodels/bbp1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/bbp1d.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/bbp1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/bbp1d.png)
 
 
 ### BBP 1D model with non-interpolated values 
@@ -70,7 +71,7 @@ Plotting the depth profile,
 ./plot_depth_profile.py -s 34,-118 -b 0  -e 20000 -d vs,vp,density -v 100 -c bbp1d -o bbp1d_none.png
 </pre>
 
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1Dmodels/bbp1d_none.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/bbp1d_none.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/bbp1d_none.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/bbp1d_none.png)
 
 ### Show the the CVM-S4 model returns interpolated 1D background model when outside the defined region.
 We will use a point outside of the define CVM-S4 region. We will use the Phoenix point defined earlier, input to ucvm_query, and expect CVM-S4 to return interpolated 1D values.
