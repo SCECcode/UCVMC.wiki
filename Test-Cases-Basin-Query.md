@@ -56,7 +56,7 @@ A cross section plot of the region shows indeed an inversion
 ./plot_cross_section.py -b 34.5,-118.7 -u 34.5,-118.6 -h 100 -v 10 -d vs -c cca -a d -s 0.0 -e  5000 -o cca_inversion.png
 </pre>
 
-[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/testBasinQuery/tests/cca_inversion.png" width=300px height=300px>](https://github.com/SCECcode/UCVMC/blob/dev/documentation/testBasinQuery/tests/cca_inversion.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/dev/documentation/tests/testBasinQuery/cca_inversion.png" width=300px height=300px>](https://github.com/SCECcode/UCVMC/blob/dev/documentation/tests/testBasinQuery/cca_inversion.png)
 
 ### Query with model tiling in basin_query
 
