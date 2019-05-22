@@ -27,11 +27,11 @@ To enable GTL, update the last line to be,
 cvmh_param=USE_GTL,True
 </pre>
 
-### CVM-S4, CVM-S4.26, CVM-4.26.M01
+### CVM-S4, CVM-4.26.M01
 
-### CCA06, CS17.3, CS17.3-H
-The default GTL setting for CCA06, CS17.3 and CS17.3-H are off and they can be
-set independently in each model's config file located at installdir/model/cca/data/config, installdir/model/cs173/data/config and installdir/model/cs173h/data/config
+### CVM-S4.26, CCA06, CS17.3, CS17.3-H
+The default GTL setting for CVM-S4.26, CCA06, CS17.3 and CS17.3-H are off 
+and they can be set in each model's config file located at installdir/model/cvms5/data/config, installdir/model/cca/data/config, installdir/model/cs173/data/config and installdir/model/cs173h/data/config
 
 <pre>
 # GTL on or off?
