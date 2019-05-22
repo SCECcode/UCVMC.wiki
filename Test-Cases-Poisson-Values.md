@@ -9,8 +9,6 @@ Following is a series of plots of same parameters with different data-type,
 01 -o hor_vs.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testPoissonValues/hor_vs.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testPoissonValues/hor_vs.png)
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testPoissonValues/hor_vs.png" width="300" height="300" />]
-(http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testPoissonValues/hor_vs.png)
 
 <pre>
 ./plot_horizontal_slice.py -b 33.35,-118 -u 34.35,-117 -e 1000 -d vp -c cvmh -a s -s 0.
