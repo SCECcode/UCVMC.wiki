@@ -1,30 +1,3 @@
-## Bin files created with MPI available
-* vs30_query_mpi
-* vs30_query
-* ssh_merge
-* ssh_generate
-* basin_query_mpi_complete
-* basin_query_mpi
-* basin_query
-* ecompact
-* ecoalesce
-* patchmodel
-* grd2etree
-* run_grd.sh
-* grd_query
-* ucvm2mesh_mpi_layer
-* ucvm2mesh-mpi
-* ucvm2mesh
-* mesh-check
-* mesh-op
-* mesh-strip-ijk
-* ucvm2etree-merge-MPI
-* ucvm2etree-sort-MPI
-* ucvm2etree-extract-MPI
-* ucvm2etree
-* run_ucvm.sh
-* ucvm_query
-
 ## Standard Serial Commands
 * ucvm_query
 * vs30_query
@@ -75,7 +48,7 @@
 * plot_z10_map.py
 * plot_z25_map.py
 
-## Scripts
+## Examples scripts
 * autoconf/basic_install.sh
 * autoconf/reconf.sh
 * autoconf/run_config.sh
@@ -105,7 +78,7 @@
 * vs30/txt2float.py
 * vs30/convert_wald.sh
 
-## Examples
+## Examples api
 * query_1d_gtl
 
 ## Work Directory
