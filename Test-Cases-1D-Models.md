@@ -1,8 +1,7 @@
 ### SCEC 1D model returns interpolated values by default
-The model/1d/1d.conf file defines the SCEC 1d model. The returned result from querying 1d model is interpolated. The material properties will vary gradually between layers, showing interpolation. This model has several layers between 0-10km.  
+The model/1d/1d.conf file defines the SCEC 1d model. The material properties from querying 1d model is interpolated. The material properties will vary gradually between layers, showing interpolation. This model has several layers between 0-10km.  
 
-
-test_latlons_1d_pts.txt is a list of lat/lon with depths from 0 to 11K at 100m steps.
+The input file, test_latlons_1d_pts.txt is a list of lat/lon with depths from 0 to 11K at 100m steps.
 
 <pre>
 ./bin/ucvm_query -f ./conf/ucvm.conf -m 1d < ./tests/inputs/test_latlons_1d_pts.txt > 1d_res.txt
