@@ -88,7 +88,7 @@ values are the interpolated 1D values.
 
 Plotting the cross section across the region shows a distinct change in material properties,
 <pre>
-./plot_depth_profile.py -s 34,-118 -b 0  -e 20000 -d vs,vp,density -v 100 -c bbp1d -o bbp1d_none.png
+./plot_cross_section.py -b 33.5,-118 -u 33.5,-112.1 -h 1000 -v 100 -d vs -c cvms -a s -s 0.0 -e 20000 -o cvms_1d.png
 </pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/cvms_1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/cvms_1d.png)
@@ -103,6 +103,12 @@ The CVM-S4.26 model does not have a background model. We define a point outside 
 * [Results from CVM-S4.26 for Points outside of defined Region](
 http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/cvms5_bkg_res.txt)
 
+Plotting the cross section across the region,
+<pre>
+./plot_cross_section.py -b 33.5,-118 -u 33.5,-112.1 -h 1000 -v 100 -d vs -c cvms5 -a s -s 0.0 -e 20000 -o cvms5_1d.png
+</pre>
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/cvms5_1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/cvms5_1d.png)
 
 ### CVM-S4.26.M01 model has an integrated interpolated 1D background model
 
@@ -116,3 +122,10 @@ We will use a point outside of the define CVM-S4 region. We will use the Phoenix
 
 * [Results from CVM-S4 for Points outside of defined Region](
 http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/cvmsi_bkg_res.txt)
+
+Plotting the cross section across the region,
+<pre>
+./plot_cross_section.py -b 33.5,-118 -u 33.5,-112.1 -h 1000 -v 100 -d vs -c cvmsi -a s -s 0.0 -e 20000 -o cvmsi_1d.png
+</pre>
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/cvmsi_1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/cvmsi_1d.png)
