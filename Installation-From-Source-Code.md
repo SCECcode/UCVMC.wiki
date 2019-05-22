@@ -198,21 +198,19 @@ To try out ucvm, once the tests pass, move to the UCVMC installation directory, 
 As an example:
 
 <pre>
-cd /home/scec-00/maechlin/t1
 ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/inputs/test_latlons.txt
 </pre>
 
 You will then see the following output:
-Using Geo Depth coordinates as default mode.
 
 <pre>
+Using Geo Depth coordinates as default mode.
  -118.0000    34.0000      0.000    280.896    468.400       cvms    696.491    213.000   1974.976       none      0.000      0.000      0.000      crust    696.491    213.000   1974.976
  -118.0000    34.0000     50.000    280.896    468.400       cvms   1669.540    548.000   2128.620       none      0.000      0.000      0.000      crust   1669.540    548.000   2128.620
  -118.0000    34.0000    100.000    280.896    468.400       cvms   1683.174    603.470   2130.773       none      0.000      0.000      0.000      crust   1683.174    603.470   2130.773
  -118.0000    34.0000    500.000    280.896    468.400       cvms   3097.562   1656.495   2354.105       none      0.000      0.000      0.000      crust   3097.562   1656.495   2354.105
  -118.0000    34.0000   1000.000    280.896    468.400       cvms   3660.809   2056.628   2443.042       none      0.000      0.000      0.000      crust   3660.809   2056.628   2443.042
 
-Installation complete. Installation log file saved at ./setup_log.sh
 </pre>
 
 
@@ -223,6 +221,7 @@ If you are performing repeated installations, you may want to put the required i
 
 <pre>
 /home/scec-00/username/ucvm194
+yes
 yes
 yes
 yes
