@@ -46,7 +46,8 @@ Installation will require two directories (1) the source directory, and (2) the 
 
 As part of the installation process, users download the UCVMC code from the git repository into the source directory. Once the git distribution has been downloaded, the user will need to retrieve "largefiles" into a largefiles subdirectory in the source directory tree. Once the largefiles have been retrieved, and the user has to run the stage_ucvm_files.py script that moves the files into the proper subdirectories for installation, the source directory tree will require at least 231Gb of storage, assuming all standard CVM models are installed.
 
-In general use, once the UCVMC software has been installed, all required files are copied into the installation directory tree and the source directory tree can be deleted. Advanced users that want to modify the UCVMC codebase, or that are building their own customized etrees, will need the source directory tree, in which case, it should not be removed.
+In general use, once the UCVMC software has been installed, all required files are copied into the installation directory tree and the source directory tree can be deleted. Advanced users that want to modify the UCVMC codebase, or might want to change
+installation location, or that are building their own customized etrees, will need the source directory tree, in which case, it should not be removed. The installation directory should not be moved once installed because of the model configuration. If a new location is desired, ucvm_setup.py in the source directory should be rerun with the new location.
 
 The UCVMC application is built using gnu automake tools. These automake tools extend the standard Make system. While these tools add another layer of complexity into the system, they automatically construct the required Makefiles, and users do not need to edit Makefiles by hand. When the automake tools work properly, they will build the UCVMC software automatically, with warnings, but no errors, on a variety of Linux and GNU software stacks. The automake tools, and GNU C and FORTRAN compilers, and a Python 2.7 distribution with extensions, must be installed on the target system for the UCVMC installation scripts to work.
 
@@ -57,7 +58,7 @@ The basic steps to building the application are:
 2. Move to the UCVM source directory. Check the UCVMC distribution out from github with:
 
 <pre>
-git clone https://github.com/SCECCode/UCVMC.git -b dev
+git clone https://github.com/SCECCode/UCVMC.git
 </pre>
 
 3. Move to the UCVMC/largefiles subdirectory, the user will run:
