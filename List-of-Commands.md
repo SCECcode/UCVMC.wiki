@@ -8,9 +8,9 @@
 * grd_query
 * run_grd.sh
 * ucvm2mesh
-* mesh-check
-* mesh-op
-* mesh-strip-ijk
+* mesh_check
+* mesh_op
+* mesh_strip_ijk
 
 ## etree Related Commands
 * ecoalesce
@@ -28,7 +28,7 @@
 * ucvm2etree_sort_MPI
 * ucvm2etree_merge_MPI
 * ucvm2etree_extract_MPI
-* ucvm2mesh-mpi
+* ucvm2mesh_mpi
 * ucvm2mesh_mpi_layer
 * basin_query_mpi
 * basin_query_mpi_complete
