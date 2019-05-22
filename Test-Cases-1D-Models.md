@@ -48,7 +48,7 @@ Layers with smoothly varying material properties values,
 
 ### BBP 1D model with non-interpolated values 
 When the bb1d.conf interpolation flag is changed to none, The material properties will
-show discrete steps in material properties in between layers.
+show discrete steps in returned material properties in between layers.
 
 <pre>
 # Interpolation method. 
