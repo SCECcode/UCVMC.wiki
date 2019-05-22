@@ -66,13 +66,19 @@ Plot a horizontal slice to show the Min Vs in Los Angeles region.
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_900m_horizontal.png" width="400" height="400"/>](
 https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_900m_horizontal.png)
 
-### Show the effect of enabling the GTL
+### Enabling the GTL in CVM-S4.26
+Adjusting the installdir/model/cvms5/data/config parameter for GTL to on enables the GTL in CVM-S4.26
+
+Plot Cross section,
+
 <pre>
 ./plot_cross_section.py -b 34,-117.7 -u 34,-117.5 -h 100 -v 20 -d vs -c cvms5 -a d -s 0 -e 2000 -o cvm5
 </pre>
 
-Plot a cross section without GTL
+without GTL (default),
+
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_noGTL_cross.png" width="300" height="300"/>](https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_noGTL_cross.png)
 
-Plot a cross section with GTL
+with GTL,
+
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_GTL_cross.png" width="300" height="300" />](https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_GTL_cross.png)
