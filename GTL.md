@@ -1,4 +1,4 @@
-In UCVM, geotechnical layer (GTL) refers to the near-surface region of the velocity models.These regions have significant impact on ground motion simulations.
+In UCVM, geotechnical layer (GTL) refers to the near-surface region of the velocity models.  These regions have significant impact on ground motion simulations.
 
 * CVMs with GTLs : CVM-H, CVM-S4, CVM-S4.26, CVM-4.26.M01, CCA06, CS17.3, CS17.3-H
 
@@ -29,8 +29,7 @@ cvmh_param=USE_GTL,True
 </pre>
 
 ### CVM-S4.26, CCA06, CS17.3, CS17.3-H
-The default GTL setting for CVM-S4.26, CCA06, CS17.3 and CS17.3-H are off 
-and they can be set in each model's config file located at installdir/model/cvms5/data/config, installdir/model/cca/data/config, installdir/model/cs173/data/config and installdir/model/cs173h/data/config
+The default GTL setting for CVM-S4.26, CCA06, CS17.3 and CS17.3-H are off. The GTL setting can be set in each model's config file located at installdir/model/cvms5/data/config, installdir/model/cca/data/config, installdir/model/cs173/data/config and installdir/model/cs173h/data/config
 
 <pre>
 # GTL on or off?
