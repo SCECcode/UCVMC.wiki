@@ -62,8 +62,7 @@ Running query with BBP 1d model,
 ./bin/ucvm_query -f ./conf/ucvm.conf -m bbp1d < ./tests/inputs/test_latlons_1d_pts.txt > bbp1d_interpolation_none_res.txt
 </pre>
 
-* [Test results for BBP 1D interpolation=none]
-(http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/bbp1d_interpolation_none_res.txt)
+* [Test results for BBP 1D interpolation=none](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/bbp1d_interpolation_none_res.txt)
 
 Plotting the depth profile shows a distinct step between two layers,
 <pre>
