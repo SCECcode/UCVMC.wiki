@@ -1,4 +1,4 @@
-### ucvm2mesh-mpi configuration files
+### ucvm2mesh_mpi configuration files
 There are two inter-related configuration files used in the ucvm2mesh-mpi software. One file is the ucvm2mesh.conf, the other is the job submission script, that runs ucvm2mesh on a cluster. Examples of these two script are below:
 
 A key constraint: the ucvm2mesh configuration file specifies the partitioning of grid among processor (as px, py, pz). The number of processes that are requested in the mpi job submission needs to be the product of these three values (e.g. example below (2 * 2 * 5) = 20). If the mpi job submission script requests more or less processes (aka tasks) than this number, the system exits with a configuration error.
@@ -67,24 +67,24 @@ ucvm2mesh.slurm
 #SBATCH --mail-type=END
 
 cd /auto/scec-00/maechlin/ucvmc_mpi_testing
-srun -v --mpi=pmi2 /auto/scec-00/maechlin/ucvmc/bin/ucvm2mesh-mpi -f /auto/scec-00/maechlin/ucvmc_mpi_testing/ucvm2mesh.con
+srun -v --mpi=pmi2 /auto/scec-00/maechlin/ucvmc/bin/ucvm2mesh_mpi -f /auto/scec-00/maechlin/ucvmc_mpi_testing/ucvm2mesh.con
 </pre>
 
-### Installing and Running UCVM2mesh-mpi
+### Installing and Running UCVM2mesh_mpi
 <pre>
 1.	Building and running UCVMC v171:
 We built and ran UCVMC v17.1 on USC hpc. We re-built it using openmpi libraries and used updated job submit scripts for slurm. 
-- Examples of how to run ucvm2mesh-mpi are in my directory at 
+- Examples of how to run ucvm2mesh_mpi are in my directory at 
 - /home/scec-00/maechlin/ucvmc_mpi_testing/testcase6/
 - There is a ucvm2mesh.conf and a makemesh.slurm which run successful for small meshes.
 
-We tested ucvm2mesh and ucvm2mesh-mpi on small meshes and confirmed they produce the identical grid and media file results. So the rest of our testing was with ucvm2mesh-mpi.
+We tested ucvm2mesh and ucvm2mesh_mpi on small meshes and confirmed they produce the identical grid and media file results. So the rest of our testing was with ucvm2mesh_mpi.
 
 2.	Output File Formats:
 
 We looked into the output files and formats, and the explanation I made on our call was wrong. The numbers are not related to significant digits in the output files.
 
-We determined that a standard ucvm2mesh-mpi run produces an output grid file, and a mesh file (also called a media file) 
+We determined that a standard ucvm2mesh_mpi run produces an output grid file, and a mesh file (also called a media file) 
 
 The grid file contains the I j and lat lon values in the mesh. There is a utility called dumpgridp.py in the ucvmc scripts directory that will read the grid file and print the I,j values and the associated lat,lon values.
 
@@ -168,7 +168,7 @@ A few other things we learned in our testing.
 
 -	If we tried to query for a point, and none of the velocity model had data for that point, ucvm2mesh-mpi exited with an error. For this reason, when querying cvms5 (aka cvm-s4.26 which has no background model) we needed to add a background model in our model list, to build our example meshes.
 
--	Ucvm2mesh-mpi produces a useful summary about the mesh it just produced when it completes. This summary includes the max, min vs, mp and the point where they are found.
+-	Ucvm2mesh_mpi produces a useful summary about the mesh it just produced when it completes. This summary includes the max, min vs, mp and the point where they are found.
 
 With MinVS and MinVS to to 0 (updated ucvm2mesh.conf to set min vp and min vs to 0)
 [0] Max Vp: 8530.947266 at
@@ -194,14 +194,14 @@ if (vs < vs_min)
 	vp = vp_min;
 }
 
--	There is a mesh-check utility in the distribution. It checks to make sure that each record in the file is of the correct size. Furthermore, it checks to make sure that each value is not NaN, infinity, or negative.
+-	There is a mesh_check utility in the distribution. It checks to make sure that each record in the file is of the correct size. Furthermore, it checks to make sure that each value is not NaN, infinity, or negative.
 
   printf("Usage: %s input format\n\n",arg);
   printf("input: path to the input file\n");
   printf("format: format of file, IJK-12, IJK-20, IJK-32\n\n");
 
-We generated a mesh and ran mesh-check and it returned:
--bash-4.2$ ../ucvmc/bin/mesh-check mesh_cvmsi_ijk32_2000m_mpi.media IJK-32
+We generated a mesh and ran mesh_check and it returned:
+-bash-4.2$ ../ucvmc/bin/mesh_check mesh_cvmsi_ijk32_2000m_mpi.media IJK-32
 Record size is 32 bytes
 Opening input file mesh_cvmsi_ijk32_2000m_mpi.media
 Checked 2380800 vals total
