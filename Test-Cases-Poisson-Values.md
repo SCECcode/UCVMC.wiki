@@ -1,7 +1,6 @@
 In several plotting scripts, poisson data-type is a calculated value based on
-Vp and Vs values. The equation used is from 
-
-https://www.glossary.oilfield.slb.com/en/Terms/p/poissons_ratio.aspx
+Vp and Vs values. The equation used is Poisson(Vs,Vp) = Vp/Vs except when Vs or Vp is
+0 then the Poisson value is set to 0
 
 Following is a series of plots of same parameters with different data-type,
 
