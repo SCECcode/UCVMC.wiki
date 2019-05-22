@@ -10,9 +10,9 @@ CVM-S4     | Southern California Velocity Model developed by SCEC, Caltech, USGS
 CVM-S4.26  | Tomography improved version of CVM-S4 with no geotechnical layer but has an optional Ely-Jordan GTL | cvms5 | 1.2G
 CVM-S4.26.M01 | CVM-S4.26 with added geotechnical layer | cvmsi | 1.6G
 USGS Bay Area | USGS developed San Francisco and Central California velocity model | cencal | 17M
-CCA06 | Central California Area Velocity Model at iteration 6 with added optional Ely-Jordan GTL (UCVMC18.5)| cca | 9.2G
-CS17.3 | CyberShake Study 17.3 Central California Velocity Model with added optional Ely-Jordan GTL (UCVMC18.5) | cs173 | 72G
-CS17.3-H | CyberShake Study 17.3 Central California Velocity Model integrated with Harvard group's Santa Maria and San Joaquin Basin Models with added optional Ely-Jordan GTL (UCVMC18.5) | cs173h | 72G
+CCA06 | Central California Area Velocity Model at iteration 6 with optional Ely-Jordan GTL | cca | 9.2G
+CS17.3 | CyberShake Study 17.3 Central California Velocity Model with optional Ely-Jordan GTL | cs173 | 72G
+CS17.3-H | CyberShake Study 17.3 Central California Velocity Model integrated with Harvard group's Santa Maria and San Joaquin Basin Models with optional Ely-Jordan GTL | cs173h | 72G
 Modified Hadley Kanamori 1D  | Southern California regional 1D model based on Hadley-Kanamori model | 1d | 8K
 Northridge Region 1D | Los Angeles Region 1D model used in SCEC Broadband Platform | bbp1d | -
 
