@@ -30,7 +30,7 @@ cvmh_param=USE_GTL,True
 ### CVM-S4, CVM-S4.26, CVM-4.26.M01
 
 ### CCA06, CS17.3, CS17.3-H
-The default setting for CCA06, CS17.3 and CS17.3-H are off and they can be
+The default GTL setting for CCA06, CS17.3 and CS17.3-H are off and they can be
 set independently in each model's config file located at installdir/model/cca/data/config, installdir/model/cs173/data/config and installdir/model/cs173h/data/config
 
 <pre>
