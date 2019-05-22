@@ -43,23 +43,23 @@ Using Geo Depth coordinates as default mode.
  -121.0000    36.0000      0.000    366.540    385.100      cvms5   5240.055   2908.186   2502.674       none      0.000      0.000      0.000      crust   5240.055   2908.186   2502.674
 </pre>
 
-### Test cvms-4.26 model ends at specific depth
-pick a point inside the model, plot a depth profile to show how deep it goes.
+### CVM-S4.26 model ends at the depth of 50Km
+Plot a depth profile of a point inside CVM-S4.26 shows how deep the model extends.
 
 <pre>
 ./plot_depth_profile.py -d vp -b 0 -e 60000 -v 100 -c cvms5 -s 33.5,-118.05
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_inside_depth_profile.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_inside_depth_profile.png)
 
-For a point outside of the model
+For a point outside of the model,
 <pre>
 ./plot_depth_profile.py -d vp -b 0 -e 60000 -v 100 -c cvms5 -s 37,-121
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_outside_depth_profile.png" width="300" height="300" />](https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_outside_depth_profile.png)
 
 
-### Plot a surface image of Los Angeles region
-Plot a horizontal slice to show the range of Vs values in Los Angeles region at 900m depth.
+### Surface image of Los Angeles region with CVM-S4.26 model
+Plot a horizontal slice to show the Vs values in Los Angeles region at 900m depth.
 <pre>
 ./plot_horizontal_slice.py -b 33.5,-118.5 -u 34.5,-117.5 -e 900 -d vs -c cvms5 -a s -s 0.001
 </pre>
