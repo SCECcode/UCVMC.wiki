@@ -3,7 +3,7 @@ This is the basic UCVM interface that queries velocity model of interest.
 
 *  Review input file as:
 <pre>
--bash-4.2$ cat ./tests/test_latlons.txt
+-bash-4.2$ cat ./tests/inputs/test_latlons.txt
 -118.0 34.0 0.0
 -118.0 34.0 50.0
 -118.0 34.0 100.0
@@ -13,7 +13,7 @@ This is the basic UCVM interface that queries velocity model of interest.
 
 *  Invoke basic ucvm_query, specifying CVM-S4.26.M01 (as cvmsi):
 <pre>
--bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmsi < ./tests/test_latlons.txt > ./ucvm_query_results.txt
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmsi < ./tests/inputs/test_latlons.txt > ./ucvm_query_results.txt
 </pre>
 
 cat ucvm_query_results.txt
