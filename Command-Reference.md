@@ -39,7 +39,7 @@ The first three colums are input values, the remaining columns are information a
 This is the basic UCVM plotting script, based on matplotlib.
 
 <pre>
--bash-4.2$ ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.75 -h 100 -v 10 -d vs -c cvms -a s -s 0 -e 4000
+-bash-4.2$ ./plot_cross_section.py -b 34.0,-118.75 -u 34.0,-117.75 -h 100 -v 10 -d vs -c cvms -a s -s 0 -e 4000 -o cross.png
 Using parameters:
 
 lat1 = 34.0
@@ -56,3 +56,4 @@ starting_depth = 0
 
 Retrieving data. Please wait..
 </pre>
+
