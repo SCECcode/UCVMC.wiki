@@ -193,7 +193,7 @@ Result,
 </pre>
 
 
-### Show model order impacts tiled query results 
+### Model order impacts tiled query results 
 The material properties returned changes depending on the models tile order in a query.
 
 Test point
