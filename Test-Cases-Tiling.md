@@ -193,8 +193,8 @@ Result,
 </pre>
 
 
-### Show model order impacts tiled query results
-Query for a point (-120 35.0 100) with models in cca,cvms5 order, then query the same point with models in cvms5,cca order. The properties returned changed depending on the models tile order
+### Show model order impacts tiled query results 
+The material properties returned changes depending on the models tile order in a query.
 
 Test point
 <pre>
@@ -203,7 +203,7 @@ Test point
 
 Tiling order: cca,cvms5
 <pre>
--bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cca,cvms5
+./bin/ucvm_query -f ./conf/ucvm.conf -m cca,cvms5
 </pre>
 Result
 <pre>
@@ -212,7 +212,7 @@ Result
 
 Tiling order: cvms5,cca
 <pre>
--bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5,cca
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5,cca
 </pre>
 Result
 <pre>
