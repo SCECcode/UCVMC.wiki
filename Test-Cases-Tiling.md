@@ -1,7 +1,7 @@
 UCVM support tiling multiple CVMs together. Tiling specified the query order. The ucvm_query interface will try to retrieve material properties from each specified CVM, in the order given and returns the material properties from the first model that defines properties for the specified location. 
 
 ### Show that Site Lemore returns different Material properties based on tiling order
-A point (Lemore) is a location where three models overlap, CVM-S, CVM-H, and cencal.
+A point (Lemore) is a location where three models overlap, CVM-S4, CVM-H, and cencal.
 Call ucvm_query using model tiling format, and show that the material properties are returned from the first model in the list.
 
 Test Points
@@ -18,9 +18,9 @@ Test Points
 -119.7785 36.3121 100000.0
 </pre>
 
-CVMS,CVMH,Cencal
+Order : CVM-S4, CVM-H, Cencal
 <pre>
--bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms,cvmh,cencal < lemore_test_pts.txt > cvms_cvmh_cencal.txt
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvms,cvmh,cencal < lemore_test_pts.txt > cvms_cvmh_cencal.txt
 </pre>
 
 Results
@@ -47,7 +47,7 @@ Results
      0.000      crust   8116.667   4686.160   3146.622
 </pre>
 
-CVMH,Cencal,CVMS
+Order : CVM-H, Cencal, CVM-S4
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh,cencal,cvms < lemore_test_pts.txt > cvmh_cencal_cvms.txt
 </pre>
@@ -76,7 +76,7 @@ Results
      0.000      crust   7910.747   4483.328   3259.537
 </pre>
 
-Cencal,cvms,cvmh
+Order : Cencal, CVM-S4, CVM-H
 <pre>
 ./bin/ucvm_query -f ./conf/ucvm.conf -m cencal,cvms,cvmh < lemore_test_pts.txt > cencal_cvms_cvmh.txt
 </pre>
@@ -104,6 +104,29 @@ Results
  -119.7785    36.3121 100000.000     70.983    280.000       cvms   8116.667   4686.160   3146.622       none      0.000      0.000 
      0.000      crust   8116.667   4686.160   3146.622
 </pre>
+
+Cencal's depth boundary is abc,
+
+<pre>
+./plot_depth_profile.py -s 36.3121,-119.7785 -b 0  -e 60000 -d vs -v 1000 -c cencal -o cencal_depth.png
+</pre>
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cencal_depth.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cencal_depth.png)
+
+CVM-S4
+<pre>
+./plot_depth_profile.py -s 36.3121,-119.7785 -b 0  -e 60000 -d vs -v 1000 -c cvms -o cencal_depth.png
+</pre>
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cvms_depth.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cvms_depth.png)
+
+Tiling Cencal, CVM-S4, CVM-H
+<pre>
+./plot_depth_profile.py -s 36.3121,-119.7785 -b 0  -e 60000 -d vs -v 1000 -c cencal,cvms,cvmh -o cencal_cvms_cvmh_depth.png
+</pre>
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cencal_cvms_cvmh_depth.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cencal_cvms_cvmh_depth.png)
+
 
 ### Add a 1D background model to CVM-S4.26 using tiling
 1D model tests for CVM-S4.26 show it has no background model. It is undefined outside a specific region. Configure a ucvm_query command, tiling this model with a 1D model and show that material properties are returned for points where they are not defined for just CVM-S4.26.
