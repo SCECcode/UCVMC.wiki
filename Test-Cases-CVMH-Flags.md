@@ -69,11 +69,11 @@ With GTL,
 ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh -c gd < ./tests/inputs/test_latlons_socal_pts.txt > ucvm_cvmh_depth_usegtl_false_results.txt
 </pre>
 
-We posted the results on a SCEC Website at:
-* [USE_GTL_FALSE](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag/ucvm_cvmh_depth_usegtl_false_results.txt)
-* [USE_GTL_True](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag/ucvm_cvmh_depth_usegtl_true_results.txt)
+Result:
+* [USE_GTL_FALSE](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/ucvm_cvmh_depth_usegtl_false_results.txt)
+* [USE_GTL_True](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/ucvm_cvmh_depth_usegtl_true_results.txt)
 
-This shows the the USE_GTL flag return different material properties in the top 500m. However, ??? the columns showing combined results (from model and GTL) are identical. This suggests that the combined properties columns change only when an external GTL is returned from the UCVM. CVM-H internal GTL does not appear as a "combined" material properties, but rather as native model properties.
+This shows the the USE_GTL flag return different material properties in the top 500m. However, the columns showing combined results (from model and GTL) are identical. This suggests that the combined properties columns change only when an external GTL is returned from the UCVM. CVM-H internal GTL does not appear as a "combined" material properties, but rather as native model properties.
 
 ## USE_1D_BKG flag
 The user can specify a CVM-H configuration flag that enables or disables use of a 1D background model. The default CVM-H flag is not to use a 1D background model. We expect ucvm to return material properties for regions outside of the CVM-H region when the 1D background model is true.
@@ -97,21 +97,10 @@ With 1D but also with GTL,
 
 We called ucvm_query this way:
 <pre>
-./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh -c gd < ./tests/inputs/ucvm_socal_test_pts.txt > ucvm_cvmh_depth_1dtrue_results.txt
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh -c gd < ./tests/inputs/test_latlons_socal_pts.txt > ucvm_cvmh_depth_1dtrue_results.txt
 </pre>
 
-We ran this query without 1D bkg by setting conf/ucvm.conf file flag this way:
-<pre>
-cvmh_param=USE_1D_BKG,False
-cvmh_param=USE_GTL,False
-</pre>
+Following are the result of enabling and disabling the USE_1D_BKG flag (without GTL),
 
-We ran this query with 1D bkg by setting conf/ucvm.conf file flag this way:
-<pre>
-cvmh_param=USE_1D_BKG,True
-cvmh_param=USE_GTL,False
-</pre>
-
-We posted the results on a SCEC Website at:
-* [1D_BKG_True](http://hypocenter.usc.edu/research/ucvmc/cvmh_1d_bkg_flag/ucvm_cvmh_depth_1dtrue_results.txt)
-* [1D_BKG_False](http://hypocenter.usc.edu/research/ucvmc/cvmh_1d_bkg_flag/ucvm_cvmh_depth_1dfalse_results.txt)
+* [1D_BKG_True](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/ucvm_cvmh_depth_1dtrue_results.txt)
+* [1D_BKG_False](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/ucvm_cvmh_depth_1dfalse_results.txt)
