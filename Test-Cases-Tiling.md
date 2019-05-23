@@ -1,6 +1,6 @@
 UCVM support tiling multiple CVMs together. Tiling specified the query order. The ucvm_query interface will try to retrieve material properties from each specified CVM, in the order given and returns the material properties from the first model that defines properties for the specified location. 
 
-### A multi-CVMs query at a Lemore site
+### Model tiling at a Lemore site
 A point (Lemore) is a location where three models overlap, CVM-S4, CVM-H, and Cencal.
 A query with multiple CVMs at the Lemore site returns different material properties based on the CVM tiling order. The material properties returned are from the
 first model in the list that has valid material properties.
