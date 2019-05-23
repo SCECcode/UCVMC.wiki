@@ -149,7 +149,7 @@ Depth profile of tiling Cencal, CVM-H, CVM-S4,
 CVM-S4.26 has no background model. It is undefined outside a specific region.
 
 <pre>
-./plot_depth_profile.py -s 36.3121,-119.7785 -b 0  -e 60000 -d vs -v 1000 -c cencal,cvms,cvmh -o cencal_cvms_cvmh_depth.png
+./plot_cross_section.py -b 34.5,-116 -u 34.5,-112 -h 1000 -v 100 -d vs -c cvms5 -a d -s 0.0 -e 15000 -o cvms5.png
 </pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cvms5.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cvms5.png)
@@ -157,7 +157,7 @@ CVM-S4.26 has no background model. It is undefined outside a specific region.
 Tiling with 1d model fills in material properties for the pointed that is not defined in CVM-S4.26.
 
 <pre>
-./plot_depth_profile.py -s 36.3121,-119.7785 -b 0  -e 60000 -d vs -v 1000 -c cencal,cvms,cvmh -o cencal_cvms_cvmh_depth.png
+./plot_cross_section.py -b 34.5,-116 -u 34.5,-112 -h 1000 -v 100 -d vs -c cvms5,1d -a d -s 0.0 -e 15000 -o cvms5_1d.png 
 </pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cvms5_1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cvms5_1d.png)
