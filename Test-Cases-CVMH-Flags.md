@@ -15,7 +15,7 @@ cvmh_param=USE_GTL,False
 
 We expect that Vs values in the top 300m will be lower for sites when the USE_GTL flag is set to true.
 
-Picking 4 points,
+Plot the depth profile of 5 locations with the last one outside of the CVM-H boundary,
 
 <pre>./plot_depth_profile.py -s 34,-118 -b 0  -e 10000 -d vs -v 10 -c cvmh -o cvmh_gtl_depth_pt1.png
 ./plot_depth_profile.py -s 33.2589,-115.4502 -b 0  -e 10000 -d vs -v 10 -c cvmh -o cvmh_gtl_dep
@@ -30,19 +30,19 @@ th_pt5.png
 
 Without GTL,
 
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt1.png" width="100" height="200" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt1.png)
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt2.png" width="100" height="200" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt2.png)
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt3.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt3.png)
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt4.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt4.png)
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt5.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt5.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt1.png" width="100" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt1.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt2.png" width="100" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt2.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt3.png" width="100" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt3.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt4.png" width="100" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt4.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt5.png" width="100" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_depth_pt5.png)
 
 With GTL,
 
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt1.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt1.png)
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt2.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt2.png)
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt3.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt3.png)
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt4.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt4.png)
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt5.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt5.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt1.png" width="100" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt1.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt2.png" width="100" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt2.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt3.png" width="100" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt3.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt4.png" width="100" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt4.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt5.png" width="100" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_depth_pt5.png)
 
 A cross plot through Southern part of CVM-H,
 <pre>
