@@ -105,22 +105,24 @@ Results
      0.000      crust   8116.667   4686.160   3146.622
 </pre>
 
-Cencal's depth boundary is abc,
+Cencal's depth boundary is 45000m while CVM-S4's goes deeper than 45000m.
 
+Cencal's depth profile,
 <pre>
 ./plot_depth_profile.py -s 36.3121,-119.7785 -b 0  -e 60000 -d vs -v 1000 -c cencal -o cencal_depth.png
 </pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cencal_depth.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cencal_depth.png)
 
-CVM-S4
+CVM-S4's depth profile,
 <pre>
 ./plot_depth_profile.py -s 36.3121,-119.7785 -b 0  -e 60000 -d vs -v 1000 -c cvms -o cencal_depth.png
 </pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cvms_depth.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cvms_depth.png)
 
-Tiling Cencal, CVM-S4, CVM-H
+Depth profile of tiling Cencal, CVM-S4, CVM-H,
+
 <pre>
 ./plot_depth_profile.py -s 36.3121,-119.7785 -b 0  -e 60000 -d vs -v 1000 -c cencal,cvms,cvmh -o cencal_cvms_cvmh_depth.png
 </pre>
