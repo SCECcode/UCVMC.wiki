@@ -57,9 +57,11 @@ A cross plot through Southern part of CVM-H,
 </pre>
 
 Without GTL,
+
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_no1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_no1d.png)
 
 With GTL,
+
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_no1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_no1d.png)
 
 
@@ -90,6 +92,7 @@ With 1D but without GTL,
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_1d.png)
 
 With 1D but also with GTL,
+
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_1d.png)
 
 We called ucvm_query this way:
