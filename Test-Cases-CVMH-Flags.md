@@ -13,9 +13,15 @@ cvmh_param=USE_GTL,False
 #
 </pre>
 
+## GTL
 We expect that Vs values in the top 300m will be lower for sites when the USE_GTL flag is set to true.
 
-Plot the depth profile of 5 locations with the last one outside of the CVM-H boundary,
+<pre>
+cvmh_param=USE_1D_BKG,False
+cvmh_param=USE_GTL,True
+</pre>
+
+Plot the Vs depth profiles of 5 locations with the last one being outside of the CVM-H boundary,
 
 <pre>./plot_depth_profile.py -s 34,-118 -b 0  -e 10000 -d vs -v 10 -c cvmh -o cvmh_gtl_depth_pt1.png
 ./plot_depth_profile.py -s 33.2589,-115.4502 -b 0  -e 10000 -d vs -v 10 -c cvmh -o cvmh_gtl_dep
@@ -61,23 +67,11 @@ With GTL,
 ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh -c gd < ./tests/inputs/test_latlons_socal_pts.txt > ucvm_cvmh_depth_usegtl_false_results.txt
 </pre>
 
-We ran this query without USE_GTL by setting conf/ucvm.conf file flag this way:
-<pre>
-cvmh_param=USE_1D_BKG,False
-cvmh_param=USE_GTL,False
-</pre>
-
-We ran this query with USE_GTL by setting conf/ucvm.conf file flag this way:
-<pre>
-cvmh_param=USE_1D_BKG,False
-cvmh_param=USE_GTL,True
-</pre>
-
 We posted the results on a SCEC Website at:
 * [USE_GTL_FALSE](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag/ucvm_cvmh_depth_usegtl_false_results.txt)
 * [USE_GTL_True](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag/ucvm_cvmh_depth_usegtl_true_results.txt)
 
-This shows the the USE_GTL flag return different material properties in the top 500m. However, the columns showing combined results (from model and GTL) are identical. This suggests that the combined properties columns change only when an external GTL is returned from the UCVM. CVM-H internal GTL does not appear as a "combined" material properties, but rather as native model properties.
+This shows the the USE_GTL flag return different material properties in the top 500m. However, ??? the columns showing combined results (from model and GTL) are identical. This suggests that the combined properties columns change only when an external GTL is returned from the UCVM. CVM-H internal GTL does not appear as a "combined" material properties, but rather as native model properties.
 
 ### Show that the CVM-H USE_1D background model flag in ucvm.conf has effect
 The user can specify a CVM-H configuration flag that enables or disables use of a 1D background model. We run ucvm_query twice, for a point outside the cvm-h region, and show that the flag takes effect. The default CVM-H flag is not to use a 1D background model. We expect ucvm to return material properties for regions outside of the CVM-H region when the 1D background model is true.
