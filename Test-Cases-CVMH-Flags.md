@@ -1,1 +1,62 @@
-##
+### CVM-H GTL and 1D flags in ucvm.conf
+The user can specify whether a geotechnical layer, based on Ely Vs30 technique is added to the top 300M of the cvm-h model, by editing a flag in the ucvm.conf file. The user can also include a 1D background model to extend CVM-H beyond its model boundary.
+
+<pre>
+# The entries below are manually updated by the user, as needed.
+#
+# CVM-H model flags. The model defaults are:
+# No 1D background model
+# No GTL added
+#
+cvmh_param=USE_1D_BKG,False
+cvmh_param=USE_GTL,False
+#
+</pre>
+
+We expect that Vs values in the top 300m will be lower for sites when the USE_GTL flag is set to true.
+
+<pre>
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh -c gd < ./tests/inputs/ucvm_socal_test_pts.txt > ucvm_cvmh_depth_usegtl_false_results.txt
+</pre>
+
+We ran this query without USE_GTL by setting conf/ucvm.conf file flag this way:
+<pre>
+cvmh_param=USE_1D_BKG,False
+cvmh_param=USE_GTL,False
+</pre>
+
+We ran this query with USE_GTL by setting conf/ucvm.conf file flag this way:
+<pre>
+cvmh_param=USE_1D_BKG,False
+cvmh_param=USE_GTL,True
+</pre>
+
+We posted the results on a SCEC Website at:
+* [USE_GTL_FALSE](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag/ucvm_cvmh_depth_usegtl_false_results.txt)
+* [USE_GTL_True](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag/ucvm_cvmh_depth_usegtl_true_results.txt)
+
+This shows the the USE_GTL flag return different material properties in the top 500m. However, the columns showing combined results (from model and GTL) are identical. This suggests that the combined properties columns change only when an external GTL is returned from the UCVM. CVM-H internal GTL does not appear as a "combined" material properties, but rather as native model properties.
+
+### Show that the CVM-H USE_1D background model flag in ucvm.conf has effect
+The user can specify a CVM-H configuration flag that enables or disables use of a 1D background model. We run ucvm_query twice, for a point outside the cvm-h region, and show that the flag takes effect. The default CVM-H flag is not to use a 1D background model. We expect ucvm to return material properties for regions outside of the CVM-H region when the 1D background model is true.
+
+We called ucvm_query this way:
+<pre>
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh -c gd < ./tests/inputs/ucvm_socal_test_pts.txt > ucvm_cvmh_depth_1dtrue_results.txt
+</pre>
+
+We ran this query without 1D bkg by setting conf/ucvm.conf file flag this way:
+<pre>
+cvmh_param=USE_1D_BKG,False
+cvmh_param=USE_GTL,False
+</pre>
+
+We ran this query with 1D bkg by setting conf/ucvm.conf file flag this way:
+<pre>
+cvmh_param=USE_1D_BKG,True
+cvmh_param=USE_GTL,False
+</pre>
+
+We posted the results on a SCEC Website at:
+* [1D_BKG_True](http://hypocenter.usc.edu/research/ucvmc/cvmh_1d_bkg_flag/ucvm_cvmh_depth_1dtrue_results.txt)
+* [1D_BKG_False](http://hypocenter.usc.edu/research/ucvmc/cvmh_1d_bkg_flag/ucvm_cvmh_depth_1dfalse_results.txt)
