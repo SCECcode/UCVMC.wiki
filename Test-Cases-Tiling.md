@@ -1,8 +1,9 @@
 UCVM support tiling multiple CVMs together. Tiling specified the query order. The ucvm_query interface will try to retrieve material properties from each specified CVM, in the order given and returns the material properties from the first model that defines properties for the specified location. 
 
-### Show that Site Lemore returns different Material properties based on tiling order
-A point (Lemore) is a location where three models overlap, CVM-S4, CVM-H, and cencal.
-Call ucvm_query using model tiling format, and show that the material properties are returned from the first model in the list.
+### A multi-CVMs query at a Lemore site
+A point (Lemore) is a location where three models overlap, CVM-S4, CVM-H, and Cencal.
+A query with multiple CVMs at the Lemore site returns different material properties based on the CVM tiling order. The material properties returned are from the
+first model in the list that has valid material properties.
 
 Test Points
 <pre>
@@ -105,9 +106,7 @@ Results
      0.000      crust   8116.667   4686.160   3146.622
 </pre>
 
-Cencal's depth boundary is 45000m while CVM-S4's goes deeper than 45000m.
-
-Cencal's depth profile,
+Cencal's depth profile at Lemore site,
 <pre>
 ./plot_depth_profile.py -s 36.3121,-119.7785 -b 0  -e 60000 -d vs -v 1000 -c cencal -o cencal_depth.png
 </pre>
@@ -116,10 +115,19 @@ Cencal's depth profile,
 
 CVM-S4's depth profile,
 <pre>
-./plot_depth_profile.py -s 36.3121,-119.7785 -b 0  -e 60000 -d vs -v 1000 -c cvms -o cencal_depth.png
+./plot_depth_profile.py -s 36.3121,-119.7785 -b 0  -e 60000 -d vs -v 1000 -c cvms -o cvms_depth.png
 </pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cvms_depth.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cvms_depth.png)
+
+CVM-H's depth profile,
+<pre>
+./plot_depth_profile.py -s 36.3121,-119.7785 -b 0  -e 60000 -d vs -v 1000 -c cvmh -o cvmh_depth.png
+</pre>
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cvmh_depth.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cvmh_depth.png)
+
+Cencal's depth boundary ends at 45km while CVM-S4's and CVM-H extend beyond 45km. The tiled CVMs extends and combined the overlapping models in next two depth profiles.
 
 Depth profile of tiling Cencal, CVM-S4, CVM-H,
 
@@ -129,9 +137,32 @@ Depth profile of tiling Cencal, CVM-S4, CVM-H,
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cencal_cvms_cvmh_depth.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cencal_cvms_cvmh_depth.png)
 
+Depth profile of tiling Cencal, CVM-H, CVM-S4,
+
+<pre>
+./plot_depth_profile.py -s 36.3121,-119.7785 -b 0  -e 60000 -d vs -v 1000 -c cencal,cvms,cvmh -o cencal_cvmh_cvms_depth.png
+</pre>
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cencal_cvmh_cvms_depth.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cencal_cvmh_cvms_depth.png)
 
 ### Add a 1D background model to CVM-S4.26 using tiling
-1D model tests for CVM-S4.26 show it has no background model. It is undefined outside a specific region. Configure a ucvm_query command, tiling this model with a 1D model and show that material properties are returned for points where they are not defined for just CVM-S4.26.
+CVM-S4.26 has no background model. It is undefined outside a specific region.
+
+<pre>
+./plot_depth_profile.py -s 36.3121,-119.7785 -b 0  -e 60000 -d vs -v 1000 -c cencal,cvms,cvmh -o cencal_cvms_cvmh_depth.png
+</pre>
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cvms5.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cvms5.png)
+
+Tiling with 1d model fills in material properties for the pointed that is not defined in CVM-S4.26.
+
+<pre>
+./plot_depth_profile.py -s 36.3121,-119.7785 -b 0  -e 60000 -d vs -v 1000 -c cencal,cvms,cvmh -o cencal_cvms_cvmh_depth.png
+</pre>
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cvms5_1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testTiling/cvms5_1d.png)
+
+Using query to show the same effect,
 
 Test points
 <pre>
@@ -139,9 +170,10 @@ Test points
 -120.0 37.5 0 
 -120.0 38 0 
 </pre>
+
 No Tiling
 <pre>
--bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5
 </pre>
 Result,
 <pre>
@@ -151,7 +183,7 @@ Result,
 </pre>
 Tiling CVM-S4.26 with 1d
 <pre>
--bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5,1d
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5,1d
 </pre>
 Result,
 <pre>
