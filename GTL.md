@@ -5,7 +5,7 @@ In UCVM, geotechnical layer (GTL) refers to the near-surface region of the veloc
 * Description of Ely-Jordan GTL method
 * [Ely Jordan Geotechnical layer](https://github.com/SCECcode/UCVMC/wiki/Geotechnical-Layer-(GTL))
 * [Technical Description of Ely-Jordan method](https://elygeo.net/2016-Vs30GTL-Ely+4.html)
-* How to use the GTL option in ucvm_query
+
 
 ## How to enable/disable GTL from models
 Both CVM-S4 and CVM-S4.26.M01 have builtin GTL that can not be disabled. For other models with GTL, there are two different methods for enable and disable GTL depending on the models.
