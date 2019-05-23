@@ -1,4 +1,4 @@
-### CVM-H GTL and 1D flags in ucvm.conf
+## CVM-H GTL and 1D flags in ucvm.conf
 The user can specify whether a geotechnical layer, based on Ely Vs30 technique is added to the top 300M of the cvm-h model, by editing a flag in the ucvm.conf file. The user can also include a 1D background model to extend CVM-H beyond its model boundary by editing a flag in the ucvm.conf file.
 
 <pre>
@@ -13,7 +13,7 @@ cvmh_param=USE_GTL,False
 #
 </pre>
 
-## GTL
+### USE_GTL flag
 We expect that Vs values in the top 300m will be lower for sites when the USE_GTL flag is set to true.
 
 <pre>
@@ -57,10 +57,10 @@ A cross plot through Southern part of CVM-H,
 </pre>
 
 Without GTL,
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_no1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_no1d.png)
 
 With GTL,
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_no1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl_no1d.png)
 
 
 <pre>
@@ -73,8 +73,19 @@ We posted the results on a SCEC Website at:
 
 This shows the the USE_GTL flag return different material properties in the top 500m. However, ??? the columns showing combined results (from model and GTL) are identical. This suggests that the combined properties columns change only when an external GTL is returned from the UCVM. CVM-H internal GTL does not appear as a "combined" material properties, but rather as native model properties.
 
-### Show that the CVM-H USE_1D background model flag in ucvm.conf has effect
-The user can specify a CVM-H configuration flag that enables or disables use of a 1D background model. We run ucvm_query twice, for a point outside the cvm-h region, and show that the flag takes effect. The default CVM-H flag is not to use a 1D background model. We expect ucvm to return material properties for regions outside of the CVM-H region when the 1D background model is true.
+## USE_1D_BKG flag
+The user can specify a CVM-H configuration flag that enables or disables use of a 1D background model. The default CVM-H flag is not to use a 1D background model. We expect ucvm to return material properties for regions outside of the CVM-H region when the 1D background model is true.
+
+Rerunning the earlier cross plot with 1D enabled,
+
+<pre>
+#
+cvmh_param=USE_1D_BKG,True
+cvmh_param=USE_GTL,False
+#
+</pre>
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_1d.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl_1d.png)
 
 We called ucvm_query this way:
 <pre>
