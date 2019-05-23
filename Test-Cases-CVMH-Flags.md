@@ -19,6 +19,9 @@ We expect that Vs values in the top 300m will be lower for sites when the USE_GT
 ./plot_cross_section.py -b 33.25,-119 -u 36,-112 -h 1000 -v 10 -d vs -c cvmh -a d -s 0.0 -e 100
 00 -o cvmh_gtl.png
 </pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_gtl.png)
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/cvmh_nogtl.png)
 
 <pre>./plot_depth_profile.py -s 34,-118 -b 0  -e 10000 -d vs -v 10 -c cvmh -o cvmh_gtl_depth_pt1.png
 ./plot_depth_profile.py -s 33.2589,-115.4502 -b 0  -e 10000 -d vs -v 10 -c cvmh -o cvmh_gtl_dep
