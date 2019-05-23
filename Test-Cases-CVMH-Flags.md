@@ -1,5 +1,5 @@
 ### CVM-H GTL and 1D flags in ucvm.conf
-The user can specify whether a geotechnical layer, based on Ely Vs30 technique is added to the top 300M of the cvm-h model, by editing a flag in the ucvm.conf file. The user can also include a 1D background model to extend CVM-H beyond its model boundary.
+The user can specify whether a geotechnical layer, based on Ely Vs30 technique is added to the top 300M of the cvm-h model, by editing a flag in the ucvm.conf file. The user can also include a 1D background model to extend CVM-H beyond its model boundary by editing a flag in the ucvm.conf file.
 
 <pre>
 # The entries below are manually updated by the user, as needed.
@@ -16,7 +16,23 @@ cvmh_param=USE_GTL,False
 We expect that Vs values in the top 300m will be lower for sites when the USE_GTL flag is set to true.
 
 <pre>
-./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh -c gd < ./tests/inputs/ucvm_socal_test_pts.txt > ucvm_cvmh_depth_usegtl_false_results.txt
+./plot_cross_section.py -b 33.25,-119 -u 36,-112 -h 1000 -v 10 -d vs -c cvmh -a d -s 0.0 -e 100
+00 -o cvmh_gtl.png
+</pre>
+
+<pre>./plot_depth_profile.py -s 34,-118 -b 0  -e 10000 -d vs -v 10 -c cvmh -o cvmh_gtl_depth_pt1.png
+./plot_depth_profile.py -s 33.2589,-115.4502 -b 0  -e 10000 -d vs -v 10 -c cvmh -o cvmh_gtl_dep
+th_pt2.png
+./plot_depth_profile.py -s 36.3121,-119.7785 -b 0  -e 10000 -d vs -v 10 -c cvmh -o cvmh_gtl_dep
+th_pt3.png
+./plot_depth_profile.py -s 33.8115,-116.6794 -b 0  -e 10000 -d vs -v 10 -c cvmh -o cvmh_gtl_dep
+th_pt4.png
+./plot_depth_profile.py -s 33.4494,-112.0749 -b 0  -e 10000 -d vs -v 10 -c cvmh -o cvmh_gtl_dep
+th_pt5.png
+</pre>
+
+<pre>
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh -c gd < ./tests/inputs/test_latlons_socal_pts.txt > ucvm_cvmh_depth_usegtl_false_results.txt
 </pre>
 
 We ran this query without USE_GTL by setting conf/ucvm.conf file flag this way:
