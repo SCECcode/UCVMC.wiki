@@ -2,7 +2,7 @@ UCVM support tiling multiple CVMs together. Tiling specified the query order. Th
 
 ### Model tiling at a Lemore site
 A point (Lemore) is a location where three models overlap, CVM-S4, CVM-H, and Cencal.
-A query with multiple CVMs at the Lemore site returns different material properties based on the CVM tiling order. The material properties returned are from the
+A tiled CVMs query at the Lemore site returns different material properties based on the CVM tiling order. The material properties returned are from the
 first model in the list that has valid material properties.
 
 Test Points
