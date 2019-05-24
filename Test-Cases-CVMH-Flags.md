@@ -100,7 +100,7 @@ We called ucvm_query this way:
 ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh -c gd < ./tests/inputs/test_latlons_socal_pts.txt > ucvm_cvmh_depth_1dtrue_results.txt
 </pre>
 
-Following are the result of enabling and disabling the USE_1D_BKG flag (without GTL),
+Following are the result of toggling the USE_1D_BKG flag (without GTL),
 
 * [1D_BKG_True](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/ucvm_cvmh_depth_1dtrue_results.txt)
 * [1D_BKG_False](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/ucvm_cvmh_depth_1dfalse_results.txt)
