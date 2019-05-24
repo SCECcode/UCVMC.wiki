@@ -1,4 +1,4 @@
-# An error occurred while trying to setup UCVM. Specifically, the error was:
+### An error occurred while trying to setup UCVM. Specifically, the error was:
 <pre>
 Error executing command.
 At step: ['gunzip', u'./work/lib/euclid3-1.3.tar.gz']
