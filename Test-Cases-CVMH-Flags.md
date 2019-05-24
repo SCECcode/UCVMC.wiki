@@ -104,3 +104,28 @@ Following are the result of toggling the USE_1D_BKG flag (without GTL),
 
 * [1D_BKG_True](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/ucvm_cvmh_depth_1dtrue_results.txt)
 * [1D_BKG_False](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvmh/ucvm_cvmh_depth_1dfalse_results.txt)
+### Show that the CVM-H model with added GTL (not the ucvm.conf USE_GTL flag) impacts the combined data column.
+When UCVM adds an external GTL to the CVM-H model, the combined_data columns return the results.
+
+## TODO
+
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5,elygtl:ely -z 0,350 < ucvm_socal_test_pts.txt > cvms5_elygtl_res.txt
+
+</pre>
+
+* [CVM-H with external GTL added](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag/cvmh_elygtl_res.txt)
+
+### Show that the ucvm_query add GTL flag with CVM-H produces results equivalent to CVM-H USE_GTL flag
+Query CVM-H with USE_GTL flag. Query it again adding external GTL. Show final results are identical.
+
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh,elygtl:ely -z 0,350 < ucvm_socal_test_pts.txt > cvmh_elygtl_res.txt
+Using Geo Depth coordinates as default mode.
+</pre>
+* [CVM-H with external GTL added](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag/cvmh_elygtl_res.txt)
+<pre>
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh < ucvm_socal_test_pts.txt > cvmh_gtl_true_res.txt
+Using Geo Depth coordinates as default mode.
+</pre>
+* [CVM-H with external GTL added](http://hypocenter.usc.edu/research/ucvmc/cvmh_use_gtl_flag/cvmh_gtl_true_res.txt)
