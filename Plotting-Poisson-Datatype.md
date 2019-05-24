@@ -9,22 +9,22 @@ Following is a series of plots with same parameters but different data-type,
 ./plot_horizontal_slice.py -b 33.35,-118 -u 34.35,-117 -e 1000 -d vs -c cvmh -a s -s 0.
 01 -o hor_vs.png
 </pre>
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testPoissonValues/hor_vs.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testPoissonValues/hor_vs.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_poisson/hor_vs.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_poisson/hor_vs.png)
 
 <pre>
 ./plot_horizontal_slice.py -b 33.35,-118 -u 34.35,-117 -e 1000 -d vp -c cvmh -a s -s 0.
 01 -o hor_vp.png
 </pre>
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testPoissonValues/hor_vp.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testPoissonValues/hor_vp.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_poisson/hor_vp.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_poisson/hor_vp.png)
 
 <pre>
 ./plot_horizontal_slice.py -b 33.35,-118 -u 34.35,-117 -e 1000 -d density -c cvmh -a s 
 -s 0.01 -o hor_density.png
 </pre>
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testPoissonValues/hor_density.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testPoissonValues/hor_density.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_poisson/hor_density.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_poisson/hor_density.png)
 
 <pre>
 ./plot_horizontal_slice.py -b 33.35,-118 -u 34.35,-117 -e 1000 -d poisson -c cvmh -a sd 
 -s 0.01 -o hor_sd_poisson.png
 </pre>
-[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testPoissonValues/hor_sd_poisson.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testPoissonValues/hor_sd_poisson.png)
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_poisson/hor_sd_poisson.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_poisson/hor_sd_poisson.png)
