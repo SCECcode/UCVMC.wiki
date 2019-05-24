@@ -1,4 +1,4 @@
-## CVM-H GTL and 1D flags in ucvm.conf
+### CVM-H GTL and 1D flags in ucvm.conf
 The user can specify whether a geotechnical layer, based on Ely Vs30 technique is added to the top 300M of the cvm-h model, by editing a flag in the ucvm.conf file. The user can also include a 1D background model to extend CVM-H beyond its model boundary by editing a flag in the ucvm.conf file.
 
 <pre>
@@ -13,7 +13,7 @@ cvmh_param=USE_GTL,False
 #
 </pre>
 
-### USE_GTL flag
+## USE_GTL flag
 We expect that Vs values in the top 300m will be lower for sites when the USE_GTL flag is set to true.
 
 <pre>
@@ -75,7 +75,7 @@ Result:
 
 This shows the the USE_GTL flag return different material properties in the top 500m. However, the columns showing combined results (from model and GTL) are identical. This suggests that the combined properties columns change only when an external GTL is returned from the UCVM. CVM-H internal GTL does not appear as a "combined" material properties, but rather as native model properties.
 
-## USE_1D_BKG flag
+### USE_1D_BKG flag
 The user can specify a CVM-H configuration flag that enables or disables use of a 1D background model. The default CVM-H flag is not to use a 1D background model. We expect ucvm to return material properties for regions outside of the CVM-H region when the 1D background model is true.
 
 Rerunning the earlier cross plot with 1D enabled,
