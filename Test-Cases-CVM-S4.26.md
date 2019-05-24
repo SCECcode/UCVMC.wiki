@@ -85,9 +85,7 @@ with GTL 'on',
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_GTL_cross.png" width="300" height="300" />](https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_GTL_cross.png)
 
-#TODO
-
-### Show that UCVM can add an external GTL to the CVM-S4.26 model.
+### UCVM can add an external GTL to the CVM-S4.26 model.
 The CVM-S4.26 model can add the Ely-Jordan GTL as an external modification.
 
 <pre>
