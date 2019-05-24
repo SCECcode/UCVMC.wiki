@@ -1,8 +1,9 @@
+### Poisson
 In several plotting scripts, poisson data-type is a calculated value based on
 Vp and Vs values. The equation used is Poisson(Vs,Vp) = Vp/Vs except when Vs or Vp is
 0 then the Poisson value is set to 0
 
-Following is a series of plots of same parameters with different data-type,
+Following is a series of plots with same parameters but different data-type,
 
 <pre>
 ./plot_horizontal_slice.py -b 33.35,-118 -u 34.35,-117 -e 1000 -d vs -c cvmh -a s -s 0.
