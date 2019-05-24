@@ -11,6 +11,7 @@
    4. [UCVM2Mesh](https://github.com/SCECcode/UCVMC/wiki/UCVM2Mesh)
 6. [Plotting Examples](https://github.com/SCECcode/UCVMC/wiki/Plotting-Examples)
     1. [Colorscale](https://github.com/SCECcode/UCVMC/wiki/Plotting-Colorscale)
+    2. [Datatype](https://github.com/SCECcode/UCVMC/wiki/Plotting-Datatype)
 7. [Tests](https://github.com/SCECcode/UCVMC/wiki/Automated-Tests)
     1. [Test Cases 1D Models](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-1D-Models)
     2. [Test Cases Basin Query](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Basin-Query)
