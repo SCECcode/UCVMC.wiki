@@ -34,7 +34,7 @@ UCVMC defines a configuration file for each registered model. The model configur
 Users can examine these .conf files to determine basic information about a model. In most cases, these model configuration files are static, and should not be modified by the user. In a few cases, such as bbp1d.conf file, there are user configuration options in the bbp1d.conf file (specifically a flag to specify whether the model should be delivered with interpolation).
 
 ### Hadley-Kanamori 1D Model
-The UCVM default background model is a modified Hadley-Kanamori 1d model. By default, ucvmc delivers this model using linear interpolation between layers. However, users can edit the 1d/1d.conf file and set the interpolation flag off, in which case the model will be delivered as a series of layers, with no interpolation of material property values between layers.
+The UCVM default background model is a modified Hadley-Kanamori 1d model. This model uses linear interpolation between layers.
 <pre>
     # 1D Velocity Model configuration
     #
