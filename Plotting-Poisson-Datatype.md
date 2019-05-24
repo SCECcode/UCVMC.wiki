@@ -1,3 +1,4 @@
+In several plotting scripts, poisson data-type is a calculated value based on
 Vp and Vs values. The equation used is Poisson(Vs,Vp) = Vp/Vs except when Vs or Vp is
 0 then the Poisson value is set to 0
 
