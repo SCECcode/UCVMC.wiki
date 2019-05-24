@@ -1,3 +1,4 @@
+## ...UNDER REVIEW...
 A UCVM utility script called plot_vs30_map does a few things. It discritizes a region, and then it queries the specific grid points, queries data values from 0-29m, adds them using a slowness calculation, and plots a map with the vs30 values shown.
 The script has a query interface, but selected capabilities, such as an output file name, and an output image name are not available through that interface.
 Standard interface is a command line:
