@@ -31,17 +31,7 @@ Using Geo Depth coordinates as default mode.
  -118.5000    33.8750  60000.000    -59.946    180.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
 </pre>
 
-### Test no background model for cvm-s4.26
-Pick a point outside the cvm-s4.26 area and show it return no data.
 
-<pre>
--121 37 is outside point
--121 36 is inside point
-
-Using Geo Depth coordinates as default mode.
- -121.0000    37.0000      0.000    175.470    373.072       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
- -121.0000    36.0000      0.000    366.540    385.100      cvms5   5240.055   2908.186   2502.674       none      0.000      0.000      0.000      crust   5240.055   2908.186   2502.674
-</pre>
 
 ### CVM-S4.26 model ends at the depth of 50Km
 Plot a depth profile of a point inside CVM-S4.26 shows how deep the model extends.
@@ -65,6 +55,18 @@ Plot a horizontal slice to show the Vs values in Los Angeles region at 900m dept
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_900m_horizontal.png" width="400" height="400"/>](
 https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_900m_horizontal.png)
+
+### Test no background model for cvm-s4.26
+Pick a point outside the cvm-s4.26 area and show it return no data.
+
+<pre>
+-121 37 is outside point
+-121 36 is inside point
+
+Using Geo Depth coordinates as default mode.
+ -121.0000    37.0000      0.000    175.470    373.072       none      0.000      0.000      0.000       none      0.000      0.000      0.000       none      0.000      0.000      0.000
+ -121.0000    36.0000      0.000    366.540    385.100      cvms5   5240.055   2908.186   2502.674       none      0.000      0.000      0.000      crust   5240.055   2908.186   2502.674
+</pre>
 
 ### Enabling the GTL in CVM-S4.26
 Adjusting the installdir/model/cvms5/data/config parameter for GTL to 'on' enables the GTL in CVM-S4.26
