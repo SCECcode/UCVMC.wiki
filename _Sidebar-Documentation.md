@@ -16,7 +16,7 @@
     1. [Test Cases 1D Models](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-1D-Models)
     2. [Test Cases Basin Query](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Basin-Query)
     3. [Test Cases CVM S4.26](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-CVM-S4.26)
-    4. [Test Cases CVM-H](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-CVMH-Flags)
+    4. [Test Cases CVM-H](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-CVMH)
     5. [Test Cases External CVMs](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-External-CVM-Interfaces)
     6. [Test Cases GTL](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-GTL)
     7. [Test Cases Invalid Points](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Invalid-Points)
