@@ -107,7 +107,9 @@ Following are the result of toggling the USE_1D_BKG flag (without GTL),
 ### Show that the CVM-H model with added GTL (not the ucvm.conf USE_GTL flag) impacts the combined data column.
 When UCVM adds an external GTL to the CVM-H model, the combined_data columns return the results.
 
-## TODO
+# TODO
+### Show that the CVM-H model with added GTL (not the ucvm.conf USE_GTL flag) impacts the combined data column.
+When UCVM adds an external GTL to the CVM-H model, the combined_data columns return the results.
 
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5,elygtl:ely -z 0,350 < ucvm_socal_test_pts.txt > cvms5_elygtl_res.txt
