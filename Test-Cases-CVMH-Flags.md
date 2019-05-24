@@ -13,7 +13,7 @@ cvmh_param=USE_GTL,False
 #
 </pre>
 
-## USE_GTL flag
+### USE_GTL flag
 We expect that Vs values in the top 300m will be lower for sites when the USE_GTL flag is set to true.
 
 <pre>
