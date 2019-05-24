@@ -27,5 +27,4 @@
     12. [Test Cases ucvm.conf](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-ucvm.conf-Flags)
     13. [Test Cases ucvm_query](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-ucvm_query)
     14. [Test Cases Vs30 Map](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Vs30-Map)
-    15. [Test Cases Poisson Values](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Poisson-Values)
 8. [Troubleshooting](https://github.com/SCECcode/UCVMC/wiki/Troubleshooting)
