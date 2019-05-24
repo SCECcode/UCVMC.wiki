@@ -91,7 +91,8 @@ with GTL 'on',
 The CVM-S4.26 model can add the Ely-Jordan GTL as an external modification.
 
 <pre>
-./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5,elygtl:ely -z 0,350 < ucvm_socal_test_pts.txt > cvms5_elygtl_res.txt
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvms5,elygtl:ely -z 0,350 < ./tests/inputs/test_latlons_socal_pts.txt > cvms5_elygtl_res.txt
 </pre>
 
-* [CVM-S4.26 with external GTL added](http://hypocenter.usc.edu/research/ucvmc/cvm_4_26/cvms5_elygtl_res.txt)
+* [CVM-S4.26 with external GTL added](
+https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testCVMcvms5/cvms5_elygtl_res.txt)
