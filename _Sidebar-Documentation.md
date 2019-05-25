@@ -18,6 +18,7 @@
     3. [Test Cases CVM S4.26](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-CVM-S4.26)
     4. [Test Cases CVM-H](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-CVMH-Flags)
     5. [Test Cases Model Tiling](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Tiling)
+    6. [Test Cases basin_query_mpi_complete](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-basin_query_mpi_complete)
     6. [Test Cases External CVMs](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-External-CVM-Interfaces)   
     7. [Test Cases Invalid Points](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Invalid-Points)
     8. [Test Cases ucvm2mesh mpi](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-ucvm2mesh-mpi)
