@@ -41,11 +41,11 @@ Baseline CVMS5 with no internal or external GTLs,
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cvms5_noGTL.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cvms5_noGTL.png)
 
-With z-range from 0 to 350,
+With external Elgtl GTL and z-range from 0 to 350,
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cvms5_noGTL_elygtl_full.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cvms5_noGTL_elygtl_full.png)
 
-With z-range from 200 to 350,
+With external Elygtl GTL and z-range from 200 to 350,
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cvms5_noGTL_elygtl_part.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cvms5_noGTL_elygtl_part.png)
 
