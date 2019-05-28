@@ -7,7 +7,6 @@
 5. [List of Commands](https://github.com/SCECcode/UCVMC/wiki/List-of-Commands)
    1. [Manual Pages](https://github.com/SCECcode/UCVMC/wiki/Manual-Pages)
    2. [Basic UCVM Commands](https://github.com/SCECcode/UCVMC/wiki/Command-Reference)
-   3. [UCVM2Mesh](https://github.com/SCECcode/UCVMC/wiki/UCVM2Mesh)
 6. [Query by Elevation or Depth](https://github.com/SCECcode/UCVMC/wiki/Query-By-Elevation-Versus-Query-By-Depth)
 7. [Plotting Examples](https://github.com/SCECcode/UCVMC/wiki/Plotting-Examples)
     1. [Colorscale](https://github.com/SCECcode/UCVMC/wiki/Plotting-Colorscale)
