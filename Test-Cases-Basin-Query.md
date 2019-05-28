@@ -1,6 +1,6 @@
-## Basin Query set
+## Basin Query 
 
-There are 3 different basin query calls in UCVM, basin_query, basin_query_mpi, and basin_query_mpi_complete. The query is to determine at which depth do the Vs values
+There are 3 different basin query programs in UCVM, basin_query, basin_query_mpi, and basin_query_mpi_complete. The query is to determine at which depth do the Vs values
 exhibit an 'upward' crossing behavior with the target threshold value supplied by the user.
 
 basin_query accepts latlons and returns 3 depth values tuple that is, first-crossing,
