@@ -120,6 +120,28 @@ When query returns no data, the returning value would be negative.
 
 </pre>
 
+### basin_query_mpi_complete
+
+The five crossing algorithms of basin_query_mpi_complete,
+
+1. First Crossing -- If there is no crossing, return -1 or else return
+  the first upward crossing's depth
+
+2. Second or First Crossing -- If there is no crossing, return -1. If there
+  are more than one crossing, return the 2nd to the first or else return
+  the depth of the first crossing
+
+3. Last Crossing -- If there is no crossing, return -1 or return the last
+  upward crossing's depth
+
+4. Second only Crossing -- If there is no crossing or less than 2 crossings,
+  return -1. Return the 2nd crossing depth even if there is more than 2
+  crossings.
+
+5. Last but not Second or First Crossing -- If there is no crossing or there
+  are less than or equal to 2 crossings, return -1, or return the last
+  crossing's depth
+
 ### how to run basin_query_mpi_complete
 
 <pre>
@@ -142,27 +164,6 @@ and to plot the output data files,
  -e "(first or second crossing)" -b 33.349998,-123.000000 
  -u 39.355000,-115.245003 -c cca -s 0.005000 -x 1551 -y 1201
 </pre>
-
-
-### The five crossing algorithms
-
-1. First Crossing -- If there is no crossing, return -1 or else return
-  the first upward crossing's depth
-
-2. Second or First Crossing -- If there is no crossing, return -1. If there
-  are more than one crossing, return the 2nd to the first or else return
-  the depth of the first crossing
-
-3. Last Crossing -- If there is no crossing, return -1 or return the last
-  upward crossing's depth
-
-4. Second only Crossing -- If there is no crossing or less than 2 crossings,
-  return -1. Return the 2nd crossing depth even if there is more than 2
-  crossings.
-
-5. Last but not Second or First Crossing -- If there is no crossing or there
-  are less than or equal to 2 crossings, return -1, or return the last
-  crossing's depth
 
 
 ### The raw crossing result file
