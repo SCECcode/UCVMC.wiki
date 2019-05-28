@@ -1,10 +1,13 @@
 ## ucvm2mesh
-## ucvm2mesh
+
+There are 3 different ucvm2mesh mesh building programs in UCVMC, ucvm2mesh, ucvm2mesh_mpi, and ucvm2mesh_mpi_layer.  A serial version and two mpi-based versions.
+They all use the same configuration file but the serial version ignores information
+about the cores.
 
 ### ucvm2mesh_mpi configuration files
 There are two inter-related configuration files used in the ucvm2mesh-mpi software. One file is the ucvm2mesh.conf, the other is the job submission script, that runs ucvm2mesh on a cluster. Examples of these two script are below:
 
-A key constraint: the ucvm2mesh configuration file specifies the partitioning of grid among processor (as px, py, pz). The number of processes that are requested in the mpi job submission needs to be the product of these three values (e.g. example below (2 * 2 * 5) = 20). If the mpi job submission script requests more or less processes (aka tasks) than this number, the system exits with a configuration error.
+A key constraint: the ucvm2mesh configuration file specifies the partitioning of grid among processor (as px, py, pz). The number of processes that are requested in the mpi job submission needs to be the product of these three values (e.g. example below (2 * 2 * 5) = 20) or divisible by the product of these threes values. If the mpi job submission script requests more or less processes (aka tasks) than this number, or not divisible by this number, the system exits with a configuration error.
 
 #### example ucvm2mesh.conf
 <pre>
@@ -53,7 +56,7 @@ scratch=/staging/scratch
 
 Then, the associate mpi job submission script must request the same number of processes. USC HPC, where we test ucvmc uses the slurm job manager. The following job manager script:
 
-ucvm2mesh.slurm
+#### ucvm2mesh.slurm
 
 <pre>
 -bash-4.2$ more *.slurm
@@ -74,12 +77,6 @@ srun -v --mpi=pmi2 /auto/scec-00/maechlin/ucvmc/bin/ucvm2mesh_mpi -f /auto/scec-
 </pre>
 
 ### Installing and Running UCVM2mesh_mpi
-<pre>
-1.	Building and running UCVMC v171:
-We built and ran UCVMC v17.1 on USC hpc. We re-built it using openmpi libraries and used updated job submit scripts for slurm. 
-- Examples of how to run ucvm2mesh_mpi are in my directory at 
-- /home/scec-00/maechlin/ucvmc_mpi_testing/testcase6/
-- There is a ucvm2mesh.conf and a makemesh.slurm which run successful for small meshes.
 
 We tested ucvm2mesh and ucvm2mesh_mpi on small meshes and confirmed they produce the identical grid and media file results. So the rest of our testing was with ucvm2mesh_mpi.
 
