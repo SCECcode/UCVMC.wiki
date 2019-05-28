@@ -37,7 +37,15 @@ Plotting depth profile with varying parameters..
 ./plot_depth_profile.py -s 34,-118 -b 0  -e 1000 -d vs -v 50 -c cvms5,elygtl:ely -z 200,350 -o cvms5_noGTL_elygtl_part.png 
 </pre>
 
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cvms5_noGTL.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cvms5_noGTL.png)
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cvms5_noGTL_elygtl_full.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cvms5_noGTL_elygtl_full.png)
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cvms5_noGTL_elygtl_part.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cvms5_noGTL_elygtl_part.png)
+
 Using internal GTL in cvms5 (use_gtl=on),
 <pre>
 ./plot_depth_profile.py -s  4,-118 -b 0  -e 1000 -d vs -v 50 -c cvms5 -z 0,350 -o cvms5_GTL.png
 </pre>
+
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cvms5_GTL.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cvms5_GTL.png)
