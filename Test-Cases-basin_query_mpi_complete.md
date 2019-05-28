@@ -35,9 +35,28 @@ and to plot the output data files,
 </pre>
 
 
-## The five algorithms
+### The five crossing algorithms
 
-## The raw crossing result file
+*First Crossing -- If there is no crossing, return -1 or else return
+  the first upward crossing's depth
+
+*Second or First Crossing -- If there is no crossing, return -1. If there
+  are more than one crossing, return the 2nd to the first or else return
+  the depth of the first crossing
+
+*Last Crossing -- If there is no crossing, return -1 or return the last
+  upward crossing's depth
+
+*Second only Crossing -- If there is no crossing or less than 2 crossings,
+  return -1. Return the 2nd crossing depth even if there is more than 2
+  crossings.
+
+*Last but not Second or First Crossing -- If there is no crossing or there
+  are less than or equal to 2 crossings, return -1, or return the last
+  crossing's depth
+
+
+### The raw crossing result file
 
 An Ascii file of top 3 crossings plus the last crossing per grid point within ROI region. This result file can be post processed to determine the best strategy to use in selecting the suitable crossing to use.
 
