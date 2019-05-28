@@ -1,11 +1,13 @@
+# ... UNDER REVEIW ...
+
 ## ucvm2mesh
 
 There are 3 different ucvm2mesh mesh building programs in UCVMC, ucvm2mesh, ucvm2mesh_mpi, and ucvm2mesh_mpi_layer.  A serial version and two mpi-based versions.
 They all use the same configuration file but the serial version ignores information
 about the cores.
 
-### ucvm2mesh_mpi configuration files
-There are two inter-related configuration files used in the ucvm2mesh-mpi software. One file is the ucvm2mesh.conf, the other is the job submission script, that runs ucvm2mesh on a cluster. Examples of these two script are below:
+### ucvm2mesh configuration files
+There are two inter-related configuration files used in the mpi versions. One file is the ucvm2mesh.conf, the other is the job submission script, that runs ucvm2mesh on a cluster. Examples of these two script are below:
 
 A key constraint: the ucvm2mesh configuration file specifies the partitioning of grid among processor (as px, py, pz). The number of processes that are requested in the mpi job submission needs to be the product of these three values (e.g. example below (2 * 2 * 5) = 20) or divisible by the product of these threes values. If the mpi job submission script requests more or less processes (aka tasks) than this number, or not divisible by this number, the system exits with a configuration error.
 
