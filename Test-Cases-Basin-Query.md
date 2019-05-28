@@ -6,11 +6,11 @@ exhibit an 'upward' crossing behavior with the target threshold value supplied b
 basin_query accepts latlons and returns 3 depth values tuple that is, first-crossing,
 second crossing and the last crossing with the threshold.
 
-basin_query_mpi accepts a bottom-left most latlon and a x and a y numbers of point and
-determines a region-of-interest(ROI) and return a first-cross datafile for the whole
+basin_query_mpi accepts a bottom-left most latlon and a x and a y values in Lon, lat directions to
+determine a region-of-interest(ROI) and return a first-cross datafile for the whole
 region. This is of special interest when the size of ROI and/or result data is too great to fit on a single processor.
 
-basin_query_mpi_complete expands original basin_query_mpi with five different crossing algorithms and returns five different set of crossing depth, and in addition, the complete result data(optional)and a metadata file for the run in json format is saved.
+basin_query_mpi_complete expands original basin_query_mpi with five different crossing algorithms and returns five different set of crossing depth datafile, and in addition, the complete result data(optional)and a metadata file for the query command in json format is saved.
 
 ### basin_query
 
