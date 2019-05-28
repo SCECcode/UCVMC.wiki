@@ -37,17 +37,17 @@ and to plot the output data files,
 
 ### The five crossing algorithms
 
-*First Crossing -- If there is no crossing, return -1 or else return
+1. First Crossing -- If there is no crossing, return -1 or else return
   the first upward crossing's depth
 
-*Second or First Crossing -- If there is no crossing, return -1. If there
+2. Second or First Crossing -- If there is no crossing, return -1. If there
   are more than one crossing, return the 2nd to the first or else return
   the depth of the first crossing
 
-*Last Crossing -- If there is no crossing, return -1 or return the last
+3. Last Crossing -- If there is no crossing, return -1 or return the last
   upward crossing's depth
 
-*Second only Crossing -- If there is no crossing or less than 2 crossings,
+4. Second only Crossing -- If there is no crossing or less than 2 crossings,
   return -1. Return the 2nd crossing depth even if there is more than 2
   crossings.
 
