@@ -51,7 +51,7 @@ and to plot the output data files,
   return -1. Return the 2nd crossing depth even if there is more than 2
   crossings.
 
-*Last but not Second or First Crossing -- If there is no crossing or there
+5. Last but not Second or First Crossing -- If there is no crossing or there
   are less than or equal to 2 crossings, return -1, or return the last
   crossing's depth
 
