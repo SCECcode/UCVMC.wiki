@@ -279,9 +279,11 @@ qs = 50.0 * (vs / 1000.0);
 qp = 2.0 * qs;
 </pre>
 
-### Impact of Vertex/Center:
+### Additional Notes
 
-The Vertex setting sets the origin at exactly the given point, while Center setting moves the lat/lon point to the center of the cell and queries properties there. For example, given a origin at 34.00, -118,0, these two grid files are produced:
+A few other things we learned in our testing.
+
+-	Impact of Vertex/Center. The Vertex setting sets the origin at exactly the given point, while Center setting moves the lat/lon point to the center of the cell and queries properties there. For example, given a origin at 34.00, -118,0, these two grid files are produced:
 
 Center result:
 <pre>
@@ -297,29 +299,30 @@ Vertex  result:
 2, 0 : -117.978346, 34.000174
 </pre>
 
-### Orientation of x, y and z:
-
-Negative rotation is clockwise, which is consistent with the source code comments that say “ proj rotation angle in degrees, (+ is counter-clockwise)”
+-	Orientation of x, y and z. Negative rotation is clockwise, which is consistent with the source code comments that say “ proj rotation angle in degrees, (+ is counter-clockwise)”
 
 A test mesh with 1km spacing, Center mesh, and dimensions of x=40pt, y=20pts, z=10pts and different rotations is tested:
 
 no rotation end points:
+<pre>
 0, 0 : -117.994639, 34.004553
 39, 19 : -117.573488, 34.178591
+<pre>
 
 negative 90 rotation end points:
+<pre>
 0, 0 : -117.994534, 33.995535
 39, 19 : -117.785601, 33.64531
+</pre>
 
 postive 90 rotation end points:
+<pre>
 0, 0 : -118.005467, 34.004465
 39, 19 : -118.216216, 34.354259
+</pre>
 
 This is one result that I have concerns about. As expected, the three end points form right angles, but they do not look east/west or north/south as expected. Possibly the projection is making these look like they are not east/west, but this is what we got.
 
-### Additional Notes
-
-A few other things we learned in our testing.
 
 -	If we tried to query for a point, and none of the velocity model had data for that point, ucvm2mesh-mpi exited with an error. For this reason, when querying cvms5 (aka cvm-s4.26 which has no background model) we needed to add a background model in our model list, to build our example meshes.
 
