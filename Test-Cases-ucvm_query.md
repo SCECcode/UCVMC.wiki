@@ -12,9 +12,15 @@ We called CVM-H through ucvm_query by depth this way:
 ./bin/ucvm_query -f ./conf/ucvm.conf -m cvmh -c gd < ./tests/inputs/test_latlons_socal_pts.txt > ucvm_cvmh_depth_results.txt
 </pre>
 
-We posted the resulting material properties file on a SCEC Website at:
-* [UCVM Queries CVM-H by elevation w/ elevation input file] (http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmh_ge_gd/ucvm_cvmh_elev_results.txt)
-* [UCVM Queries CVM-H Query by depth w/ depth input file] (http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmh_ge_gd/ucvm_cvmh_depth_results.txt)
+* [Input Points for socal locations by depth](http://github.com/SCECcode/UCVMC/blob/master/test/inputs/test_latlons_socal_pts.txt)
+
+* [Input Points for socal locations by elevation](http://github.com/SCECcode/UCVMC/blob/master/test/inputs/test_latlons_socal_pts.txt)
+
+The resulting material properties file:
+* [UCVM Queries CVM-H by elevation w/ elevation input file] 
+(http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testUCVMQuery/ucvm_cvmh_elev_results.txt)
+* [UCVM Queries CVM-H Query by depth w/ depth input file] 
+(http://hypocenter.usc.edu/(http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testUCVMQuery/ucvm_cvmh_depth_results.txt)
 
 ### Show that each UCVM model returns values within its defined geographical region.
 
