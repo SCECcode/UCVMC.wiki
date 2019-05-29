@@ -183,6 +183,7 @@ exit 0
 
 An useful summary is produced when ucvm2mesh_mpi and ucvm2mesh_mpi_layer completes. This summary includes the max, min vs, mp and the point where they are found.
 
+<pre>
 With MinVS and MinVS to to 0 (updated ucvm2mesh.conf to set min vp and min vs to 0)
 [0] Max Vp: 8530.947266 at
 [0]	i,j,k : 237, 53, 14
@@ -198,7 +199,7 @@ With MinVS and MinVS to to 0 (updated ucvm2mesh.conf to set min vp and min vs to
 [0]	i,j,k : 204, 110, 0
 [0] Min Ratio: 1.414214 at
 [0]	i,j,k : 125, 62, 0
-
+</pre>
 
 ### Output file formats
 
