@@ -1,5 +1,3 @@
-# ... UNDER REVEIW ...
-
 ## ucvm2mesh
 
 A general solution for creating a large mesh is to partition a target 3D mesh into a regular grid with smaller segments. The segments are then processed in a divide-and-conquer manner and the results are gathered into a single file.
@@ -349,5 +347,5 @@ We generated a mesh and ran mesh_check and it returned:
 -bash-4.2$ ../ucvmc/bin/mesh_check mesh_cvmsi_ijk32_2000m_mpi.media IJK-32
 Record size is 32 bytes
 Opening input file mesh_cvmsi_ijk32_2000m_mpi.media
-</pre>
 Checked 2380800 vals total
+</pre>
