@@ -18,7 +18,7 @@ We called CVM-H through ucvm_query by depth this way:
 
 The resulting material properties file:
 * [UCVM Queries CVM-H by elevation w/ elevation input file](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testUCVMQuery/ucvm_cvmh_elev_results.txt)
-* [UCVM Queries CVM-H Query by depth w/ depth input file](http://hypocenter.usc.edu/(http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testUCVMQuery/ucvm_cvmh_depth_results.txt)
+* [UCVM Queries CVM-H Query by depth w/ depth input file](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testUCVMQuery/ucvm_cvmh_depth_results.txt)
 
 ### Show that each UCVM model returns values within its defined geographical region.
 
