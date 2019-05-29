@@ -31,7 +31,7 @@ The grd.out file is used as input to the make_mesh.py script. That script inputs
 *  MIN_LAT=26.0
 *  MAX_LAT=46.0
 
-*  [http://hypocenter.usc.edu/research/ucvmc/cross_sections/Test_Grid_32M_Pts.png Test Grid Coverage Region]
+* [Test Grid Coverage Region](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testMeshGrid/Test_Grid_32M_Pts.png)
 
 ### make_mesh.py
 This utility will input the out.grd file, and query each velocity model and time the results.
