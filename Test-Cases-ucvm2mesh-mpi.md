@@ -1,13 +1,14 @@
 ## ...UNDER REVIEW...
 ### Testing ucvm2mesh-mpi and ucvm2mesh
-There are two mesh building codes in UCVMC, a serial version and a mpi-based version. They both use the same configuration files, but the serial version ignores information about the cores.
 
-ucvm2mesh and ucvm2mesh-mpi utilities are advanced features of ucvm and the documentation is limited. In this section, we describe several details of ucvm2mesh that may help these advanced users get useful results from this code.
+There are serial and mpi versions of mesh building utilities. ucvm2mesh, ucvm2mesh_mpi
+and ucvm2mesh_mpi_layer utilities are advanced features of ucvm and the documentation is limited. In this section, we describe several details of ucvm2mesh that may help these advanced users get useful results from this code.
 
 ### General Information
 - there a manual pages for many of the codes
 [[https://github.com/SCECcode/UCVMC/wiki/Manual-Pages]]
-
+-- there are working examples in the UCMC src codes
+[[https://github.com/SCECcode/UCVMC/examples/programs/mesh]]
 - there is a compiled in 10000 node limit
 - mesh format ijk32 includes qp, and qs values based on this formula /* Qp/Qs via Kim Olsen */
   qs = 50.0 * (vs / 1000.0);
@@ -30,7 +31,7 @@ ucvm2mesh and ucvm2mesh-mpi utilities are advanced features of ucvm and the docu
 [0]	i,j,k : 127, 58, 0
 
 ### Test Case 1:
-Confirm that the ucvm2mesh and ucvm2mesh-mpi produce the same results. Thhen print the mesh point using dumpgrid.py and compare the media files using diff.
+Confirm that the ucvm2mesh and ucvm2mesh-mpi produce the same results. Then print the mesh point using dumpgrid.py and compare the media files using diff.
 
 Config: small region, no rotation, x=40,y=20,z=10 ,vertex center, 8000 pts, 1km spacing
 
@@ -349,12 +350,12 @@ This correctly matches the number of nodes product (384 * 248 * 25) = 2380800
 
 ### mesh utilities
 Meshing utilities in UCVM include
-- mesh-strip field from ijk32 to make an ijk12 output file.
-- mesh-op seems to combine (or difference) two meshes
-- mesh-check will look for negative values and other problems
+- mesh_strip field from ijk32 to make an ijk12 output file.
+- mesh_op seems to combine (or difference) two meshes
+- mesh_check will look for negative values and other problems
 
-### mesh-check
--bash-4.2$ ../ucvmc/bin/mesh-check mesh_cvmsi_ijk32_2000m_mpi.media IJK-32
+### mesh_check
+-bash-4.2$ ../ucvmc/bin/mesh_check mesh_cvmsi_ijk32_2000m_mpi.media IJK-32
 Record size is 32 bytes
 Opening input file mesh_cvmsi_ijk32_2000m_mpi.media
 Checked 2380800 vals total
