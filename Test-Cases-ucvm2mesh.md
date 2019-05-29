@@ -176,17 +176,37 @@ echo "Jobs done"
 exit 0
 </pre>
 
+
+### Run Summary
+
+An useful summary is produced when ucvm2mesh_mpi and ucvm2mesh_mpi_layer completes. This summary includes the max, min vs, mp and the point where they are found.
+
+With MinVS and MinVS to to 0 (updated ucvm2mesh.conf to set min vp and min vs to 0)
+[0] Max Vp: 8530.947266 at
+[0]	i,j,k : 237, 53, 14
+[0] Max Vs: 5225.743652 at
+[0]	i,j,k : 237, 54, 13
+[0] Max Rho: 3174.164062 at
+[0]	i,j,k : 119, 60, 15
+[0] Min Vp: 283.636932 at
+[0]	i,j,k : 204, 110, 0
+[0] Min Vs: 138.720001 at
+[0]	i,j,k : 194, 82, 0
+[0] Min Rho: 1909.786255 at
+[0]	i,j,k : 204, 110, 0
+[0] Min Ratio: 1.414214 at
+[0]	i,j,k : 125, 62, 0
+
+
 ### Output file formats
 
 Two output files are generated from ucvm2mesh, ucvm2mesh_mpi and ucvm2mesh_mpi_layer, a output grid file and a mesh file (or media file).
 
-The grid file contains the I j and lat lon values in the mesh. There is a utility called dumpgridp.py in the ucvmc scripts directory that will read the grid file and print the I,j values and the associated lat,lon values.
+### grid file
 
-#### grid file
+The grid file contains the I J and lat lon values in the mesh.
 
-The grid file contains the I j and lat lon values in the mesh.
-
-The dump_grid.py utility reads in grid file and dumps the i j values, and the lat/lon values
+The dump_grid.py utility reads in grid file and dumps the I J values, and the lat/lon values
 
 <pre>
 ./dumpgrid.py mesh_bbp1d_ijk12_2000m.grid 384 248
@@ -237,39 +257,48 @@ typedef struct mesh_ijk32_t {
 } mesh_ijk32_t;
 </pre>
 
-The SORD output format, produces three files. Each file is apparently only one material property value, and has no ijk values, written like this:
+The SORD output format, produces three files. Each file contains only one type of material property value, and has no ijk values, written like this:
 
+<pre>
 case MESH_FORMAT_SORD:
 for (i = 0; i < node_count; i++) {
       ptr1_sord[i].val = nodes[i].vp;
       ptr2_sord[i].val = nodes[i].vs;
       ptr3_sord[i].val = nodes[i].rho;
     }
+</pre>
 
-For the mesh format ijk-32 includes qp, and qs values based on this formula /* Qp/Qs via Kim Olsen */
+For the mesh format ijk-32 includes qp, and qs values based on this formula 
+/* Qp/Qs via Kim Olsen */
+
+<pre>
 qs = 50.0 * (vs / 1000.0);
 qp = 2.0 * qs;
+</pre>
 
-Also, we noted that if a undefined file format is given (e.g. if you leave out the dash in a string like IJK-12) the code complains, but doesn’t exit, and it will run till it is killed by the wall clock timer.
+### Impact of Vertex/Center:
 
-3.	Impact of Vertex/Center:
-
-My explanation on the call for vertex, center was wrong. Testing shows that Vertex setting sets the origin at exactly the given point, while Center setting moves the lat/lon point to the center of the cell and queries properties there. For example, given a origin at 34.00, -118,0, these two grid files are produced:
+The Vertex setting sets the origin at exactly the given point, while Center setting moves the lat/lon point to the center of the cell and queries properties there. For example, given a origin at 34.00, -118,0, these two grid files are produced:
 
 Center result:
+<pre>
 0, 0 : -117.994639, 34.004553
 1, 0 : -117.983811, 34.004640
 2, 0 : -117.972984, 34.004726
+</pre>
 
 Vertex  result:
+<pre>
 0, 0 : -118.000000, 34.000000
 1, 0 : -117.989173, 34.000088
 2, 0 : -117.978346, 34.000174
-4.	Orientation of x, y and z:
+</pre>
 
-We setup some small scale meshes, with and without rotations, with a different number of points in each direction. Our tests indicate negative rotation is clockwise, which is consistent with the source code comments that say “ proj rotation angle in degrees, (+ is counter-clockwise)”
+### Orientation of x, y and z:
 
-We setup a mesh with 1km spacing, Center mesh, and dimensions of x=40pt, y=20pts, z=10pts and tried different rotations:
+Negative rotation is clockwise, which is consistent with the source code comments that say “ proj rotation angle in degrees, (+ is counter-clockwise)”
+
+A test mesh with 1km spacing, Center mesh, and dimensions of x=40pt, y=20pts, z=10pts and different rotations is tested:
 
 no rotation end points:
 0, 0 : -117.994639, 34.004553
@@ -285,29 +314,11 @@ postive 90 rotation end points:
 
 This is one result that I have concerns about. As expected, the three end points form right angles, but they do not look east/west or north/south as expected. Possibly the projection is making these look like they are not east/west, but this is what we got.
 
-5.	Additional Notes:
+### Additional Notes
 
 A few other things we learned in our testing.
 
 -	If we tried to query for a point, and none of the velocity model had data for that point, ucvm2mesh-mpi exited with an error. For this reason, when querying cvms5 (aka cvm-s4.26 which has no background model) we needed to add a background model in our model list, to build our example meshes.
-
--	Ucvm2mesh_mpi produces a useful summary about the mesh it just produced when it completes. This summary includes the max, min vs, mp and the point where they are found.
-
-With MinVS and MinVS to to 0 (updated ucvm2mesh.conf to set min vp and min vs to 0)
-[0] Max Vp: 8530.947266 at
-[0]	i,j,k : 237, 53, 14
-[0] Max Vs: 5225.743652 at
-[0]	i,j,k : 237, 54, 13
-[0] Max Rho: 3174.164062 at
-[0]	i,j,k : 119, 60, 15
-[0] Min Vp: 283.636932 at
-[0]	i,j,k : 204, 110, 0
-[0] Min Vs: 138.720001 at
-[0]	i,j,k : 194, 82, 0
-[0] Min Rho: 1909.786255 at
-[0]	i,j,k : 204, 110, 0
-[0] Min Ratio: 1.414214 at
-[0]	i,j,k : 125, 62, 0
 
 -	When you specify a min Vs and min Vp, ucvm2mesh-mpi only checks the min Vs value. If it finds Vs lower than the min Vs, it sets both the Vs and Vp to the min values specified in the ucvm2mesh config file.
 
