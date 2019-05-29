@@ -103,7 +103,7 @@ This script produces a plot for each cvm:
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/horizontal-cca.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/horizontal-cca.png)
 
 
-## make_bicolor_plot.py Result
+### make_bicolor_plot.py Result
 
 The following commands will produce plots in bi-color colormap with user selected gating point (default is 2500m)
 
