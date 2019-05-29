@@ -121,7 +121,7 @@ We will use a point outside of the define CVM-S4 region. We will use the Phoenix
 * [Results from CVM-S4 for Points outside of defined Region](
 http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/cvmsi_bkg_res.txt)
 
-Plotting the cross section across the region,
+Plotting the cross section across the region and now the right side of cross section plot this used to be empty is now filled with the interpolated background 1D values,
 <pre>
 ./plot_cross_section.py -b 33.5,-118 -u 33.5,-112.1 -h 1000 -v 100 -d vs -c cvmsi -a s -s 0.0 -e 20000 -o cvmsi_1d.png
 </pre>
