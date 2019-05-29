@@ -7,7 +7,7 @@ The input file, test_latlons_1d_pts.txt is a list of lat/lon with depths from 0 
 ./bin/ucvm_query -f ./conf/ucvm.conf -m 1d < ./tests/inputs/test_latlons_1d_pts.txt > 1d_res.txt
 </pre>
 
-* [Input Points for 1D models](http://github.com/SCECcode/UCVMC/blob/master/documentation/test/inputs/test_latlons_1d_pts.txt)
+* [Input Points for 1D models](http://github.com/SCECcode/UCVMC/blob/test/inputs/test_latlons_1d_pts.txt)
 * [Test results for SCEC 1D default](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/test1DModels/1d_res.txt)
 
 The depth plot of 1D model shows smoothly varying material properties between each defined layer.
