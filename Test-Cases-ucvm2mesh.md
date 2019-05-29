@@ -307,7 +307,7 @@ no rotation end points:
 <pre>
 0, 0 : -117.994639, 34.004553
 39, 19 : -117.573488, 34.178591
-<pre>
+</pre>
 
 negative 90 rotation end points:
 <pre>
@@ -328,20 +328,26 @@ This is one result that I have concerns about. As expected, the three end points
 
 -	When you specify a min Vs and min Vp, ucvm2mesh-mpi only checks the min Vs value. If it finds Vs lower than the min Vs, it sets both the Vs and Vp to the min values specified in the ucvm2mesh config file.
 
+<pre>
 if (vs < vs_min)
 {
 	vs = vs_min;
 	vp = vp_min;
 }
+</pre>
 
 -	There is a mesh_check utility in the distribution. It checks to make sure that each record in the file is of the correct size. Furthermore, it checks to make sure that each value is not NaN, infinity, or negative.
 
+<pre>
   printf("Usage: %s input format\n\n",arg);
   printf("input: path to the input file\n");
   printf("format: format of file, IJK-12, IJK-20, IJK-32\n\n");
+</pre>
 
 We generated a mesh and ran mesh_check and it returned:
+<pre>
 -bash-4.2$ ../ucvmc/bin/mesh_check mesh_cvmsi_ijk32_2000m_mpi.media IJK-32
 Record size is 32 bytes
 Opening input file mesh_cvmsi_ijk32_2000m_mpi.media
+</pre>
 Checked 2380800 vals total
