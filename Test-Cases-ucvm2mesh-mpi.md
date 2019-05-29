@@ -44,7 +44,8 @@ The *.media files are compared and there are no differences.
 
 ### Test Case 2:
 Determine impact of center, and vertex settings in. Show that the query point changes slightly depending in this setting
-Config A: Case A: small region, no rotation, x=40,y=20,z=10 ,vertex center, 1km spacing
+
+Config A: small region, no rotation, x=40,y=20,z=10 ,vertex center, 1km spacing
 
 The number of mesh points is the same for Center or Vertex. The dumpgrid.py shows that the mesh points are slightly different.
 The results also show the indices order in the output file with fast x, y, z
