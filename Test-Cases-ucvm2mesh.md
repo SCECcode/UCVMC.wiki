@@ -86,7 +86,7 @@ srun -v --mpi=pmi2 /auto/scec-00/maechlin/ucvmc/bin/ucvm2mesh_mpi -f /auto/scec-
 
 ## ucvm2mesh_mpi_layer
 
-When a mesh is enormous and fail to complete in a reasonable limit set by the cluster
+When a mesh is enormous and fails to complete in a reasonable limit set by the cluster
 administrator, the mesh building generation needs to be decompose into more manageable
 size. Another mpi-based mesh building tool, ucvm2mesh_mpi_layer allow a mpi process to
 take on multiple rank tasks (one after another) and also allow the user to define a
