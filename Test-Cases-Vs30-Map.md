@@ -10,7 +10,7 @@ In addition to the png plot, a metadata file of the run and an output data file 
 display parameters to create a new png plot base on the same set of input data.
 
 <pre>
- -bash-4.2$ ./plot_vs30_map.py -b 30.5,-126.0 -u 42.5,-112.5 -s 0.1 -a s -c cs173 -o vs30_cs173_map.png
+ -bash-4.2$ ./plot_vs30_map.py -b 30.5,-126.0 -u 42.5,-112.5 -s 0.2 -a s -c cs173 -o vs30_cs173_map.png
 
 Using parameters:
 
@@ -19,7 +19,7 @@ datafile  =  NoneUsing parameters:
 lat1  =  30.5
 lat2  =  42.5
 color  =  s
-spacing  =  0.1
+spacing  =  0.2
 outfile  =  vs30_cs173h_map.png
 cvm  =  cs173h
 lon1  =  -126.0
@@ -34,7 +34,7 @@ Retrieving data. Please wait...
 Run plot_vs30_map.py with input data set generated in the earlier example, and re-create map with discrete color scale.
 
 <pre>
--bash-4.2$ ./plot_vs30_map.py -b 30.5,-126.0 -u 42.5,-112.5 -s 0.1 -a d -c cs173 -o vs30_cs173h_d_map.png -f vs30_cs173h_data.bin
+-bash-4.2$ ./plot_vs30_map.py -b 30.5,-126.0 -u 42.5,-112.5 -s 0.2 -a d -c cs173 -o vs30_cs173h_d_map.png -f vs30_cs173h_data.bin
 </pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testVs30Map/vs30_cs173h_d_map.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testVs30Map/vs30_cs173h_d_map.png)
