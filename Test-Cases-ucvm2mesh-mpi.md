@@ -1,5 +1,5 @@
-## ...UNDER REVIEW...
-### Testing ucvm2mesh-mpi and ucvm2mesh
+
+## Testing ucvm2mesh-mpi
 
 There are serial and mpi versions of mesh building utilities. ucvm2mesh, ucvm2mesh_mpi
 and ucvm2mesh_mpi_layer utilities are advanced features of ucvm and the documentation is limited. In this section, we describe several details of ucvm2mesh that may help these advanced users get useful results from this code.
