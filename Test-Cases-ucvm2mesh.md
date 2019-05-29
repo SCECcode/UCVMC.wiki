@@ -2,21 +2,23 @@
 
 ## ucvm2mesh
 
-There are 3 different ucvm2mesh mesh building programs in UCVMC, ucvm2mesh, ucvm2mesh_mpi, and ucvm2mesh_mpi_layer.  A serial version and two mpi-based versions.
+A general solution for creating a large mesh is to partition a target 3D mesh into a regular grid with smaller segments. The segments are then processed in a divide-and-conquer manner and the results are gathered into a single file.
+
+There are 3 different mesh building programs in UCVMC, ucvm2mesh, ucvm2mesh_mpi, and ucvm2mesh_mpi_layer, a serial version and two mpi-based versions.
 They all use the same configuration file but the serial version ignores information
 about the cores.
 
-### ucvm2mesh configuration files
-There are two inter-related configuration files used in the mpi versions. One file is the ucvm2mesh.conf, that is also used by the serial version of ucvm2mesh, and the other is the job submission script, that runs mesh generation on a cluster. Examples of these two scripts are below:
+There are two inter-related configuration files used in the mpi versions. One file is the ucvm2mesh.conf, which is shared with the serial version of ucvm2mesh, the other is the job submission script, that runs ucvm2mesh_mpi or ucvm2mesh_mpi_layer on a cluster. Examples of these two scripts are below:
 
-A key constraint: the ucvm2mesh configuration file specifies the partitioning of grid among processor (as px, py, pz). The number of processes that are requested in the mpi job submission needs to be the product of these three values (e.g. example below (2 * 2 * 5) = 20) or divisible by the product of these threes values. If the mpi job submission script requests more or less processes (aka tasks) than this number, or not divisible by this number, the system exits with a configuration 
+### ucvm2mesh.conf
+
+A key constraint: the ucvm2mesh configuration file specifies the partitioning of grid among x,y,z-orientation (as px, py, pz). The number of cells in each dimension needs to be divisible by the partition. A unit of process or rank is defined as an unit within the grid partition.  For ucvm2mesh_mpi and ucvm2mesh_mpi_layer, the number of processes that are requested in the mpi job submission needs to be the product of these three values (e.g. example below (2 * 2 * 5) = 20) or divisible by the product of these threes values. If the mpi job submission script requests more or less processes (aka ranks) than this number, or not divisible by this number, the system exits with a configuration error.
 
 The origin of the grid is the south west corner and X axis is the horizontal before rotation.
 
+Example of ucvm2mesh.conf,
 
-#### example ucvm2mesh.conf
 <pre>
--bash-4.2$ more ucvm2mesh.conf
 # List of CVMs to query
 ucvmlist=cvmsi
 
@@ -59,12 +61,11 @@ meshtype=SORD
 scratch=/staging/scratch
 </pre>
 
-Then, the associate mpi job submission script must request the same number of processes. USC HPC, where we test ucvmc uses the slurm job manager. The following job manager script:
+The following job manager script was tested on USC HPC using the slurm job manager.
 
-#### ucvm2mesh.slurm
+### ucvm2mesh.slurm
 
 <pre>
--bash-4.2$ more *.slurm
 #!/bin/bash
 ##SBATCH -p scec
 #SBATCH --ntasks=20 #number of tasks with one per processor
@@ -78,29 +79,142 @@ Then, the associate mpi job submission script must request the same number of pr
 #SBATCH --mail-type=END
 
 cd /auto/scec-00/maechlin/ucvmc_mpi_testing
-srun -v --mpi=pmi2 /auto/scec-00/maechlin/ucvmc/bin/ucvm2mesh_mpi -f /auto/scec-00/maechlin/ucvmc_mpi_testing/ucvm2mesh.con
+srun -v --mpi=pmi2 /auto/scec-00/maechlin/ucvmc/bin/ucvm2mesh_mpi -f /auto/scec-00/maechlin/ucvmc_mpi_testing/ucvm2mesh.conf
+
 </pre>
 
-### Installing and Running UCVM2mesh_mpi
+### ucvm2mesh_mpi_layer
 
-We tested ucvm2mesh and ucvm2mesh_mpi on small meshes and confirmed they produce the identical grid and media file results. So the rest of our testing was with ucvm2mesh_mpi.
+When a mesh is enormous and fail to complete in a reasonable limit set by the cluster
+administrator, the mesh building generation needs to be decompose into more manageable
+size. Another mpi-based mesh building tool, ucvm2mesh_mpi_layer allow a mpi process to
+take on multiple rank tasks (one after another) and also allow the user to define a
+region of interest(ROI) and only works on the ranks tasks that is bounded by this ROI.
 
-2.	Output File Formats:
+A layer is defined as a group of tasks that falls within a z partition layer, ie. for pz partitions, there are pz number of layers and each layer has px * py number of rank tasks.
 
-We looked into the output files and formats, and the explanation I made on our call was wrong. The numbers are not related to significant digits in the output files.
+<pre>
+rank_per_layer = px * py
+starting_rank_layer = 1
+number_of_layers =1
+</pre>
 
-We determined that a standard ucvm2mesh_mpi run produces an output grid file, and a mesh file (also called a media file) 
+newly added command parameters :
+
+<pre>
+     -l starting_rank_layer
+     -c number_of_layers
+</pre>
+
+<pre>
+start_rank = (starting_rank_layer - 1) * rank_per_layer
+end_rank = start_rank + (number_of_layers * rank_per_layer) - 1
+</pre>
+
+Example of the La Habra mesh's ucvm2mesh.conf on NCSA's Bluewater,
+
+<pre>
+#List of CVMs to query
+ucvmlist=cvmsi
+
+# UCVM conf file
+ucvmconf=/u/sciteam/meisu/scratch/UCVMC_TEST/ucvm.conf
+
+# Gridding cell centered or vertex
+gridtype=CENTER
+
+# Spacing of cells
+spacing=20.0
+
+# Projection
+proj=+proj=utm +datum=WGS84 +zone=11
+rot=-39.9
+x0=-119.288842
+y0=34.120549
+z0=0.0
+
+# Number of cells along each dim
+nx=9000
+ny=6750
+nz=3072
+
+# Partitioning of grid among processors
+px=18
+py=18
+pz=64
+
+# Vs/Vp minimum
+vp_min=0
+vs_min=0
+
+# Mesh and grid files, format
+meshfile=/u/sciteam/meisu/scratch/UCVM_REVIEW/RESULT/bw_la_habra_mesh.media
+gridfile=/u/sciteam/meisu/scratch/UCVM_REVIEW/RESULT/bw_la_habra_mesh.grid
+meshtype=IJK-12
+
+# Location of scratch dir
+scratch=/u/sciteam/meisu/scratch
+</pre>
+
+and the submit script is,
+<pre>
+#!/bin/bash
+#PBS -l walltime=24:00:00,nodes=81:ppn=8:xe
+#PBS -A baln
+#PBS -e /u/sciteam/meisu/scratch/UCVM_REVIEW/RESULT/bw_la_habra_mesh.err
+#PBS -o /u/sciteam/meisu/scratch/UCVM_REVIEW/RESULT/bw_la_habra_mesh.out
+
+export UCVM_INSTALL_PATH=/projects/sciteam/baln/meisu/TARGET_UCVMC/install
+cp ${UCVM_INSTALL_PATH}/bin/ucvm2mesh_mpi_layer .
+
+aprun -n 648 ./ucvm2mesh_mpi_layer -f bw_la_habra_mesh.conf -l 1  -c 16 
+aprun -n 648 ./ucvm2mesh_mpi_layer -f bw_la_habra_mesh.conf -l 17 -c 16
+aprun -n 648 ./ucvm2mesh_mpi_layer -f bw_la_habra_mesh.conf -l 33 -c 16
+aprun -n 648 ./ucvm2mesh_mpi_layer -f bw_la_habra_mesh.conf -l 49 -c 16 
+
+echo "Jobs done"
+exit 0
+</pre>
+
+### Output file formats
+
+Two output files are generated from ucvm2mesh, ucvm2mesh_mpi and ucvm2mesh_mpi_layer calls, a output grid file and a mesh file(also called media file)
 
 The grid file contains the I j and lat lon values in the mesh. There is a utility called dumpgridp.py in the ucvmc scripts directory that will read the grid file and print the I,j values and the associated lat,lon values.
 
-The .media file formats include IJK-12, IJK-20, IJK-32 and SORD. I believe all mesh file formats are fast x, y, and z (although this is an assumption based on the grid file format). The formats differ by the contents for each mesh point. The size of each point depends on the size of a structure, and the structures contains different information, shown below:
+#### grid file
 
+The grid file contains the I j and lat lon values in the mesh.
+
+The dump_grid.py utility reads in grid file and dumps the i j values, and the lat/lon values
+
+<pre>
+./dumpgrid.py mesh_bbp1d_ijk12_2000m.grid 384 248
+</pre>
+
+produces,
+
+<pre>
+380, 247 : -112.506316, 33.825386
+381, 247 : -112.490418, 33.813224
+382, 247 : -112.474526, 33.801059
+383, 247 : -112.458637, 33.788893
+</pre>
+
+
+#### media file
+
+The .media file formats include IJK-12, IJK-20, IJK-32 and SORD. All mesh file formats are fast x, y, and z (although this is an assumption based on the grid file format). The formats differ by the contents for each mesh point. The size of each point depends on the size of a structure, and the structures contains different information, shown below:
+
+<pre>
 typedef struct mesh_ijk12_t {
   float vp;
   float vs;
   float rho;
 } mesh_ijk12_t;
+</pre>
 
+<pre>
 typedef struct mesh_ijk20_t {
   float vp;
   float vs;
@@ -108,7 +222,9 @@ typedef struct mesh_ijk20_t {
   float qp;
   float qs;
 } mesh_ijk20_t;
+</pre>
 
+<pre>
 typedef struct mesh_ijk32_t {
   int i;
   int j;
@@ -119,6 +235,8 @@ typedef struct mesh_ijk32_t {
   float qp;
   float qs;
 } mesh_ijk32_t;
+</pre>
+
 The SORD output format, produces three files. Each file is apparently only one material property value, and has no ijk values, written like this:
 
 case MESH_FORMAT_SORD:
