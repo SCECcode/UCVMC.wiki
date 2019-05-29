@@ -43,9 +43,9 @@ The dumpgrid.py files are compared and there are no differences.
 The *.media files are compared and there are no differences.
 
 ### Test Case 2:
-Determine impact of center, and vertex settings in. Show that the query point changes slightly depending in this setting
+Determine impact of center, and vertex settings. The Vertex setting sets the origin at exactly the given point, while Center setting moves the lat/lon point to the center of the cell and queries properties there. Show that the query point changes slightly depending in this setting
 
-Config A: small region, no rotation, x=40,y=20,z=10 ,vertex center, 1km spacing
+Config A: small region, no rotation, x=40,y=20,z=10 ,vertex center, 1km spacing with origin at 34, -118.0
 
 The number of mesh points is the same for Center or Vertex. The dumpgrid.py shows that the mesh points are slightly different.
 The results also show the indices order in the output file with fast x, y, z
@@ -65,7 +65,7 @@ Vertex  result:
 </pre>
 
 ### Test case 3:
-Establish the the x, y directions, with and without rotation. Run two small meshes, one rotation negative 90, and another rotation postive 90 degrees.
+Establish the the x, y directions, with and without rotation. Run two small meshes, one rotation negative 90, and another rotation postive 90 degrees with Config A.
 
 no rotation end points:
 <pre>
@@ -84,6 +84,10 @@ postive 90 rotation end points:
 0, 0 : -118.005467, 34.004465
 39, 19 : -118.216216, 34.354259
 </pre>
+
+As expected, the three end points form right angles, but they do not look east/west or north/south as expected. Possibly the projection is making these look like they are not east/west, but this is what we got.
+
+Negative rotation is clockwise, which is consistent with the source code comments that say “ proj rotation angle in degrees, (+ is counter-clockwise)”
 
 ### Test Case 4:
 Determine the impact of the ijk12, ijk32 options testing either IJK-12, IJK-20, IJK-32, or SORD format.
@@ -356,7 +360,7 @@ We tested whether changing the UTM project from Zone 11 to Zone 10 would generat
 </pre>
 
 ### Test Case 10:
-Test mesh-check. It checks to make sure that each record in the file is of the correct size.
+Test mesh_check. It checks to make sure that each record in the file is of the correct size.
 Furthermore, it checks to make sure that each value is not NaN, infinity, or negative.
 <pre>
   printf("Usage: %s input format\n\n",arg);
@@ -380,11 +384,5 @@ Meshing utilities in UCVM include
 - mesh_op seems to combine (or difference) two meshes
 - mesh_check will look for negative values and other problems
 
-### mesh_check
-<pre>
--bash-4.2$ ../ucvmc/bin/mesh_check mesh_cvmsi_ijk32_2000m_mpi.media IJK-32
-
-Record size is 32 bytes
-Opening input file mesh_cvmsi_ijk32_2000m_mpi.media
-Checked 2380800 vals total
-</pre>
+### Additional Notes
+If we tried to query for a point, and none of the velocity model had data for that point, ucvm2mesh-mpi exited with an error. For this reason, when querying cvms5 (aka cvm-s4.26 which has no background model) we needed to add a background model in our model list, to build our example meshes.
