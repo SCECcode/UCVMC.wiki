@@ -1,86 +1,20 @@
 ## ...UNDER REVIEW...
-### Create a text file with ucvm_query return values for a map-based horizontal slice
-<pre>
- ./plot_map_grid.py -b 30.5,-126.0 -u 42.5,-112.5 -s 1.00 -c cencal,cca,cvmsi -e 100.0 -o norcal_z10_map.txt
 
+## ${UCVM_INSTALL_PATH}/utilities
 
-</pre>
+### TEST commands
 
-The ucvm_bin/utilities directory contains two test scripts
-*  ./make_plots.py
-*  ./make_mesh.py
-
-
-### UCVM Installation Diretory
-To use the UCVM plotting utilities, move to the UCVMC installation directory. This is the target directory where the codes and models were installed. It is not the same as the CUVMC source directory. The UCVM souce directory contains the source codes and utilities needed to build the UCVM software and the models. Everything needed to run UCVMC is transffered over to the installation directory when UCVM is built. The source directory can be deleted to save disk space, unless the user plans to modify the source code, add new CVMs.
-
-Examples:
-*  source_directory: /home/scec-00/maechlin/icvm/rc6/UCVMC
-
-<pre>
--bash-4.2$ pwd
-/home/scec-00/maechlin/icvm/rc6/UCVMC
--bash-4.2$ ls
-aclocal.m4	conf	       COPYING		    install_results.txt  Makefile.am  pbs	  setup_log.sh	ucvm_setup.py
-AUTHORS		config.log     examples		    largefiles		 Makefile.in  README	  simplejson	utilities
-autom4te.cache	config.status  INSTALL		    LICENSE		 man	      README.md   src		work
-aux-config	configure      install_inputs.txt   m4			 model	      scripts	  system.list
-ChangeLog	configure.ac   install_outputs.txt  Makefile		 NEWS	      setup.list  test
-</pre>
-
-
-*  installation_directory: /home/scec-00/maechlin/t1
-Installation Directory contents:
-<pre>
--bash-4.2$ pwd
-/home/scec-00/maechlin/t1
--bash-4.2$ ls
-bin  conf  include  lib  man  model  tests  utilities
-</pre>
-### Commands
-Plotting routines are in the installation utilities directory
-
-<pre>
--bash-4.2$ pwd
-/home/scec-00/maechlin/t1
--bash-4.2$ cd utilities
--bash-4.2$ pwd
-/home/scec-00/maechlin/t1/utilities
--bash-4.2$ ls
-make_mesh.py   plot_cross_section.py	 plot_vs30_map.py  plot_z25_map.py
-make_plots.py  plot_horizontal_slice.py  plot_z10_map.py   pycvm
-</pre>
-
-### User Commands
-*  plot_cross_section.py
-*  plot_vs30_map.py
-*  plot_z25_map.py
-*  plot_horizontal_slice.py
-*  plot_z10_map.py
-
-### Utility Commands
-*  pycvm - utilities directory and library methods called by plotting scripts.
-
-
-### Test Commands
-*  make_plots.py - A test script that generates a series of cross section plots for each supported model and one horizontal slice for cvmh:
-<pre>
-cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvmh
-cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvms
-cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvmsi
-cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cvms5
-cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c 1d
-cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c bbp1d
-cmd=./plot_cross_section.py -b 34.0,-122.00 -u 34.0,-117.5 -s 0 -e 2000 -h 500 -v 10 -d vs -a d -c cencal
-cmd=./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cvms
-cmd=./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cvmsi
-cmd=./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cvms5
-cmd=./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c 1d
-cmd=./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c bbp1d
-cmd=./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cencal
-</pre>
+The ucvm_bin/utilities directory contains several test scripts
+* make_plots.py - A test script that generates a series of cross section plots for each supported model and one horizontal slice for cvmh
+* make_mesh.py - 
+* make_bicolor_plots.py -
+* make_density_plots.py -
+* make_map_grid.py -
+* make_norcal_plots.py -
+* make_scatter_plots.py -
 
 ### makegrid.sh
+
 This utility creates an ASCII grid file with 3272481 mesh points and writes it to file grd.out. This can take 30 minutes to complete when you run it.
 
 *  Starting Directory: ucvm installation/utilities
