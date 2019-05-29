@@ -7,7 +7,7 @@ and ucvm2mesh_mpi_layer utilities are advanced features of ucvm and the document
 ### General Information
 - there a manual pages for many of the codes
 [[https://github.com/SCECcode/UCVMC/wiki/Manual-Pages]]
--- there are working examples in the UCMC src codes
+- there are working examples in the UCMC src codes
 [[https://github.com/SCECcode/UCVMC/examples/programs/mesh]]
 - there is a compiled in 10000 node limit
 - mesh format ijk32 includes qp, and qs values based on this formula /* Qp/Qs via Kim Olsen */
