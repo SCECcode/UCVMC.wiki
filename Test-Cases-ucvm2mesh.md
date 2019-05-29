@@ -12,7 +12,7 @@ There are two inter-related configuration files used in the mpi versions. One fi
 
 ### ucvm2mesh.conf
 
-A key constraint: the ucvm2mesh configuration file specifies the partitioning of grid among x,y,z-orientation (as px, py, pz). The number of cells in each dimension needs to be divisible by the partition. A unit of process or rank is defined as an unit within the grid partition.  For ucvm2mesh_mpi and ucvm2mesh_mpi_layer, the number of processes that are requested in the mpi job submission needs to be the product of these three values (e.g. example below (2 * 2 * 5) = 20) or divisible by the product of these threes values. If the mpi job submission script requests more or less processes (aka ranks) than this number, or not divisible by this number, the system exits with a configuration error.
+A key constraint: the ucvm2mesh configuration file specifies the partitioning of grid among x,y,z-orientation (as px, py, pz). The number of cells in each dimension needs to be divisible by the partition. A unit of process or rank is defined as an unit within the grid partition.  For ucvm2mesh_mpi, the number of processes that are requested in the mpi job submission needs to be the product of these three values (e.g. example below (2 * 2 * 5) = 20). For ucvm2mesh_mpi_layer, the number of processes that are requested can be less than the product of these three values as long as the product is divisible by the processes requested. If the mpi job submission script requests number of processes that does not satisfy above requirements, the system exits with a configuration error.
 
 The origin of the grid is the south west corner and X axis is the horizontal before rotation.
 
