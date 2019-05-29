@@ -382,7 +382,7 @@ Meshing utilities in UCVM include
 
 ### mesh_check
 <pre>
-../ucvmc/bin/mesh_check mesh_cvmsi_ijk32_2000m_mpi.media IJK-32
+-bash-4.2$ ../ucvmc/bin/mesh_check mesh_cvmsi_ijk32_2000m_mpi.media IJK-32
 
 Record size is 32 bytes
 Opening input file mesh_cvmsi_ijk32_2000m_mpi.media
