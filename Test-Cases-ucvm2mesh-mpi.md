@@ -33,6 +33,7 @@ and ucvm2mesh_mpi_layer utilities are advanced features of ucvm and the document
 [0] Min Ratio: 1.000000 at
 [0]	i,j,k : 127, 58, 0
 </pre>
+-  If none of velocity model had data for a query point, ucvm2mesh_mpi exited with an error. For this reason, when querying cvms5 (aka cvm-s4.26 which has no background model) we needed to add a background model in our model list, to build our example meshes.
 
 ### Test Case 1:
 Confirm that the ucvm2mesh and ucvm2mesh-mpi produce the same results. Then print the mesh point using dumpgrid.py and compare the media files using diff.
@@ -383,6 +384,3 @@ Meshing utilities in UCVM include
 - mesh_strip field from ijk32 to make an ijk12 output file.
 - mesh_op seems to combine (or difference) two meshes
 - mesh_check will look for negative values and other problems
-
-### Additional Notes
-If we tried to query for a point, and none of the velocity model had data for that point, ucvm2mesh-mpi exited with an error. For this reason, when querying cvms5 (aka cvm-s4.26 which has no background model) we needed to add a background model in our model list, to build our example meshes.
