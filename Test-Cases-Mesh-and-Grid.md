@@ -7,7 +7,7 @@
 The ucvm_bin/utilities directory contains several test scripts
 * make_plots.py - A test script that generates a series of cross section plots for each supported model and one horizontal slice for cvmh
 * make_mesh.py - 
-* make_bicolor_plots.py -
+* make_bicolor_plots.py - A test script that create elevation cross sections and cross sections plots and also horizontal plots with different gating threshold to showcase the bicolor color scale
 * make_density_plots.py -
 * make_map_grid.py -
 * make_norcal_plots.py -
