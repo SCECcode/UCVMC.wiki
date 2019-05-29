@@ -187,8 +187,7 @@ to make_map_grid.py.
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/scatter_plot.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/scatter_plot.png)
 
-
-## plot_cross_section.py and plot_horzontal_slice.py in bicolor
+### plot_cross_section.py and plot_horzontal_slice.py in bicolor
 
 The following commands produce plots in bi-color colormap with user selected gating point (default is 2500m)
 
