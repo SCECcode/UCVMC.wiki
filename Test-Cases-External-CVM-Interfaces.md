@@ -28,8 +28,7 @@ Northern California Points
 Depths
 0,100,200,500,1k,5k,10k,25k,50k,100k
 </pre>
-A KML file showing coverage regions is posted here. [KML File with CVM coverage regions and test points.](http://hypocenter.usc.edu/research/ucvmc/UCVMC_Coverage_Region_v2.kml)
-
+A KML file showing coverage regions is posted here. [KML File with CVM coverage regions and test points.](http://github.com/SCECcode/UCVMC/blob/master/documentation/UCVMC_Coverage_Region_v2.kml)
 ### Converting Test Points to Elevation Query
 
 Two native models interface (CVM-H and cencal) input query points at lon,lat,elev. We create these models by querying UCVMC for the points, using query by depth. For each point, UCVMC returns an elevation value from its DEM. We then convert our query depth to elevation for these points, and use the converted values to query the CVM-H and Cencal models by elevation.
