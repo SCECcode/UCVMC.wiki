@@ -14,7 +14,8 @@ The ucvm_bin/utilities directory contains several test scripts
 * make_scatter_plots.py -
 
 ### make_plots.py Results
-the make_plots scripts produces a plot for each cvm:
+
+This script produces a plot for each cvm:
 
 <pre>
 ./plot_horizontal_slice.py -b 30.5,-126.0 -u 42.5,-112.5 -s 0.05 -e 0.0 -d poisson -a s -c cs173h -o cs173h_poisson_map.png
@@ -100,6 +101,31 @@ the make_plots scripts produces a plot for each cvm:
 ./plot_horizontal_slice.py -b 33.5,-118.75 -u 34.5,-117.5 -s 0.1 -e 500 -d vs -a d -c cca -o horizontal-cca.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/horizontal-cca.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_plots/horizontal-cca.png)
+
+
+## make_bicolor_plot.py Result
+
+The following commands will produce plots in bi-color colormap with user selected gating point (default is 2500m)
+
+<pre>
+./plot_cross_section.py -b 35.21,-121 -u 35.21,-118 -c cca -s 0 -e 5000 -v 100 -h 1000 -g 2.5 -a b -d vs -o cross_section_cca_bi.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_bicolor/cross_section_cca_bi.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_bicolor/cross_section_cca_bi.png)
+
+<pre>
+./plot_elevation_cross_section.py -b 35.21,-121 -u 35.21,-118 -h 1000 -v -100 -d vs -c cca -a b -s 1000 -e -4000 -g 2.5 -o cross_section_elevation_cca_b.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_bicolor/cross_section_elevation_cca_b.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_bcolor/cross_section_elevation_cca_bi.png)
+
+<pre>
+./plot_cross_section.py -c cvmh -s 0 -e 5000 -v 100 -h 1000 -g 2.5 -a b -d vs -b 35.21,-121 -u 35.21,-118 -o cross_section_cvmh_bi.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_bicolor/cross_section_cvmh_bi.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_bcolor/cross_section_cvmh_bi.png)
+
+<pre>
+./plot_horizontal_slice.py -b 34.21,-121.0 -u 36.21,-118 -s 0.05 -e 200 -d vs -a b -c cca -o horizontal_cca_vs_bi.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_bicolor/horizontal_cca_vs_bi.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/plots/make_bcolor/horizontal_cca_vs_bi.png)
 
 ### makegrid.sh
 
