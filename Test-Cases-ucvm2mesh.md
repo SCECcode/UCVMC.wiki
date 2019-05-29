@@ -178,7 +178,7 @@ exit 0
 
 ### Output file formats
 
-Two output files are generated from ucvm2mesh, ucvm2mesh_mpi and ucvm2mesh_mpi_layer, a output grid file and a mesh file(also called media file)
+Two output files are generated from ucvm2mesh, ucvm2mesh_mpi and ucvm2mesh_mpi_layer, a output grid file and a mesh file (or media file).
 
 The grid file contains the I j and lat lon values in the mesh. There is a utility called dumpgridp.py in the ucvmc scripts directory that will read the grid file and print the I,j values and the associated lat,lon values.
 
