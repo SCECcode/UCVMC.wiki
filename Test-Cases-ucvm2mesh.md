@@ -80,7 +80,6 @@ The following job manager script was tested on USC HPC using the slurm job manag
 
 cd /auto/scec-00/maechlin/ucvmc_mpi_testing
 srun -v --mpi=pmi2 /auto/scec-00/maechlin/ucvmc/bin/ucvm2mesh_mpi -f /auto/scec-00/maechlin/ucvmc_mpi_testing/ucvm2mesh.conf
-
 </pre>
 
 
@@ -88,8 +87,8 @@ srun -v --mpi=pmi2 /auto/scec-00/maechlin/ucvmc/bin/ucvm2mesh_mpi -f /auto/scec-
 
 When a mesh is enormous and fails to complete in a reasonable limit set by the cluster
 administrator, the mesh building generation needs to be decompose into more manageable
-size. Another mpi-based mesh building tool, ucvm2mesh_mpi_layer allow a mpi process to
-take on multiple rank tasks (one after another) and also allow the user to define a
+size. Another mpi-based mesh building tool, ucvm2mesh_mpi_layer allows a mpi process to
+take on multiple rank tasks (one after another) and also allows the user to define a
 region of interest(ROI) and only works on the ranks tasks that is bounded by this ROI.
 
 A layer is defined as a group of tasks that falls within a z partition layer, ie. for pz partitions, there are pz number of layers and each layer has px * py number of rank tasks.
