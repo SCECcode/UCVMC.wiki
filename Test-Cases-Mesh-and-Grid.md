@@ -8,10 +8,10 @@ The ucvm_bin/utilities directory contains several test scripts
 * make_plots.py - A test script that generates a series of cross section plots for each supported model and one horizontal slice for cvmh
 * make_mesh.py - A script that query installed crustal models and time how long it takes to populate a given large grid
 * make_bicolor_plots.py - A test script that create elevation cross sections and cross sections plots and also horizontal plots with different gating threshold to showcase the bicolor color scale
-* make_density_plots.py - A test script that generate grid points and make density plots for different models
-* make_map_grid.py -
+* make_density_plots.py - A test script that generates grid points and make density plots for different models
+* make_map_grid.py - ????
 * make_norcal_plots.py - A test script that creates horizontal map plots of varying depth from 0m to 4000m with cencal,cca,cvmsi
-* make_scatter_plots.py -
+* make_scatter_plots.py - A test script that generates grid points and make scatter plots for different models
 
 ### make_plots.py Results
 
