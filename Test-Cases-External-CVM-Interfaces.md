@@ -58,6 +58,8 @@ We called cencal native interface like this:
 -bash-4.2$ ./cencalvmcquery -i /home/scec-00/maechlin/t1/tests/nocal_welev.txt -o cencal_results.txt -d /home/scec-00/maechlin/t1/model/cencal/model/USGSBayAreaVM-08.3.0.etree -e /home/scec-00/maechlin/t1/model/cencal/model/USGSBayAreaVMExt-08.3.0.etree
 </pre>
 
+* [cencal_results.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/cencal_results.txt)
+
 We called ucvmc with elevation-based input points like this:
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cencal -c ge < nocal_welev.txt > ucvm_nocal_elev_results.txt
