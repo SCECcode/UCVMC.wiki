@@ -60,26 +60,28 @@ Using internal GTL in cvms5 (use_gtl=on),
 
 ### Plotting cross sections 
 
+Baseline with no gtl and no Elygtl,
 <pre>
 ./plot_cross_section.py -b 34.5,-116 -u 34.5,-113 -h 1000 -v 10 -d vs -c cvms5 -z 0,3
 50  -a d -s 0 -e 1000 -o cross_cvms5_nogtl.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_cvms5_nogtl.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_cvms5_nogtl.png)
 
+Enable Elygtl with range of 0-350,
 <pre>
 ./plot_cross_section.py -b 34.5,-116 -u 34.5,-113 -h 1000 -v 10 -d vs -c cvms5,elygtl
 :ely -z 0,350  -a d -s 0 -e 1000 -o cross_cvms5_nogtl_elygtl.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_cvms5_nogtl_elygtl.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_nogtl_elygtl.png)
 
-Change Z-range to 0-500,
+Enable Elygtl and use Z-range of 0-800,
 <pre>
 ./plot_cross_section.py -b 34.5,-116 -u 34.5,-113 -h 1000 -v 10 -d vs -c cvms5,elygtl
-:ely -z 0,500  -a d -s 0 -e 1000 -o cross_cvms5_nogtl_elygtl_2.png
+:ely -z 0,800  -a d -s 0 -e 1000 -o cross_cvms5_nogtl_elygtl_2.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_cvms5_nogtl_elygtl_2.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_nogtl_elygtl_2.png)
 
-Turn on GTL in model/cvms5/data/config,
+Turn on GTL in model/cvms5/data/config with no Elygtl,
 <pre>
 ./plot_cross_section.py -b 34.5,-116 -u 34.5,-113 -h 1000 -v 10 -d vs -c cvms5 -z 0,3
 50  -a d -s 0 -e 1000 -o cross_cvms5_nogtl.png
@@ -87,9 +89,16 @@ Turn on GTL in model/cvms5/data/config,
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_cvms5_gtl.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_cvms5_gtl.png)
 
 
-Turn on GTL in model/cvms5/data/config,
+Turn on GTL in model/cvms5/data/config with Elygtl and Z-range of 0-350,
 <pre>
 ./plot_cross_section.py -b 34.5,-116 -u 34.5,-113 -h 1000 -v 10 -d vs -c cvms5,elygtl
 :ely -z 0,350  -a d -s 0 -e 1000 -o cross_cvms5_gtl_elygtl.png
 </pre>
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_cvms5_gtl_elygtl.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_gtl_elygtl.png)
+
+Turn on GTL in model/cvms5/data/config with Elygtl and Z-range of 0-800,
+<pre>
+./plot_cross_section.py -b 34.5,-116 -u 34.5,-113 -h 1000 -v 10 -d vs -c cvms5,elygtl
+:ely -z 0,800  -a d -s 0 -e 1000 -o cross_cvms5_gtl_elygtl.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_cvms5_gtl_elygtl_2.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_gtl_elygtl_2.png)
