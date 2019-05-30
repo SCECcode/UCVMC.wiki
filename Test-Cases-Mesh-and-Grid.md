@@ -157,7 +157,7 @@ The following commands will produce plots in bi-color colormap with user selecte
 This utility will input the out.grd file, and query each velocity model and time the results.
 
 ### Running make_mesh.py to Test Speed to populate grid from different CVM
-* First, ./makegrid.sh script. This is a time consuming script that makes a mesh for a large region of western US. This will create an out.grd file that can be used in the next step.
+* First, the script calls ./makegrid.sh to create an out.grd file that will be used in the next step. This is a time consuming script that makes a mesh for a large region of western US.
 * Next, ucvm_query is invoked like this one:
 
 <pre>
