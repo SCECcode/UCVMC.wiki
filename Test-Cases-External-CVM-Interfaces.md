@@ -83,14 +83,21 @@ X Y Z utmX utmY elevX elevY topo mtop base moho hr/lr/cm cellX cellY cellZ tg vp
 
 We moved the vx, executable into the model directory, then ran the command this way:
 <pre>
-./vx < ../../../tests/socal_welev.txt > cvmh_vx_results.txt
+./vx < socal_welev.txt > cvmh_vx_results.txt
 </pre>
+
+* [cvmh_vx_results.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/cvmh_vx_results.txt)
 
 We called CVM-H through UCVM this way:
 <pre>
--bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -c ge -m cvmh < ./tests/socal_welev.txt > ucvm_cvmh_elev_results.txt
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -c ge -m cvmh < socal_welev.txt > ucvm_cvmh_elev_results.txt
 </pre>
-Results are posted here:
+Results are posted here,
+
+* [ucvm_cvmh_elev_results.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/ucvm_cvmh_elev_results.txt)
+* [socal_wevel.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/cvmh_input_files/socal_wevel.txt)
+
+
 [UCVM_CVMH_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmh)
 
 ### Retrieving values from CVM-S4
@@ -98,11 +105,16 @@ Results are posted here:
 We query the CVM-S model using the cvms_bin which is found in the installation_directory/model/cvms/src/cvms_bin. This provide only a query by depth. The format for the cvms native interface is different than the ucvm input file format, so we have converted the inputfile to cvms format.
 <pre>
 Two calls to test cvm-s4
-./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/inputs/ucvm_socal_test_pts.txt > ucvm_cvms_socal_results.txt
--bash-4.2$ ./cvms_txt < file.in > cvms_socal_test_results.txt
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvms < ./tests/inputs/test_latlons_socal_pts.txt > ucvm_cvms_socal_results.txt
+-bash-4.2$ ./cvms_txt < cvms_file.in > cvms_socal_results.txt
  SCEC CVM-S 11.11.0 2011/11/
 </pre>
-Results are posted here:
+
+Results are posted here,
+* [ucvm_cvms_socal_results.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/ucvm_cvms_socal_results.txt)
+* [cvms_socal_results.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/cvms_socal_results.txt)
+* [cvms_file.in](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/cvms_file.in)
+
 [UCVM_CVMS4_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvms4)
 
 ### Retrieving values from CVM-S4.26 (aka cvms5)
@@ -114,9 +126,12 @@ The CVM-S4.26 model was provided as data files, without its own query interface.
 A native interface CVM-S4.26.M01 is provided in cvms426/bin. We call the CVM-S4.26.M01 native interface like this: 
 <pre>
 Two calls to test cvms4.26.M01
-./bin/ucvm_query -f ./conf/ucvm.conf -m cvmsi < ./tests/inputs/ucvm_socal_test_pts.txt > ucvm_cvmsi_socal_results.txt
-./cvmsi_query -m ../model/i26 < ../../../tests/inputs/ucvm_socal_test_pts.txt
+./bin/ucvm_query -f ./conf/ucvm.conf -m cvmsi < ./tests/inputs/test_latlons_socal_pts.txt > ucvm_cvmsi_socal_results.txt
+./cvmsi_query -m ../model/i26 < ../../../tests/inputs/test_latlons_socal_pts.txt >cvmsi_socal_results.txt
 </pre>
 
-Results from UCVM for test points are posted here:
+Results from UCVM for test points are here,
+* [ucvm_cvmsi_socal_results.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/ucvm_cvmsi_socal_results.txt)
+* [cvmsi_socal_results.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/cvmsi_socal_results.txt)
+
 [UCVM_CVMSI_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmsi)
