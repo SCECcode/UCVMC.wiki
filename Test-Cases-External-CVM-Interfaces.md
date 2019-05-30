@@ -60,9 +60,12 @@ We called cencal native interface like this:
 
 We called ucvmc with elevation-based input points like this:
 <pre>
--bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cencal -c ge < ./tests/nocal_welev.txt > ucvm_nocal_elev_results.txt
+-bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -m cencal -c ge < nocal_welev.txt > ucvm_nocal_elev_results.txt
 </pre>
 Results are posted here:
+* [ucvm_nocal_elev_results.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/ucvm_nocal_elev_results.txt)
+* [nocal_welev.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/cencal_input_files/nocal_welev.txt)
+
 [UCVM_Cencal_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cencal)
 
 ### Retrieving values from CVM-H
@@ -92,8 +95,8 @@ We called CVM-H through UCVM this way:
 <pre>
 -bash-4.2$ ./bin/ucvm_query -f ./conf/ucvm.conf -c ge -m cvmh < socal_welev.txt > ucvm_cvmh_elev_results.txt
 </pre>
-Results are posted here,
 
+Results are posted here:
 * [ucvm_cvmh_elev_results.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/ucvm_cvmh_elev_results.txt)
 * [socal_wevel.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/cvmh_input_files/socal_wevel.txt)
 
