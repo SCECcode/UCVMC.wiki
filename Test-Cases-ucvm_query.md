@@ -1,5 +1,3 @@
-## ...UNDER REVIEW...
-
 ## Query by elevation, Query by depth
 
 CVM-H provides a native query by elevation interface. We have constructed a set of test points in two forms, lat,lon,depth and an equivalnet lat,lon, elevation. Compare results when you call ucvm_query.py, give it query by depth file, and set query by depth, and you call ucvm_query.py, give it query by elevation file, and set query by elevation.
@@ -23,5 +21,4 @@ The resulting material properties file:
 * [UCVM Queries CVM-H, Query by depth w/ depth input file](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testUCVMQuery/ucvm_cvmh_depth_results.txt)
 
 ### Show that each UCVM model returns values within its defined geographical region.
-
 ### Show that topography and vs30 values are defined in California area, and are not defined outside that region.
