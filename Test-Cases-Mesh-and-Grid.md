@@ -4,7 +4,7 @@
 
 ### Tool commands
 
-* makegrid.sh - A tool that creates an ASCII grid file with 3272481 mesh points and writes it to file grd.out
+* makegrid.sh - A tool that creates an ASCII grid file with 3272481 mesh points for a large region of western US and writes it to file grd.out.
 * makemapgrid.py - A tool that generate a set of grid points and retrieve material properties with ucvm_query and write the result to a txt file
 
 The ucvm_bin/utilities directory contains couple of utility tools
@@ -13,11 +13,11 @@ The ucvm_bin/utilities directory contains couple of utility tools
 
 The ucvm_bin/utilities directory contains several test scripts
 * make_plots.py - A test script that generates a series of cross section plots for each supported model and one horizontal slice for cvmh
-* make_mesh.py - A script that query installed crustal models and time how long it takes to populate a given large grid
+* make_mesh.py - A script that generates a big mesh and query installed crustal models and time how long it takes to populate a given large grid
 * make_bicolor_plots.py - A test script that create elevation cross sections and cross sections plots and also horizontal plots with different gating threshold to showcase the bicolor color scale
-* make_density_plots.py - A test script that generates grid points and make density plots for different model
+* make_density_plots.py - A test script that generates grid with material properties and make density plots for different model
 * make_norcal_plots.py - A test script that creates horizontal map plots of varying depth from 0m to 4000m with cencal,cca,cvmsi
-* make_scatter_plots.py - A test script that generates grid points and make scatter plots for different models
+* make_scatter_plots.py - A test script that generates grid with material properties and make scatter plots for different models
 
 ### make_plots.py Results
 
@@ -157,13 +157,12 @@ The grd.out file is used as input to the make_mesh.py script. That script inputs
 This utility will input the out.grd file, and query each velocity model and time the results.
 
 ### Running make_mesh.py to Test Speed to populate grid from different CVM
-* First, run the ./make_grid.sh script. This is a time consuming script that makes a mesh for a large region of western US. This will create an grd.out file that can be used in the next step.
-* Seconds, run the ./make_mesh.py script, using the grd.out as input file like this:
-*  ./make_mesh.py
+* First, ./makegrid.sh script. This is a time consuming script that makes a mesh for a large region of western US. This will create an out.grd file that can be used in the next step.
+* Next, ucvm_query is invoked like this one:
 
-This invokes commands like this one:
-
-*  ../bin/ucvm_query -f ../conf/ucvm.conf -m %s < ../utilities/out.grd > mesh_%s.out
+<pre>
+../bin/ucvm_query -f ../conf/ucvm.conf -m %s < ../utilities/out.grd > mesh_%s.out
+</pre>
 
 Inputs the out.grd file and creates and mesh_[cvm_name].out that has material properties assigned. The grid/mesh is 32 million points.
 
@@ -192,14 +191,3 @@ Mesh extraction for model cvmh : 98 seconds
 Using Geo Depth coordinates as default mode.
 Mesh extraction for model cencal : 1016 seconds
 </pre>
-### Verify modifications to plotting scripts
-
-###print -help for each script
-
-###Check poission ratio plotting
-
-###Check density plotting
-
-###Check detection of regions outside of coverage
-
-###check detection between background model and 3d model
