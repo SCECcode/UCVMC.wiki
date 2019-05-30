@@ -2,14 +2,20 @@
 
 ## ${UCVM_INSTALL_PATH}/utilities
 
+### Tool commands
+
+* makegrid.sh - A tool that creates an ASCII grid file with 3272481 mesh points and writes it to file grd.out
+* makemapgrid.py - A tool that generate a set of grid points and retrieve material properties with ucvm_query and write the result to a txt file
+
+The ucvm_bin/utilities directory contains couple of utility tools
+
 ### TEST commands
 
 The ucvm_bin/utilities directory contains several test scripts
 * make_plots.py - A test script that generates a series of cross section plots for each supported model and one horizontal slice for cvmh
 * make_mesh.py - A script that query installed crustal models and time how long it takes to populate a given large grid
 * make_bicolor_plots.py - A test script that create elevation cross sections and cross sections plots and also horizontal plots with different gating threshold to showcase the bicolor color scale
-* make_density_plots.py - A test script that generates grid points and make density plots for different models
-* make_map_grid.py - ????
+* make_density_plots.py - A test script that generates grid points and make density plots for different model
 * make_norcal_plots.py - A test script that creates horizontal map plots of varying depth from 0m to 4000m with cencal,cca,cvmsi
 * make_scatter_plots.py - A test script that generates grid points and make scatter plots for different models
 
