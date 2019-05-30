@@ -1,3 +1,5 @@
+## Elygtl
+
 To add the external Ely-Jordan GTL method in ucvm_query, the user would supply 
 elygtl:ely in the model list and may include the optional z-range for the interpolation range. If not supplied, a default of 0 to 350 is assumed.
 
@@ -29,11 +31,11 @@ result:
  -118.0000    34.0000    400.000    281.668    468.400      cvms5   2397.913   1227.419   2188.256       none      0.000      0.000      0.000      crust   2397.913   1227.419   2188.256
 </pre>
 
-Plotting depth profile with varying parameters..
+### Plotting depth profile with varying parameters
 
 <pre>
-./plot_depth_profile.py -s  4,-118 -b 0  -e 1000 -d vs -v 50 -c cvms5 -z 0,350 -o cvms5_noGTL.png
-./plot_depth_profile.py -s  4,-118 -b 0  -e 1000 -d vs -v 50 -c cvms5,elygtl:ely -z 0,350 -o cvms5_noGTL_elygtl_full.png
+./plot_depth_profile.py -s 34,-118 -b 0  -e 1000 -d vs -v 50 -c cvms5 -z 0,350 -o cvms5_noGTL.png
+./plot_depth_profile.py -s 34,-118 -b 0  -e 1000 -d vs -v 50 -c cvms5,elygtl:ely -z 0,350 -o cvms5_noGTL_elygtl_full.png
 ./plot_depth_profile.py -s 34,-118 -b 0  -e 1000 -d vs -v 50 -c cvms5,elygtl:ely -z 200,350 -o cvms5_noGTL_elygtl_part.png 
 </pre>
 
@@ -51,7 +53,43 @@ With external Elygtl GTL and z-range from 200 to 350,
 
 Using internal GTL in cvms5 (use_gtl=on),
 <pre>
-./plot_depth_profile.py -s  4,-118 -b 0  -e 1000 -d vs -v 50 -c cvms5 -z 0,350 -o cvms5_GTL.png
+./plot_depth_profile.py -s 34,-118 -b 0  -e 1000 -d vs -v 50 -c cvms5 -z 0,350 -o cvms5_GTL.png
 </pre>
 
 [<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cvms5_GTL.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cvms5_GTL.png)
+
+### Plotting cross sections 
+
+<pre>
+./plot_cross_section.py -b 34.5,-116 -u 34.5,-113 -h 1000 -v 10 -d vs -c cvms5 -z 0,3
+50  -a d -s 0 -e 1000 -o cross_cvms5_nogtl.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_cvms5_nogtl.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_cvms5_nogtl.png)
+
+<pre>
+./plot_cross_section.py -b 34.5,-116 -u 34.5,-113 -h 1000 -v 10 -d vs -c cvms5,elygtl
+:ely -z 0,350  -a d -s 0 -e 1000 -o cross_cvms5_nogtl_elygtl.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_cvms5_nogtl_elygtl.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_nogtl_elygtl.png)
+
+Change Z-range to 0-500,
+<pre>
+./plot_cross_section.py -b 34.5,-116 -u 34.5,-113 -h 1000 -v 10 -d vs -c cvms5,elygtl
+:ely -z 0,500  -a d -s 0 -e 1000 -o cross_cvms5_nogtl_elygtl_2.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_cvms5_nogtl_elygtl_2.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_nogtl_elygtl_2.png)
+
+Turn on GTL in model/cvms5/data/config,
+<pre>
+./plot_cross_section.py -b 34.5,-116 -u 34.5,-113 -h 1000 -v 10 -d vs -c cvms5 -z 0,3
+50  -a d -s 0 -e 1000 -o cross_cvms5_nogtl.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_cvms5_gtl.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_cvms5_gtl.png)
+
+
+Turn on GTL in model/cvms5/data/config,
+<pre>
+./plot_cross_section.py -b 34.5,-116 -u 34.5,-113 -h 1000 -v 10 -d vs -c cvms5,elygtl
+:ely -z 0,350  -a d -s 0 -e 1000 -o cross_cvms5_gtl_elygtl.png
+</pre>
+[<img src="https://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_cvms5_gtl_elygtl.png" width="300" height="300" />](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testElygtl/cross_gtl_elygtl.png)
