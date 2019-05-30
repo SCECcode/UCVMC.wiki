@@ -66,7 +66,6 @@ Results are posted here:
 * [ucvm_nocal_elev_results.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/ucvm_nocal_elev_results.txt)
 * [nocal_welev.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/cencal_input_files/nocal_welev.txt)
 
-[UCVM_Cencal_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cencal)
 
 ### Retrieving values from CVM-H
 
@@ -101,8 +100,6 @@ Results are posted here:
 * [socal_wevel.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/cvmh_input_files/socal_wevel.txt)
 
 
-[UCVM_CVMH_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmh)
-
 ### Retrieving values from CVM-S4
 
 We query the CVM-S model using the cvms_bin which is found in the installation_directory/model/cvms/src/cvms_bin. This provide only a query by depth. The format for the cvms native interface is different than the ucvm input file format, so we have converted the inputfile to cvms format.
@@ -118,7 +115,6 @@ Results are posted here,
 * [cvms_socal_results.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/cvms_socal_results.txt)
 * [cvms_file.in](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/cvms_file.in)
 
-[UCVM_CVMS4_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvms4)
 
 ### Retrieving values from CVM-S4.26 (aka cvms5)
 
@@ -136,5 +132,3 @@ Two calls to test cvms4.26.M01
 Results from UCVM for test points are here,
 * [ucvm_cvmsi_socal_results.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/ucvm_cvmsi_socal_results.txt)
 * [cvmsi_socal_results.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/cvmsi_socal_results.txt)
-
-[UCVM_CVMSI_Test_Results](http://hypocenter.usc.edu/research/ucvmc/compare_ucvm_cvmsi)
