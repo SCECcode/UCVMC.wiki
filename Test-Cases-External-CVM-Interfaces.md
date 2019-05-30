@@ -55,7 +55,7 @@ usage: cencalvmcquery [-h] -i fileIn -o fileOut -d dbfile
 </pre>
 We called cencal native interface like this:
 <pre>
--bash-4.2$ ./cencalvmcquery -i /home/scec-00/maechlin/t1/tests/nocal_welev.txt -o cencal_results.txt -d /home/scec-00/maechlin/t1/model/cencal/model/USGSBayAreaVM-08.3.0.etree -e /home/scec-00/maechlin/t1/model/cencal/model/USGSBayAreaVMExt-08.3.0.etree
+-bash-4.2$ ./cencalvmcquery -i nocal_welev.txt -o cencal_results.txt -d ${UCVM_INSTALL_DIR}/model/cencal/model/USGSBayAreaVM-08.3.0.etree -e ${UCVM_INSTALL_DIR}/model/cencal/model/USGSBayAreaVMExt-08.3.0.etree
 </pre>
 
 * [cencal_results.txt](http://github.com/SCECcode/UCVMC/blob/master/documentation/tests/testExtCVMs/cencal_results.txt)
