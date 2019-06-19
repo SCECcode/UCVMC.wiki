@@ -21,8 +21,8 @@ Small, P., Gill, D., Maechling, P. J., Taborda, R., Callaghan, S., Jordan, T. H.
 Goulet, C. A. (2017). The SCEC Unified Community Velocity Model Software Framework. Seismological Research
 Letters, 88(5). https://doi.org/doi:10.1785/0220170082
 
-### Additional Information on Previous Versions
-Additional documentation on previous versions of the UCVMC software is posted on a SCEC website at [SCEC UCVM Documentation](http://scec.usc.edu/scecpedia/UCVMC)
+### Information about Previous Versions of UCVM
+Documentation on previous versions of the UCVMC software is posted on a SCEC website at [SCEC UCVM Documentation](http://scec.usc.edu/scecpedia/UCVMC)
 
 ### Software Support
 For software support, please email software@scec.usc.edu
