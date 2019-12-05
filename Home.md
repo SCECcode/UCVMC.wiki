@@ -3,8 +3,8 @@ The SCEC Unified Community Velocity Model (UCVM) software is used to access info
 
 UCVM provides seismic velocity information for several California regions. Seismic velocities of rocks and sediments at shallow depths determine how strongly an area will shake. By assigning velocities to rock types in the 3-D geologic model, geologists can gain an understanding of the extent of areas of low shear velocity that are most likely to experience localized strong shaking and future earthquake damage. An important application for the models accessible through UCVM is for use in computer simulations of California earthquakes.
 
-### Current UCVM Software Releases
-As of June 2019, the current version is UCVM v19.4.0 - Released May 2019:
+### Current UCVM Software Release
+The current software release version is UCVM v19.4.0 - Released May 2019:
 
 UCVM is distributed as open-source scientific software. It can be installed compiled and run on most Linux-based computer systems if the system includes software development tools including Python, C, and Fortran compilers, and other software tools. The UCVM v19.4.0 source code is distributed using a github repository. On Github, users can find the source code, installation directions for Linux, and a wiki that provide examples and the expected results from UCVM.
 
