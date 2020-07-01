@@ -1,6 +1,14 @@
 ### ucvm_query
 This is the basic UCVM interface that queries velocity model of interest.
 
+*A command line query
+<pre>
+ucvm_query -f /usr/local/opt/ucvm/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,0.0
+Using Geo Depth coordinates as default mode.
+ -117.9568    33.8401      0.000     34.438    293.500       cvmh   1238.170    120.690   1450.659       none      0.000      0.000      0.000      crust   1238.170    120.690   1450.65
+</pre>
+
+
 *  Review input file as:
 <pre>
 -bash-4.2$ cat ./tests/inputs/test_latlons.txt
