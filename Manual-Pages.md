@@ -15,7 +15,7 @@ DESCRIPTION
      Points may be queried by (lon,lat,dep) or (lon,lat,elev) and the coordinate conversions for 
      a particular model are handled transparently.
 
-     Common Paramters
+     Common Parameters
 
      -h       Displays the help message.
 
@@ -32,8 +32,16 @@ DESCRIPTION
 
      -z       Specifies depth range for gtl/crust interpolation.
 
+
 EXAMPLE
      ucvm_query -f ../conf/ucvm.conf -m cvms
+
+     ucvm_query -f /usr/local/opt/ucvm/conf/ucvm.conf -m cvmh -l 33.84007,-117.95683,0.0
+
+      Returns:
+      Using Geo Depth coordinates as default mode.
+ -117.9568    33.8401      0.000     34.438    293.500       cvmh   1238.170    120.690   1450.659       none      0.000      0.000      0.000      crust   1238.170    120.690   1450.65
+
 
      Input format is:
           lon lat Z
