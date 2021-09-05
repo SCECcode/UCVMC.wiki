@@ -1,47 +1,39 @@
 ### Required Software Stack
 
-UCVMC is developed for computers that use recent Linux distributions. It uses GNU automake, C and Fortran compilers, and Python 2.7. It is possible that UCVM will build and run on other computers, but we currently support only Linux distributions with specific compiler and software versions. The target computing environment is the USC HPC system.
-
-We define a reference target computing environment. We use the reference environment for development and testing. This is the supported computing environment. The software may work in other environments, but the reference environment is the supported environment. This environment matches the USC HPC cluster computing environment.
-
-* Linux operating system (e.g. Ubuntu Desktop LTS) x86_64-linux
+UCVMC is developed for computers that use recent Linux distributions. We define a reference target computing environment. It uses GNU automake, C and Fortran compilers, and Python 3.8. We use the reference environment for development and testing. This is the supported computing environment. Our development environment is available on the USC Center for Advanced Research Computing (CARC) cluster computing environment, and should be readily available through most cloud providers. It may be possible to build and run UCVM in other computing environments, like MacOS, but we currently support only Linux distributions with specific compiler and software versions.
+* Linux operating system (e.g. Centos-8) x86_64-linux
 * vi or emacs
 * Automake, Autoconf build tools for Linux
 * Git client
-* GNU gcc/gfortran compilers version 4.8.5
-* Python 2.7.14 (Anaconda 4.0.0 (64-bit))
-* Python basemap
-* Python basemap-data-hires
-* Python matplotlib
+* GNU gcc/gfortran compilers version 8.3+
+* Python 3.8 (Anaconda 4.10.0 (64-bit))
 * Autotools build software for Linux
 
-
 External Libraries Installed by UCVMC:
-
 * Euclid Etree library: http://www.cs.cmu.edu/~euclid/ (provided during installation)
-* Proj.4 projection library: http://trac.osgeo.org/proj/ (provided during installation)
+* Proj.5 projection library: http://trac.osgeo.org/proj/ (provided during installation)
 
 Optional Software for building MPI binaries:
-* openmpi 1.8.8
+* openmpi 4.0.1
 
 The following California velocity models packages are included as part of a standard UCVMC installation. Each of these models can be downloaded during the installation process:
-
-* SCEC CVM-H v15.1
-* SCEC CVM-S4
-* SCEC CVM-S4.26
-* SCEC CVM-S4.26.M01
-* USGS BayArea Velocity Model 0.8.3
-* SCEC CCA06
-* SCEC CS17.3
-* SCEC CS17.3H
+* SCEC CVM-S4.26: 'cvms5':'1.2G'
+* SCEC CCA06: 'cca':'9.2G'
+* SCEC CS17.3: 'cs173':'72G'
+* SCEC CS17.3H: 'cs173h':'72G'
+* SCEC CVM-S4: 'cvms4':'326M'
+* SCEC CVM-S4.26.M01: 'cvmsi':'1.6G'
+* USGS BayArea Velocity Model 0.8.3: 'cencal080':'21G'
+* SCEC CVM-H v15.1": 'cvmh':'1.6G'
+* Albacore: 'albacore':'2.3M'
+* Coachela Valley: 'cvlsu':'1M'
+* Imperial Valley: 'ivlsu':'1M'
 
 Two 1D models are defined in the ucvm codebase:
-
 * Southern California 1D Velocity Model
 * Northridge Region 1D Velocity Model
 
 ### Standard UCVMC installation requires the following considerations:
-
 Installation will require two directories (1) the source directory, and (2) the installation directory. The source directory requires at least 23Gb of storage (231Gb with both CS17.3 and CS17.3H). The installation directory requires at least 21Gb of storage (165G with both CS17.3 and CS17.3H). While preparing to install UCVMC, users should identify filesystems on their computer that have these amounts of free disk space.
 
 As part of the installation process, users download the UCVMC code from the git repository into the source directory. Once the git distribution has been downloaded, the user will need to retrieve "largefiles" into a largefiles subdirectory in the source directory tree. Once the largefiles have been retrieved, and the user has to run the stage_ucvm_files.py script that moves the files into the proper subdirectories for installation, the source directory tree will require at least 231Gb of storage, assuming all standard CVM models are installed.
