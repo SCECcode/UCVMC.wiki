@@ -25,4 +25,4 @@
     11. [Test Cases Mesh and Grid](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Mesh-and-Grid)
     12. [Test Cases Invalid Points](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-Invalid-Points)
     13. [Test Cases External CVMs](https://github.com/SCECcode/UCVMC/wiki/Test-Cases-External-CVM-Interfaces)   
-8. [Troubleshooting](https://github.com/SCECcode/UCVMC/wiki/Troubleshooting)
+9. [Troubleshooting](https://github.com/SCECcode/UCVMC/wiki/Troubleshooting)
